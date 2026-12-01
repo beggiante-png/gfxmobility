@@ -1,0 +1,31 @@
+{
+ "name": "J&D Açaí Delivery",
+ "short_name": "J&D Açaí Delivery",
+ "description": "J&D Açaí Delivery: seu próximo pedido começa aqui. Açaí de 300 e 500 ml com frutas e complementos, entregue em Chopinzinho - PR.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6f3ea",
+ "theme_color": "#1f4426",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
