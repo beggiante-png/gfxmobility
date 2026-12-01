@@ -1,0 +1,86 @@
+{
+ "name": "acainogole",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "16a9307baea656cc199bcd03929719b9b3829f1b",
+   "size": 433297
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "670f9ea1c6f69694aa08e53a70c0ddea5dfb2e2f",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "ac6abb7c599f90eb7c6e20e3b94f39832311464e",
+   "size": 172478
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "a42a6d3a66dda0863858a536731137403f327bea",
+   "size": 173538
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "bcf2572ffa8a7a7d923d30705b22694846cb6749",
+   "size": 79247
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "286fe20ab2db22e562807bf54c83c23deebf33cc",
+   "size": 675
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "acbb0ec84b97e151277cbac5655d7f9568c2d6d0",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "acbb0ec84b97e151277cbac5655d7f9568c2d6d0",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella.jpg",
+   "sha": "33a83a600cb87abaee5261ee40365013cd45141e",
+   "size": 176845
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "988fc9e49ff950383d6dd0f3be69332ff946929c",
+   "size": 178975
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "16a9307baea656cc199bcd03929719b9b3829f1b",
+   "size": 433297
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
+   "sha": "f514f442da0a3a3ce846e27bbede09d58ae842a8",
+   "size": 174007
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "7c0d62aceea840772790db54db1fac89f8e4d383",
+   "size": 151037
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho.jpg",
+   "sha": "28229cb4d4ac05131a23aaad9679b35ea1393a1c",
+   "size": 172791
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango.jpg",
+   "sha": "9bb4135da2a7cf7ac0fdefb738005331de0e91f2",
+   "size": 162288
+  }
+ ]
+}
