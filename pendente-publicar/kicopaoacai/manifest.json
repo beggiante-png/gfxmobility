@@ -1,0 +1,71 @@
+{
+ "name": "kicopaoacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "a2a1667cf34b5d10b1b63c2a6b98e76c50854ef7",
+   "size": 391913
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "a53ffc5dcaa86a313d56fa8fb812781e6b0e45ce",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "43d394189983ce949b38e97f4c9930d618e23592",
+   "size": 169328
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "0576b835e48351e2b97a836d1700e781f01dc58d",
+   "size": 175367
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "486c25ad49f47bb0b518b1bf72bb1d63a83cec69",
+   "size": 75411
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "5a0a81e0b85fe96e4425562fb9cbbc203b7879aa",
+   "size": 704
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "6519ac3be39ca95f8569d59875511504eb1ded76",
+   "size": 357
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "6519ac3be39ca95f8569d59875511504eb1ded76",
+   "size": 357
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "cee97eaf20990560267f910bc1a61e912e902667",
+   "size": 126821
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "a2a1667cf34b5d10b1b63c2a6b98e76c50854ef7",
+   "size": 391913
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "44f0f1c237199ddd0081763428d780329c9e8fa5",
+   "size": 152227
+  }
+ ]
+}
