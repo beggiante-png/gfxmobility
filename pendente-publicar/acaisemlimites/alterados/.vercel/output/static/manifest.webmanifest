@@ -1,0 +1,31 @@
+{
+ "name": "Açaí Sem Limites",
+ "short_name": "Açaí Sem Limites",
+ "description": "O melhor açaí sem limites pra você! Copos de 300 ml a 1 litro e barca, com acompanhamentos à vontade. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6f1fb",
+ "theme_color": "#4c1a7d",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

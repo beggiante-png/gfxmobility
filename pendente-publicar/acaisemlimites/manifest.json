@@ -1,0 +1,76 @@
+{
+ "name": "acaisemlimites",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "bdb3574da6fa2b4901d83c55c9f2a0dc010398d2",
+   "size": 398290
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "a47e327ae27045fe21c261e1f11be9c1f83125f9",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "cd42f42b15590de216ac2dc9653b8e8049c1255f",
+   "size": 180831
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "6b3c1e85fce2d4c23fe212ed12a94945e13374e6",
+   "size": 191125
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "dd198fa18c6a94d9ff844b2e0ee9e872897245dd",
+   "size": 75715
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "8d9872def5ba644ade0a78cab8d07061823aead4",
+   "size": 680
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "d595a1c8781ab108e9fa984b1b9c6ba943ba9769",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "d595a1c8781ab108e9fa984b1b9c6ba943ba9769",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "fd403b90d662f90f92693a1ac7dd39d9882dd9c8",
+   "size": 192285
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "bdb3574da6fa2b4901d83c55c9f2a0dc010398d2",
+   "size": 398290
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_barca.jpg",
+   "sha": "bf1cf3dc22f30f761df89939b63371dbeb5aabcc",
+   "size": 263711
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "9298db2e8562d869de120d680a2d96bf0923524b",
+   "size": 146784
+  }
+ ]
+}
