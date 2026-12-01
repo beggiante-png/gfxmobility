@@ -1,0 +1,71 @@
+{
+ "name": "summersacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "6136d319b9a6e9bfa7cb30215e263cd0b0fc1778",
+   "size": 228189
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "f6d1f9665f334b6f12e001a3059403afb27cb443",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "9b76ba6040de690d9a90c3fbab13cc0d8a8bb6e3",
+   "size": 168326
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "bdf9473aae74e0c01f8d76cd94ab3a750bc67ed8",
+   "size": 173732
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "20d1ba98fec713e100bf4607a74774ae140123c9",
+   "size": 49228
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "c6aeba99f98e755f59ebb1f41a5949ded7eca949",
+   "size": 691
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "97feb9f67adf153ea79bab1281f56bc07d819e18",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "97feb9f67adf153ea79bab1281f56bc07d819e18",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "cf71cb3fe78401cd2db34e67aede6bb3fc239927",
+   "size": 159659
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "6136d319b9a6e9bfa7cb30215e263cd0b0fc1778",
+   "size": 228189
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "742b93a988f9dfa7e0b9b0c73a843973300cd291",
+   "size": 109822
+  }
+ ]
+}

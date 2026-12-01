@@ -1,0 +1,31 @@
+{
+ "name": "Summers Açaí",
+ "short_name": "Summers Açaí",
+ "description": "Summers Açaí, o Açaí da Carol: mais que açaí, é aconchego! Copos de 300, 400 e 500 ml com complementos e mousses. Ferreirópolis - MG.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#faf1f8",
+ "theme_color": "#5b1c6e",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
