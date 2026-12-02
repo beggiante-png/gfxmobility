@@ -1,0 +1,76 @@
+{
+ "name": "saladadefrutasdathay",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "aa9d147dde5aa072454d6fbc6407c7dd79fba5d0",
+   "size": 236139
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "8fb107ab5d923e3c233644ee69ffb52e086f1861",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "22dc644ed7b7a83299abe34f4bde623f9cb728e9",
+   "size": 165506
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "5f1cb3325230b6aebd8948c7f78a509fee1beba6",
+   "size": 168982
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "42c828c3c84b6752b5d5832f59125dae55579f89",
+   "size": 49454
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "eeaa3f6355f65b5b644b3c01a678735e547fc0f0",
+   "size": 690
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "9cd84e59fc5aafb8c852144bb3a2cd2b442719c2",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "9cd84e59fc5aafb8c852144bb3a2cd2b442719c2",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "677a1879aa85c47dd13e25ec8db3b3383e65cd60",
+   "size": 191150
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "a48fe006628abb885a0142e7b8b6104ee9af4fe4",
+   "size": 577227
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
+   "sha": "edc5f957407fc081b7aebe86c334d5db6f83f8b5",
+   "size": 157706
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "ad9fa82ed94ebd5db0ee74a4e8d5cfad8a0bf399",
+   "size": 156871
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho.jpg",
+   "sha": "a093a74abe88078c9a27a3c76342a854bcffa39f",
+   "size": 151823
+  }
+ ]
+}
