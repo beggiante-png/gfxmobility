@@ -429,8 +429,8 @@
 },
 {
 "file": ".vercel/output/static/painel.html",
-"sha": "f3f59c17db9ffb7aacc7fae54b1c04e9961866cf",
-"size": 202680
+"sha": "241ff14cd0d245798a10b54842ffe32df53d7e05",
+"size": 206925
 },
 {
 "file": ".vercel/output/static/painel.webmanifest",
@@ -449,7 +449,7 @@
 },
 {
 "file": ".vercel/output/static/sw.js",
-"sha": "007fbd829f1b7de91ba24c4161c963d3629bb106",
+"sha": "26ff6b7b178d0aa514274d1fadd4fd0b657afb4d",
 "size": 1073
 },
 {
