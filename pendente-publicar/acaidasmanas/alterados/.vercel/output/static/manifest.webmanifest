@@ -1,0 +1,31 @@
+{
+ "name": "Açaí das Manas",
+ "short_name": "Açaí das Manas",
+ "description": "Açaí das Manas: mais que açaí, é felicidade em cada colher! Copos de 300, 500 e 700 ml com complementos grátis. Tele-entrega grátis em Pelotas e região.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#fbf3f7",
+ "theme_color": "#b3125f",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
