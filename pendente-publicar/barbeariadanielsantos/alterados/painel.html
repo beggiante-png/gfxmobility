@@ -137,7 +137,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .toast.e{background:#8b2a24}
 #login h1,.top h1{font-family:"Rye","Bebas Neue",sans-serif!important;letter-spacing:.01em}#login h1 span,.top h1 span{color:var(--gold)!important}
-</style>
+.ftg{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:10px}.ftc{display:grid;gap:6px}.ftc img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftup{cursor:pointer}</style>
 </head>
 <body>
 
@@ -213,6 +213,17 @@ details.card summary:after{content:" ▾";color:var(--mut)}
     <div class="msg" id="eqmsg"></div>
   </section>
 
+  <section class="pane wrap" id="p-fotos">
+    <h2 style="font-size:30px;margin-bottom:4px">Fotos</h2>
+    <p class="sm" style="margin-bottom:12px">As fotos aparecem no site para os clientes. Dá para escolher várias de uma vez. Para apagar, toque em Excluir e confirme.</p>
+    <div class="card"><b>✂️ Trabalhos (cortes)</b><p class="sm">Fotos de cortes, degradês e barbas.</p>
+      <div class="ftg" id="ft-trabalho"></div>
+      <label class="btn ftup" style="display:block;text-align:center;margin-top:10px">+ Adicionar fotos de trabalhos<input id="ftt" type="file" accept="image/*" multiple hidden></label></div>
+    <div class="card"><b>🏠 Nosso espaço</b><p class="sm">Fotos da barbearia por dentro e por fora.</p>
+      <div class="ftg" id="ft-espaco"></div>
+      <label class="btn ftup" style="display:block;text-align:center;margin-top:10px">+ Adicionar fotos do espaço<input id="fte" type="file" accept="image/*" multiple hidden></label></div>
+  </section>
+
   <!-- HORÁRIOS -->
   <section class="pane wrap" id="p-horarios">
     <h2 style="font-size:30px;margin-bottom:12px">Funcionamento</h2>
@@ -275,6 +286,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
   <button role="tab" aria-selected="true" data-t="agenda"><i>📅</i>Agenda</button>
   <button role="tab" aria-selected="false" data-t="precos"><i>💲</i>Preços</button>
   <button role="tab" aria-selected="false" data-t="horarios"><i>🕘</i>Horários</button>
+  <button role="tab" aria-selected="false" data-t="fotos"><i>📷</i>Fotos</button>
   <button role="tab" aria-selected="false" data-t="equipe"><i>👥</i>Equipe</button>
   <button role="tab" aria-selected="false" data-t="resumo"><i>💰</i>Faturamento</button>
 </nav>
@@ -308,7 +320,19 @@ $("lf").onsubmit=function(e){e.preventDefault();var b=$("lb");b.disabled=true;$(
 $("sair").onclick=function(){sb.auth.signOut().then(function(){clearInterval(poll);show(false)})};
 sb.auth.getSession().then(function(r){if(r.data.session)start();else show(false)});
 
-function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
+/* fotos */
+var FT=[];
+function shrinkImg(f,max){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);c.toBlob(function(b){b?ok(b):no(new Error("img"))},"image/jpeg",.86)};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(f)})}
+function loadFotos(){return sb.from("dsb_fotos").select("*").order("id",{ascending:false}).then(function(r){if(r.error)return;FT=r.data||[];drawFotos()})}
+function drawFotos(){["trabalho","espaco"].forEach(function(t){var L=FT.filter(function(f){return f.tipo===t}),el=$("ft-"+t);el.innerHTML=L.length?L.map(function(f){return'<div class="ftc"><img src="'+esc(f.url)+'" alt=""><button class="btn g sm2" data-del="'+f.id+'" type="button">Excluir</button></div>'}).join(""):'<p class="sm">Nenhuma foto ainda.</p>'})}
+function upFotos(tipo,files){if(!files||!files.length)return;var n=0,bad=0,tot=files.length;toast("Enviando "+tot+(tot>1?" fotos…":" foto…"));
+ Array.prototype.reduce.call(files,function(pr,f){return pr.then(function(){return shrinkImg(f,1200).then(function(b){var path=tipo+"/"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)+".jpg";return sb.storage.from("dsb").upload(path,b,{contentType:"image/jpeg"}).then(function(r){if(r.error)throw r.error;var u=sb.storage.from("dsb").getPublicUrl(path).data.publicUrl;return sb.from("dsb_fotos").insert({tipo:tipo,url:u}).then(function(x){if(x.error)throw x.error;n++})})})["catch"](function(){bad++})})},Promise.resolve()).then(function(){toast(n+(n===1?" foto enviada":" fotos enviadas")+(bad?" · "+bad+" com erro":"")+". O site já mostra.",bad?1:0);loadFotos()})}
+$("ftt").onchange=function(e){upFotos("trabalho",e.target.files);e.target.value=""};
+$("fte").onchange=function(e){upFotos("espaco",e.target.files);e.target.value=""};
+document.getElementById("p-fotos").addEventListener("click",function(e){var b=e.target.closest("[data-del]");if(!b)return;if(!b.dataset.armed){b.dataset.armed="1";b.textContent="Confirmar";return}
+ sb.from("dsb_fotos").delete().eq("id",+b.dataset.del).then(function(r){if(r.error)return toast("Erro ao excluir",1);toast("Foto excluída");loadFotos()})});
+
+function start(){show(true);loadFotos();sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
 
 /* equipe */
 var EQM={};

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+ <radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#2a2522"/><stop offset="1" stop-color="#0b0a09"/></radialGradient>
+ <linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#d4d8dd"/><stop offset="1" stop-color="#8c929a"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc8a"/><stop offset=".55" stop-color="#d4a73c"/><stop offset="1" stop-color="#9c7418"/></linearGradient>
+ <linearGradient id="red" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f1020"/><stop offset=".5" stop-color="#e03247"/><stop offset="1" stop-color="#8f1020"/></linearGradient>
+ <path id="top" d="M 132,512 A 380,380 0 0 1 892,512"/>
+ <path id="bot" d="M 92,512 A 420,420 0 0 0 932,512"/>
+ <clipPath id="pole"><rect x="462" y="352" width="100" height="320" rx="30"/></clipPath>
+ <g id="star"><polygon points="0,-26 7,-8 26,-8 11,4 17,22 0,11 -17,22 -11,4 -26,-8 -7,-8" /></g>
+ <g id="scissors" fill="none">
+   <path d="M0,0 L-34,-258 L-12,-262 L14,-8 Z" fill="url(#ag)" stroke="#0b0a09" stroke-width="3"/>
+   <path d="M0,0 L34,-258 L12,-262 L-14,-8 Z" fill="url(#ag)" stroke="#0b0a09" stroke-width="3" opacity=".95"/>
+   <path d="M-6,8 L-70,118" stroke="url(#ag)" stroke-width="18" stroke-linecap="round"/>
+   <path d="M6,8 L70,118" stroke="url(#ag)" stroke-width="18" stroke-linecap="round"/>
+   <circle cx="-82" cy="158" r="44" stroke="url(#ag)" stroke-width="17"/>
+   <circle cx="82" cy="158" r="44" stroke="url(#ag)" stroke-width="17"/>
+   <circle cx="0" cy="-2" r="11" fill="#0b0a09" stroke="url(#gold)" stroke-width="5"/>
+ </g>
+ <g id="razor">
+   <path d="M-14,-262 Q-14,-282 6,-282 L26,-282 L26,-30 L-14,-30 Z" fill="url(#ag)" stroke="#0b0a09" stroke-width="3"/>
+   <path d="M-3,-262 L-3,-60" stroke="#8c929a" stroke-width="4"/>
+   <rect x="-20" y="-34" width="52" height="236" rx="16" fill="url(#gold)" stroke="#0b0a09" stroke-width="3"/>
+   <circle cx="6" cy="-6" r="9" fill="#0b0a09" stroke="#f6dc8a" stroke-width="3"/>
+   <circle cx="6" cy="180" r="7" fill="#0b0a09" opacity=".55"/>
+ </g>
+</defs>
+<circle cx="512" cy="512" r="506" fill="url(#bg)"/>
+<circle cx="512" cy="512" r="496" fill="none" stroke="url(#gold)" stroke-width="12"/>
+<circle cx="512" cy="512" r="474" fill="none" stroke="#e03247" stroke-width="5"/>
+<circle cx="512" cy="512" r="330" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<circle cx="512" cy="512" r="318" fill="none" stroke="#3b3631" stroke-width="2"/>
+<g fill="url(#gold)"><use href="#star" transform="translate(121,512) scale(.9)"/><use href="#star" transform="translate(903,512) scale(.9)"/></g>
+<text font-family="Rye, 'DejaVu Serif', serif" font-size="82" letter-spacing="6" fill="url(#ag)" stroke="#0b0a09" stroke-width="1"><textPath href="#top" startOffset="50%" text-anchor="middle">DANIEL SANTOS</textPath></text>
+<text font-family="Rye, 'DejaVu Serif', serif" font-size="66" letter-spacing="22" fill="url(#gold)"><textPath href="#bot" startOffset="50%" text-anchor="middle">BARBEARIA</textPath></text>
+<g transform="translate(326,540) rotate(-10) scale(.8)"><use href="#scissors"/></g>
+<g transform="translate(694,544) rotate(10) scale(.8)"><use href="#razor"/></g>
+<g>
+ <rect x="446" y="340" width="132" height="344" rx="38" fill="#0b0a09" opacity=".6"/>
+ <g clip-path="url(#pole)">
+   <rect x="462" y="352" width="100" height="320" fill="#f1f3f5"/>
+   <g transform="rotate(-32 512 512)" fill="url(#red)">
+     <rect x="380" y="330" width="260" height="34"/><rect x="380" y="398" width="260" height="34"/><rect x="380" y="466" width="260" height="34"/><rect x="380" y="534" width="260" height="34"/><rect x="380" y="602" width="260" height="34"/><rect x="380" y="670" width="260" height="34"/>
+   </g>
+   <g transform="rotate(-32 512 512)" fill="#1d3a8a"><rect x="380" y="364" width="260" height="8" opacity=".9"/><rect x="380" y="432" width="260" height="8" opacity=".9"/><rect x="380" y="500" width="260" height="8" opacity=".9"/><rect x="380" y="568" width="260" height="8" opacity=".9"/><rect x="380" y="636" width="260" height="8" opacity=".9"/></g>
+   <rect x="462" y="352" width="34" height="320" fill="#fff" opacity=".28"/><rect x="536" y="352" width="26" height="320" fill="#000" opacity=".22"/>
+ </g>
+ <rect x="462" y="352" width="100" height="320" rx="30" fill="none" stroke="url(#ag)" stroke-width="7"/>
+ <rect x="446" y="318" width="132" height="42" rx="14" fill="url(#gold)" stroke="#0b0a09" stroke-width="3"/><circle cx="512" cy="304" r="22" fill="url(#gold)" stroke="#0b0a09" stroke-width="3"/>
+ <rect x="446" y="664" width="132" height="42" rx="14" fill="url(#gold)" stroke="#0b0a09" stroke-width="3"/>
+</g>
+</svg>

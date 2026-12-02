@@ -4,33 +4,38 @@
 "files": [
 {
 "file": "index.html",
-"sha": "902437e8240427a69a0c25251c0583ae06ea6ad5",
-"size": 32553
+"sha": "29a7517b4d0118aeab24dc94fcdfa76a5af62a52",
+"size": 33934
 },
 {
 "file": "painel.html",
-"sha": "2cbd740468177d26880b3014920fa5ca13b747db",
-"size": 59264
+"sha": "36bc0f40f10e8c45a72f957e87a0bbc792ac38c9",
+"size": 62984
 },
 {
 "file": "img/perfil.jpg",
-"sha": "63b38bd102cec9116e767a38093e5efcb54502f8",
-"size": 38944
+"sha": "01b00c56d34a54766398c24584991019396c4fd3",
+"size": 81343
+},
+{
+"file": "img/logo.png",
+"sha": "d4639274d5fbce6d8cad600bb213142881a7d7bb",
+"size": 244410
 },
 {
 "file": "img/og.jpg",
-"sha": "5e72af6e851b94cc5d0cd079805c3c1b29db7f84",
-"size": 57394
+"sha": "19c5cc16be6fdd2d95a09b54ece602d6e978fe80",
+"size": 91823
 },
 {
 "file": "img/icon-192.png",
-"sha": "c6ad4a7df8a47281dcead794a876d00c764ab362",
-"size": 5300
+"sha": "d9e2be4cb840a7551daa8324f4658950790034db",
+"size": 55440
 },
 {
 "file": "img/apple-touch-icon.png",
-"sha": "cdfea7cd2ac88028329fba03cc0e153f18d6724d",
-"size": 4986
+"sha": "a6fd1f05bfde8dfccfb6114cf316f912d97c1dcb",
+"size": 43815
 }
 ]
 }

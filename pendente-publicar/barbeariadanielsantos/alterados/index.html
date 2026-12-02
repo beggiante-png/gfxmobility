@@ -169,7 +169,7 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
 .sv .pr b,.res .tt b{color:var(--gold)}
 .th a{color:var(--gold)}
 .amb{margin-top:26px}.amb figure{margin:0;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line)}.amb img{display:block;width:100%;height:auto;aspect-ratio:900/1009;object-fit:cover}.amb figcaption{padding:14px 16px 16px;color:var(--mut);font-size:14px;line-height:1.5}.amb figcaption span{color:var(--tx);font-weight:600}
-.trab[hidden],.amb[hidden]{display:none!important}</style>
+.amb .ep{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.amb .ep button{padding:0;border:0;background:none;border-radius:16px;overflow:hidden;aspect-ratio:1/1}.amb .ep img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;display:block}.tr button{padding:0;border:0;background:none;border-radius:16px;overflow:hidden;aspect-ratio:3/4}.tr button img{width:100%;height:100%;object-fit:cover;display:block}.trab[hidden],.amb[hidden]{display:none!important}</style>
 </head>
 <body>
 
@@ -181,8 +181,8 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
   <div class="next" id="next"></div>
 </header>
 
-<section class="wrap trab" aria-label="Trabalhos" hidden><div class="tr" id="tr"></div></section>
-<section class="wrap amb" aria-label="Nosso espaço" hidden></section>
+<section class="wrap trab" aria-label="Trabalhos" hidden><div class="th"><h2>Trabalhos</h2></div><div class="tr" id="tr"></div><p class="sw-hint">Arraste para o lado para ver mais →</p></section>
+<section class="wrap amb" aria-label="Nosso espaço" hidden><div class="th"><h2>Nosso espaço</h2></div><div class="ep" id="ep"></div></section>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">×</button><img alt=""><p></p></div>
 
 <main class="wrap" id="app">
@@ -358,16 +358,19 @@ $("okics").onclick=function(){if(!last)return;var f=function(d,t){return d.repla
 $("okmais").onclick=function(){sel={};barb=undefined;renderBb();$("okfid").hidden=true;dia=null;hora=null;$("ok").style.display="none";$("app").style.display="block";renderSv();loadOcc().then(upd);upd();$("go").disabled=false;$("go").textContent="Confirmar agendamento";scrollTo({top:0,behavior:"smooth"})};
 
 /* galeria */
-var lb=$("lb");document.querySelector(".trab").addEventListener("click",function(e){var b=e.target.closest("[data-f]");if(!b)return;lb.querySelector("img").src="img/"+b.dataset.f+".jpg";lb.querySelector("p").textContent=b.dataset.c;lb.classList.add("on")});
+var lb=$("lb");function openLb(e){var b=e.target.closest("[data-u]");if(!b)return;lb.querySelector("img").src=b.dataset.u;lb.querySelector("p").textContent="";lb.classList.add("on")}document.querySelector(".trab").addEventListener("click",openLb);document.querySelector(".amb").addEventListener("click",openLb);
+ function drawFotos(L){var T=(L||[]).filter(function(f){return f.tipo!=="espaco"}),E=(L||[]).filter(function(f){return f.tipo==="espaco"});function esc(u){return String(u).replace(/"/g,"&quot;")}
+  $("tr").innerHTML=T.map(function(f){return '<button type="button" data-u="'+esc(f.url)+'"><img src="'+esc(f.url)+'" alt="Corte feito na barbearia do Daniel" loading="lazy"></button>'}).join("");document.querySelector(".trab").hidden=!T.length;
+  $("ep").innerHTML=E.map(function(f){return '<button type="button" data-u="'+esc(f.url)+'"><img src="'+esc(f.url)+'" alt="Espaço da barbearia" loading="lazy"></button>'}).join("");document.querySelector(".amb").hidden=!E.length}
 lb.addEventListener("click",function(e){if(e.target===lb||e.target.tagName==="BUTTON")lb.classList.remove("on")});
 addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
 
 /* início */
 $("wd").innerHTML=WD.map(function(w){return '<span class="wd">'+w+'</span>'}).join("");
-rpc("dsb_publico").then(function(d){D=d;var h=pd(d.hoje);ym={y:h.getFullYear(),m:h.getMonth()};
+rpc("dsb_publico").then(function(d){D=d;drawFotos(d.fotos);var h=pd(d.hoje);ym={y:h.getFullYear(),m:h.getMonth()};
  if(d.config.aviso){$("aviso").textContent=d.config.aviso;$("aviso").style.display="block"}
  renderSv();renderBb();if(D.barbeiros.length===1){barb=D.barbeiros[0].id;$("sb").hidden=true;["s2","s3","s4"].forEach(function(id,i){var n=$(id).querySelector(".sh i");if(n)n.textContent=String(i+2)})}renderCal();upd();showNext();loadOcc();fidCheck();
- function refresh(){if(document.hidden||$("ok").style.display==="block")return;rpc("dsb_publico").then(function(n){var ch=JSON.stringify(n.servicos)!==JSON.stringify(D.servicos)||JSON.stringify(n.barbeiros)!==JSON.stringify(D.barbeiros);D=n;
+ function refresh(){if(document.hidden||$("ok").style.display==="block")return;rpc("dsb_publico").then(function(n){var ch=JSON.stringify(n.servicos)!==JSON.stringify(D.servicos)||JSON.stringify(n.barbeiros)!==JSON.stringify(D.barbeiros);D=n;drawFotos(n.fotos);
   Object.keys(sel).forEach(function(k){var s=n.servicos.filter(function(x){return String(x.id)===k})[0];if(s)sel[k]=s;else delete sel[k]});if(ch){renderSv();renderBb()}upd()}).catch(function(){});loadOcc()}
  setInterval(refresh,30000);document.addEventListener("visibilitychange",function(){if(!document.hidden)refresh()});
 }).catch(function(){$("svs").innerHTML='<p class="vazio">Não foi possível carregar. Verifique sua internet e recarregue a página.</p>'});
