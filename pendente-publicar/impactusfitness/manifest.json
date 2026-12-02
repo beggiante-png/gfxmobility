@@ -19,13 +19,13 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "182fa709e4d3ad7d141247fc170e48315b92fc35",
-   "size": 228395
+   "sha": "db7c9d9bf5053d3416b9aa9f05de550f020159ab",
+   "size": 236933
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "87f1937afdbe048aee1b06c514302c2e21de6073",
-   "size": 215385
+   "sha": "63eb2d9c2c8a7cbb67cb8b068a27a8a4a07721fe",
+   "size": 215403
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -34,8 +34,8 @@
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "1ac7cb422981599701cbd2a3e7dd40b3f7d4ea91",
-   "size": 693
+   "sha": "f2d97113ca3af446259aed182dcfa3b16d900b15",
+   "size": 722
   },
   {
    "file": ".vercel/output/static/admin/index.html",
@@ -54,8 +54,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/t_big.jpg",
-   "sha": "80b4d0167673c9a246b25a4e0c042ae8c5c706e3",
-   "size": 89665
+   "sha": "4741bc8897f34534309afdbbe0a4e365103e3b75",
+   "size": 111326
   },
   {
    "file": ".vercel/output/static/fotos/p_whey.jpg",
@@ -86,6 +86,11 @@
    "file": ".vercel/output/static/fotos/t_about.jpg",
    "sha": "611165a14b17f4aae895fecbcb376de33bac58cb",
    "size": 186413
+  },
+  {
+   "file": ".vercel/output/static/fotos/promo.jpg",
+   "sha": "35ce19f358793696c9f467543a9dd18db9bcb343",
+   "size": 308961
   },
   {
    "file": ".vercel/output/static/fotos/p_marmita.jpg",
