@@ -1,0 +1,36 @@
+{
+"name": "barbeariadanielsantos",
+"project": null,
+"files": [
+{
+"file": "index.html",
+"sha": "902437e8240427a69a0c25251c0583ae06ea6ad5",
+"size": 32553
+},
+{
+"file": "painel.html",
+"sha": "2cbd740468177d26880b3014920fa5ca13b747db",
+"size": 59264
+},
+{
+"file": "img/perfil.jpg",
+"sha": "63b38bd102cec9116e767a38093e5efcb54502f8",
+"size": 38944
+},
+{
+"file": "img/og.jpg",
+"sha": "5e72af6e851b94cc5d0cd079805c3c1b29db7f84",
+"size": 57394
+},
+{
+"file": "img/icon-192.png",
+"sha": "c6ad4a7df8a47281dcead794a876d00c764ab362",
+"size": 5300
+},
+{
+"file": "img/apple-touch-icon.png",
+"sha": "cdfea7cd2ac88028329fba03cc0e153f18d6724d",
+"size": 4986
+}
+]
+}
