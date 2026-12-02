@@ -1,0 +1,86 @@
+{
+ "name": "acaidamik",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "54566fa503e4b6a7c1c5115de90be58f8cf44e09",
+   "size": 290815
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "3228aeb89534966799f69ff1be2eef3fa938c6b8",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "a1156c4aafb1adc9c705b962b8b75633440bffdf",
+   "size": 171132
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "c521871723fb53221c96651977781a18397f1355",
+   "size": 177217
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "223d54e80b191cbf4901905ee924909c373ad01d",
+   "size": 61642
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "a6db937180e6be4df2d6efe363428b46eb93053f",
+   "size": 709
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "0ff135816986731a29ab766415782da3583ea921",
+   "size": 347
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "0ff135816986731a29ab766415782da3583ea921",
+   "size": 347
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c550.jpg",
+   "sha": "75641ec267a247fa240fa22d03dfaf73947dab16",
+   "size": 131516
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c770.jpg",
+   "sha": "4d6aacc380a5773859adfafd92bb70f23d9a4e0c",
+   "size": 134883
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "16e627fd246a570daaefd6f3e44dd7223b4dbe65",
+   "size": 222894
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c1l.jpg",
+   "sha": "cbf7ac10cd17cf18dd16f7c04246a34b37f474b2",
+   "size": 135050
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c330.jpg",
+   "sha": "0e5ceae15f5f01ec720a2cd477b8fd324c7c30ea",
+   "size": 134041
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "54566fa503e4b6a7c1c5115de90be58f8cf44e09",
+   "size": 290815
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  }
+ ]
+}
