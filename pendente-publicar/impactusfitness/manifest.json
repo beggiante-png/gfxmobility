@@ -1,0 +1,111 @@
+{
+ "name": "impactusfitness",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "0e958b19d4342a21e6b7cd179486f6fcc44aa411",
+   "size": 233120
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "0ea6aaaeace410205076408af0c6c8ce337c8570",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "182fa709e4d3ad7d141247fc170e48315b92fc35",
+   "size": 228395
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "87f1937afdbe048aee1b06c514302c2e21de6073",
+   "size": 215385
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "96830c7d103b66dd4015ef6a918f5ee58edd259a",
+   "size": 53483
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "1ac7cb422981599701cbd2a3e7dd40b3f7d4ea91",
+   "size": 693
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "c1bf6ea3d0be9f3077c90ee8ba84c4185a61da00",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "c1bf6ea3d0be9f3077c90ee8ba84c4185a61da00",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_coq.jpg",
+   "sha": "f69f4852d19ba593446d67ebb0f49778d6533181",
+   "size": 54539
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "80b4d0167673c9a246b25a4e0c042ae8c5c706e3",
+   "size": 89665
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_whey.jpg",
+   "sha": "e952aa0650c832f498f5ff1780a175153743411e",
+   "size": 72497
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bomba.jpg",
+   "sha": "4828cdc367c12d4de2319f98f334d3fec2b6ee1e",
+   "size": 62765
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "0e958b19d4342a21e6b7cd179486f6fcc44aa411",
+   "size": 233120
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tapioca.jpg",
+   "sha": "0e46a419d9fc8b491d95614c0285b080e4822f77",
+   "size": 118872
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_lanche.jpg",
+   "sha": "641005716d824e86f0078828438eff9efa5a6f43",
+   "size": 168659
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "611165a14b17f4aae895fecbcb376de33bac58cb",
+   "size": 186413
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_marmita.jpg",
+   "sha": "ca61183464dfa90b3686cfcc9281186a61a96f4c",
+   "size": 142171
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pre.jpg",
+   "sha": "343d2a66fa9c574e8ed1fb0ff83d1fc148f79807",
+   "size": 127218
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "b02566209a8e482c7d29348307bebff94428ec4c",
+   "size": 171947
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tere.jpg",
+   "sha": "081c1655b934ac11169f7e21269e9ba2f74f7825",
+   "size": 179549
+  }
+ ]
+}
