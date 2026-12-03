@@ -218,8 +218,21 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
       <p class="sm">Desligue para tirar um barbeiro do site sem perder o histórico.</p>
     </div>
     <button class="btn" id="csave" style="width:100%">Salvar funcionamento</button><div class="msg" id="cmsg"></div>
-    <details class="card" style="margin-top:16px"><summary>🔒 Trocar senha e e-mail do painel</summary>
-      <div style="margin-top:12px"><p class="sm" style="margin:0 0 10px">E-mail atual: <b id="curmail">…</b></p><label class="f"><span>Novo e-mail</span><input type="email" id="ne" autocomplete="email" inputmode="email" placeholder="novo@email.com"></label><label class="f"><span>Senha atual (para confirmar)</span><input type="password" id="nep" autocomplete="current-password"></label><button class="btn g" id="neb" style="width:100%">Trocar e-mail</button><div class="msg" id="nem"></div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><label class="f"><span>Nova senha (mínimo 8)</span><input type="password" id="np" autocomplete="new-password"></label><button class="btn g" id="npb" style="width:100%">Trocar senha</button><div class="msg" id="npm"></div></div>
+    <details class="card" style="margin-top:16px" id="acesso"><summary>🔒 Trocar senha e e-mail do painel</summary>
+      <div style="margin-top:12px">
+        <p class="sm" style="margin:0 0 10px">E-mail atual: <b id="curmail">…</b></p>
+        <div class="msg e" id="shmsg" hidden style="margin:0 0 12px;line-height:1.45">⚠️ Este painel ainda usa o <b>mesmo login de outros painéis</b>. Para ter e-mail e senha <b>só do Adonis</b>, preencha o bloco abaixo uma vez. Os outros painéis não mudam.</div>
+        <b>📧 Trocar e-mail (e senha) só deste painel</b>
+        <label class="f"><span>Novo e-mail</span><input type="email" id="ne" autocomplete="email" inputmode="email" placeholder="novo@email.com"></label>
+        <label class="f"><span>Nova senha (opcional, mínimo 8)</span><input type="password" id="nes" autocomplete="new-password" placeholder="deixe vazio para manter a senha atual"></label>
+        <label class="f"><span>Senha atual (para confirmar)</span><input type="password" id="nep" autocomplete="current-password"></label>
+        <button class="btn g" id="neb" style="width:100%">Salvar e-mail</button><div class="msg" id="nem"></div>
+        <div id="pwbox"><hr style="border:0;border-top:1px solid var(--line);margin:16px 0">
+          <b>🔑 Trocar só a senha</b>
+          <label class="f"><span>Senha atual</span><input type="password" id="npa" autocomplete="current-password"></label>
+          <label class="f"><span>Nova senha (mínimo 8)</span><input type="password" id="np" autocomplete="new-password"></label>
+          <button class="btn g" id="npb" style="width:100%">Trocar senha</button><div class="msg" id="npm"></div></div>
+      </div>
     </details>
   </section>
 
@@ -417,15 +430,21 @@ $("csave").onclick=function(){var dias=[].map.call(document.querySelectorAll("#c
  var b=this;b.disabled=true;sb.from("adn_barbeiros").upsert(bb).then(function(rb){if(rb.error){b.disabled=false;return msg("cmsg","Erro: "+rb.error.message)}
  sb.from("adn_config").update({fidelidade_n:fid,dias:dias,abre:ab,fecha:fe,almoco_ini:ai||null,almoco_fim:af||null,intervalo_min:+$("civ").value,meses:+$("cme").value,whatsapp:wa||null,aviso:$("cav").value.trim()||null}).eq("id",1).then(function(r){b.disabled=false;
   if(r.error)return msg("cmsg","Erro: "+r.error.message);msg("cmsg","Salvo ✓ O site já está atualizado.",1);loadCfg()})})};
-$("npb").onclick=function(){var p=$("np").value;if(p.length<8)return msg("npm","A senha precisa de pelo menos 8 caracteres.");sb.auth.updateUser({password:p}).then(function(r){if(r.error)return msg("npm","Erro: "+r.error.message);$("np").value="";msg("npm","Senha trocada ✓ Use a nova no próximo acesso.",1)})};
+var SHARED=null;
+function checkShared(){return sb.rpc("adn_conta_compartilhada").then(function(r){SHARED=!r.error&&r.data===true;$("shmsg").hidden=!SHARED;$("pwbox").hidden=!!SHARED;$("pwbox").style.display=SHARED?"none":""})["catch"](function(){})}
+$("acesso").addEventListener("toggle",function(){if(this.open)checkShared()});
+$("npb").onclick=function(){var a=$("npa").value,n=$("np").value,b=this;if(!a)return msg("npm","Digite a senha atual para confirmar.");if(n.length<8)return msg("npm","A nova senha precisa de pelo menos 8 caracteres.");
+ b.disabled=true;sb.rpc("adn_trocar_senha",{p_atual:a,p_nova:n}).then(function(r){b.disabled=false;
+  if(r.error){var m=String(r.error.message||"Erro").replace(/^.*?: /,"");if(/^COMPARTILHADA/.test(m)){SHARED=true;checkShared();m=m.replace(/^COMPARTILHADA:\s*/,"")}return msg("npm",m)}
+  $("np").value="";$("npa").value="";msg("npm","Senha trocada ✓ Use a nova no próximo acesso.",1)})};
 
-$("neb").onclick=function(){var e=$("ne").value.trim().toLowerCase(),p=$("nep").value,b=this;
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e))return msg("nem","Digite um e-mail válido.");if(!p)return msg("nem","Digite a senha atual para confirmar.");
- b.disabled=true;sb.rpc("adn_trocar_email",{p_email:e,p_senha:p}).then(function(r){b.disabled=false;
+$("neb").onclick=function(){var e=$("ne").value.trim().toLowerCase(),p=$("nep").value,ns=$("nes").value,b=this;
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e))return msg("nem","Digite um e-mail válido.");if(!p)return msg("nem","Digite a senha atual para confirmar.");if(ns&&ns.length<8)return msg("nem","A nova senha precisa de pelo menos 8 caracteres.");
+ b.disabled=true;sb.rpc("adn_trocar_email",{p_email:e,p_senha:p,p_nova:ns||null}).then(function(r){b.disabled=false;
   if(r.error)return msg("nem",String(r.error.message||"Erro").replace(/^.*?: /,""));
-  try{localStorage.setItem("adn_email",e)}catch(x){}$("ne").value="";$("nep").value="";
+  try{localStorage.setItem("adn_email",e)}catch(x){}$("ne").value="";$("nep").value="";$("nes").value="";
   msg("nem","E-mail trocado ✓ Entrando com o novo e-mail…",1);
-  sb.auth.signOut().then(function(){return sb.auth.signInWithPassword({email:e,password:p})}).then(function(x){if(x&&!x.error){toast("Pronto! Agora o login é "+e);start()}else{show(false);$("le").value=e;$("lm").textContent="Entre com o novo e-mail e a mesma senha."}})})};
+  sb.auth.signOut().then(function(){return sb.auth.signInWithPassword({email:e,password:ns||p})}).then(function(x){if(x&&!x.error){toast("Pronto! Agora o login é "+e);start()}else{show(false);$("le").value=e;$("lm").textContent=ns?"Entre com o novo e-mail e a nova senha.":"Entre com o novo e-mail e a mesma senha."}})})};
 
 /* faturamento */
 var per="semana",rB=0;
