@@ -9,8 +9,8 @@
   },
   {
    "file": "painel.html",
-   "sha": "76179528c1105e72e41f66e6c7ac9c17748b1c74",
-   "size": 62412
+   "sha": "ece42e0b068656fa95d71ab93e815660a1ddaa2b",
+   "size": 70158
   },
   {
    "file": "img/perfil.jpg",
@@ -51,6 +51,26 @@
    "file": "img/apple-touch-icon.png",
    "sha": "aeb43b2583de8f35895973ba5ca4fc15f1299e6e",
    "size": 20938
+  },
+  {
+   "file": "painel.webmanifest",
+   "sha": "4d6a736d557c2c88cec943a97f7af90db9580066",
+   "size": 657
+  },
+  {
+   "file": "painel-sw.js",
+   "sha": "f79398cf833853e24bf4f6284f3d5f0fa8e90b5d",
+   "size": 1207
+  },
+  {
+   "file": "img/icon-512.png",
+   "sha": "5f7289cd1829249e5649dfbcf70184401683d9cd",
+   "size": 118982
+  },
+  {
+   "file": "img/icon-maskable-512.png",
+   "sha": "e9f5298a78f5a8e68d8695c95dbefda9b96e073e",
+   "size": 80314
   }
  ]
 }

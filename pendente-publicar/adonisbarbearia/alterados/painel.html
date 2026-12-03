@@ -8,6 +8,11 @@
 <meta name="theme-color" content="#0f0d0c">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="painel.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Painel Adônis">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0b0b0c;--card:#18181b;--card2:#202024;--line:#303035;--tx:#f4f4f5;--mut:#a5a5ad;--red:#e9e9ec;--gold:#cfd0d6;--ok:#3fbf7f;--warn:#e9a23b}
@@ -128,7 +133,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.e{background:#8b2a24}
 h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;letter-spacing:.06em!important}#login h1 span,.top h1 span{color:var(--gold)!important}.dnav b{font:500 20px "Cinzel",serif!important}
 .sv-trash{}.svr .head{align-items:center}.trash{flex:none;border:1px solid var(--line);background:#ffffff10;color:var(--tx);border-radius:12px;min-width:44px;height:44px;font-size:18px;padding:0 10px}.trash.armed{background:#7a1f1f;border-color:#c33;font-size:13px;font-weight:700;white-space:nowrap}
-.ftc{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.ftc img{width:92px;height:122px;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftc .col{display:grid;gap:8px}.ftc .row{display:flex;gap:6px;flex-wrap:wrap}.ftc .row .btn{padding:8px 11px;font-size:13px}.ftup{cursor:pointer}.mch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.mpv{background:#0b3d2e;border:1px solid #14634a;color:#e9fff5;border-radius:14px 14px 4px 14px;padding:12px 14px;white-space:pre-wrap;word-break:break-word;font-size:14.5px;line-height:1.45}#mtx{background:#0b0b0c;border:1px solid var(--line);color:#fff;border-radius:10px;padding:10px;font:inherit;font-size:16px}</style>
+.ftc{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.ftc img{width:92px;height:122px;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftc .col{display:grid;gap:8px}.ftc .row{display:flex;gap:6px;flex-wrap:wrap}.ftc .row .btn{padding:8px 11px;font-size:13px}.ftup{cursor:pointer}.mch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.mpv{background:#0b3d2e;border:1px solid #14634a;color:#e9fff5;border-radius:14px 14px 4px 14px;padding:12px 14px;white-space:pre-wrap;word-break:break-word;font-size:14.5px;line-height:1.45}#mtx{background:#0b0b0c;border:1px solid var(--line);color:#fff;border-radius:10px;padding:10px;font:inherit;font-size:16px}.pbn{display:flex;align-items:center;gap:10px;background:#12261c;border:1px solid #1f5a3c;color:#dff7ea;border-radius:14px;padding:10px 12px;margin-bottom:12px;font-size:14px;line-height:1.35}.pbn span{flex:1}.pbn .pbx{border:0;background:none;color:#dff7ea;font-size:24px;line-height:1;padding:0 4px;cursor:pointer}</style>
 </head>
 <body>
 
@@ -148,6 +153,7 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
 
   <!-- AGENDA -->
   <section class="pane wrap on" id="p-agenda">
+    <div class="pbn" id="pushban" hidden><span>🔔 Receba um aviso no celular quando entrar um agendamento.</span><button type="button" class="btn sm2" id="pushban-go">Ativar</button><button type="button" class="pbx" id="pushban-x" aria-label="Dispensar">×</button></div>
     <div class="bsel" id="bsel" role="tablist" aria-label="Barbeiro"></div>
     <div class="dnav"><button id="dp" aria-label="Dia anterior">‹</button><b id="dl"></b><button id="dn" aria-label="Próximo dia">›</button></div>
     <div class="row" style="margin:-4px 0 10px;justify-content:center;gap:8px"><button class="ib" id="dh">Hoje</button><input type="date" id="dpick" style="width:auto;padding:7px 10px;font-size:14px"></div>
@@ -222,6 +228,19 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
       <p class="sm" id="cfidst" style="margin:6px 0 0"></p>
       <label class="f" id="cfidbox" style="margin-top:8px"><span>A cada quantos atendimentos o cliente ganha 1 corte grátis?</span><input id="cfid" type="number" min="1" max="50" inputmode="numeric"></label>
       <p class="sm">O sistema conta sozinho pelo WhatsApp do cliente. Só contam os marcados como <b>Atendido</b>.</p>
+    </div>
+    <div class="card" id="pushcard">
+      <b>🔔 Notificações de novos agendamentos</b>
+      <p class="sm" style="margin:6px 0 10px">Quando um cliente agenda pelo site, o celular recebe um aviso na hora, mesmo com o painel fechado e o celular bloqueado.</p>
+      <div id="pushst" class="sm" style="margin-bottom:10px"></div>
+      <div id="pushios" class="sm" hidden style="background:#1c1c20;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px;line-height:1.5"><b>No iPhone, primeiro instale o painel:</b><br>1. Abra este painel no <b>Safari</b>.<br>2. Toque em <b>Compartilhar</b> (o quadrado com a seta para cima).<br>3. Toque em <b>Adicionar à Tela de Início</b> e depois em <b>Adicionar</b>.<br>4. Feche o Safari e abra o painel pelo <b>ícone novo</b> na tela de início.<br>5. Volte aqui, em Horários, e toque em <b>Ativar notificações</b>.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="btn" id="pushon" style="flex:1;min-width:150px">Ativar notificações</button>
+        <button type="button" class="btn g" id="pushtest" style="flex:1;min-width:150px" hidden>Enviar notificação de teste</button>
+        <button type="button" class="btn g" id="pushoff" style="flex:1;min-width:150px" hidden>Desligar neste aparelho</button>
+        <button type="button" class="btn g" id="pwainst" style="flex:1;min-width:150px" hidden>📲 Instalar painel no celular</button>
+      </div>
+      <div class="msg" id="pushmsg"></div>
     </div>
     <div class="card">
       <b>💬 Mensagem do agendamento</b>
@@ -317,7 +336,7 @@ $("lf").onsubmit=function(e){e.preventDefault();var b=$("lb");b.disabled=true;$(
 $("sair").onclick=function(){sb.auth.signOut().then(function(){clearInterval(poll);show(false)})};
 sb.auth.getSession().then(function(r){if(r.data.session)start();else show(false)});
 
-function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
+function start(){show(true);pushLoad();sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
 
 /* abas */
 $("tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.setAttribute("aria-selected",x===b)});
@@ -487,6 +506,42 @@ $("cfidon").onchange=function(){var t=this,on=t.checked,v=parseInt($("cfid").val
  sb.from("adn_config").update({fidelidade_n:n,fidelidade_lembrado:cur}).eq("id",1).then(function(r){t.disabled=false;
   if(r.error){t.checked=!on;drawFid();return toast("Não salvou: "+r.error.message,1)}
   CFG.fidelidade_n=n;CFG.fidelidade_lembrado=cur;$("cfid").value=cur;drawFid();toast(on?"Cartão fidelidade LIGADO ✓ O site já mostra":"Cartão fidelidade DESLIGADO ✓ Saiu do site")})};
+
+/* notificações push (aviso de novo agendamento) */
+var VAPID="BIefAqeLSTOjGxNT01hxmRT5wFvWigZRFwiNtBE5qEk1eYQSbaKGuWnRmCUWlrqlePqmf5WIGoc0NPY0Z88vTd0",DEFERRED=null,PUSHSUB=null;
+function b64u(s){var p="=".repeat((4-s.length%4)%4),b=(s+p).replace(/-/g,"+").replace(/_/g,"/"),r=atob(b),o=new Uint8Array(r.length);for(var i=0;i<r.length;i++)o[i]=r.charCodeAt(i);return o}
+function isIOS(){return /iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1)}
+function isStandalone(){return !!(window.navigator.standalone||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches))}
+function pushOk(){return "serviceWorker" in navigator&&"PushManager" in window&&"Notification" in window}
+function aparelho(){var u=navigator.userAgent,n=/iPhone|iPad|iPod/.test(u)?"iPhone":/Android/.test(u)?"Android":"Computador";return n+" · "+new Date().toLocaleDateString("pt-BR")}
+function pushReg(){return navigator.serviceWorker.register("/painel-sw.js").then(function(){return navigator.serviceWorker.ready})}
+function pushSave(sub){var j=sub.toJSON();return sb.from("adn_push").upsert({endpoint:j.endpoint,p256dh:j.keys.p256dh,auth:j.keys.auth,aparelho:aparelho()},{onConflict:"endpoint"})}
+function pushDraw(){var need=isIOS()&&!isStandalone(),ok=pushOk(),perm=ok?Notification.permission:"unsupported",on=!!PUSHSUB&&perm==="granted";
+ $("pushios").hidden=!(need&&!ok);$("pushon").hidden=on||!ok||perm==="denied";$("pushtest").hidden=!on;$("pushoff").hidden=!on;$("pwainst").hidden=!DEFERRED||isStandalone();
+ var t;if(on)t='<b style="color:#5cd68f">Ligadas neste aparelho ✓</b> Você vai receber um aviso a cada novo agendamento do site.';
+ else if(perm==="denied")t='<b style="color:#ff8a80">Bloqueadas.</b> O celular está bloqueando as notificações deste painel. Libere nas configurações do celular (ou do navegador) para este site e volte aqui.';
+ else if(need&&!ok)t='<b style="color:var(--gold)">Falta instalar o painel na tela de início</b> (passo a passo abaixo). O iPhone só libera notificações para aplicativos instalados.';
+ else if(!ok)t='<b style="color:var(--gold)">Este navegador não aceita notificações.</b> Use o Chrome no Android, ou instale o painel na tela de início do iPhone (iOS 16.4 ou mais novo).';
+ else t='<b>Desligadas neste aparelho.</b> Toque em Ativar notificações.';
+ $("pushst").innerHTML=t;
+ var ban=$("pushban");try{ban.hidden=on||perm==="denied"||localStorage.getItem("adn_pushban")==="1"||(!ok&&!(need))}catch(e){ban.hidden=on||perm==="denied"||(!ok&&!need)}}
+function pushLoad(){if(!pushOk()){PUSHSUB=null;pushDraw();return Promise.resolve()}
+ return navigator.serviceWorker.getRegistration("/").then(function(r){return r?r.pushManager.getSubscription():null}).then(function(s){PUSHSUB=s;pushDraw();
+  if(s&&Notification.permission==="granted")Promise.resolve(pushSave(s))["catch"](function(){})})["catch"](function(){pushDraw()})}
+$("pushon").onclick=function(){var b=this;if(!pushOk())return pushDraw();b.disabled=true;$("pushmsg").textContent="";
+ Notification.requestPermission().then(function(perm){if(perm!=="granted"){b.disabled=false;pushDraw();if(perm==="denied")msg("pushmsg","As notificações foram bloqueadas. Libere nas configurações do celular para este site.");return}
+  return pushReg().then(function(reg){return reg.pushManager.getSubscription().then(function(s){return s||reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64u(VAPID)})})}).then(function(sub){PUSHSUB=sub;return pushSave(sub)}).then(function(r){b.disabled=false;
+   if(r&&r.error){PUSHSUB=null;pushDraw();return msg("pushmsg","Não foi possível salvar: "+r.error.message)}
+   pushDraw();msg("pushmsg","Notificações ligadas ✓ Toque em \"Enviar notificação de teste\" para conferir.",1);toast("Notificações ligadas ✓")})})
+ ["catch"](function(e){b.disabled=false;pushDraw();msg("pushmsg","Não foi possível ligar: "+String(e&&e.message||e).slice(0,120))})};
+$("pushtest").onclick=function(){var b=this;b.disabled=true;sb.rpc("adn_push_teste").then(function(r){b.disabled=false;
+ if(r.error)return msg("pushmsg",String(r.error.message||"Erro").replace(/^.*?: /,""));msg("pushmsg","Teste enviado ✓ O aviso deve chegar em alguns segundos. Se não chegar, confira as configurações de notificação do celular.",1)})};
+$("pushoff").onclick=function(){var b=this,s=PUSHSUB;if(!s)return pushDraw();b.disabled=true;var ep=s.endpoint;
+ s.unsubscribe().then(function(){return sb.from("adn_push").delete().eq("endpoint",ep)}).then(function(){b.disabled=false;PUSHSUB=null;pushDraw();msg("pushmsg","Notificações desligadas neste aparelho.",1)})["catch"](function(){b.disabled=false;msg("pushmsg","Não foi possível desligar. Tente de novo.")})};
+window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();DEFERRED=e;pushDraw()});
+$("pwainst").onclick=function(){if(!DEFERRED)return;DEFERRED.prompt();DEFERRED.userChoice.then(function(){DEFERRED=null;pushDraw()})};
+$("pushban-go").onclick=function(){var t=document.querySelector('#tabs [data-t="horarios"]');if(t)t.click();setTimeout(function(){$("pushcard").scrollIntoView({behavior:"smooth",block:"center"})},150)};
+$("pushban-x").onclick=function(){try{localStorage.setItem("adn_pushban","1")}catch(e){}$("pushban").hidden=true};
 
 /* horários */
 function renderCfg(){if(!CFG)return;$("cdias").innerHTML=WD.map(function(w,i){return '<label><input type="checkbox" value="'+i+'"'+(CFG.dias.indexOf(i)>=0?" checked":"")+'> '+w+'</label>'}).join("");
