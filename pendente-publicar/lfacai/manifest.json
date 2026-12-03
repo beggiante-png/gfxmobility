@@ -1,81 +1,86 @@
 {
- "name": "lfacai",
- "project": null,
- "files": [
-  {
-   "file": ".vercel/output/config.json",
-   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
-   "size": 326
-  },
-  {
-   "file": ".vercel/output/static/icone-512.png",
-   "sha": "0b94bec6974a5f155824366811645ffd3e767686",
-   "size": 377821
-  },
-  {
-   "file": ".vercel/output/static/sw.js",
-   "sha": "de6b00c26aa698ff9c1c227f3c7b86ffd7d026f6",
-   "size": 1041
-  },
-  {
-   "file": ".vercel/output/static/index.html",
-   "sha": "54365a923ea46e763015e248a7b18a07823fccc4",
-   "size": 167891
-  },
-  {
-   "file": ".vercel/output/static/painel.html",
-   "sha": "30bb40b7ddf6d4b2ff844a7079ce866b66604332",
-   "size": 172831
-  },
-  {
-   "file": ".vercel/output/static/icone-192.png",
-   "sha": "bba9153358fc8f34eb06b6b11ba5156ff9f84612",
-   "size": 73188
-  },
-  {
-   "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "adddc453ed58cf023cd82dae875a4af08036a4fd",
-   "size": 675
-  },
-  {
-   "file": ".vercel/output/static/admin/index.html",
-   "sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
-   "size": 343
-  },
-  {
-   "file": ".vercel/output/static/adm/index.html",
-   "sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
-   "size": 343
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_c770.jpg",
-   "sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
-   "size": 118827
-  },
-  {
-   "file": ".vercel/output/static/fotos/t_big.jpg",
-   "sha": "460bfc0191972a1c21ebd343bd104feb4c99f01a",
-   "size": 162910
-  },
-  {
-   "file": ".vercel/output/static/fotos/logo.png",
-   "sha": "0b94bec6974a5f155824366811645ffd3e767686",
-   "size": 377821
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_c400.jpg",
-   "sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
-   "size": 118827
-  },
-  {
-   "file": ".vercel/output/static/fotos/t_about.jpg",
-   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
-   "size": 267317
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_garrafa.jpg",
-   "sha": "57b5c65b6bb83496afd15741ca99a7796d7924bd",
-   "size": 174613
-  }
- ]
+"name": "lfacai",
+"project": null,
+"files": [
+{
+"file": ".vercel/output/config.json",
+"sha": "1081c780b93024b83f5e3eb11801b646af116181",
+"size": 326
+},
+{
+"file": ".vercel/output/static/icone-512.png",
+"sha": "0b94bec6974a5f155824366811645ffd3e767686",
+"size": 377821
+},
+{
+"file": ".vercel/output/static/sw.js",
+"sha": "8e8bbd276e4cee0530fa149dc3c108467aed0752",
+"size": 1041
+},
+{
+"file": ".vercel/output/static/index.html",
+"sha": "0a06b0ea334bb493b15c5050e3a38da61cd7abb3",
+"size": 167889
+},
+{
+"file": ".vercel/output/static/painel.html",
+"sha": "30bb40b7ddf6d4b2ff844a7079ce866b66604332",
+"size": 172831
+},
+{
+"file": ".vercel/output/static/icone-192.png",
+"sha": "bba9153358fc8f34eb06b6b11ba5156ff9f84612",
+"size": 73188
+},
+{
+"file": ".vercel/output/static/manifest.webmanifest",
+"sha": "adddc453ed58cf023cd82dae875a4af08036a4fd",
+"size": 675
+},
+{
+"file": ".vercel/output/static/admin/index.html",
+"sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
+"size": 343
+},
+{
+"file": ".vercel/output/static/adm/index.html",
+"sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
+"size": 343
+},
+{
+"file": ".vercel/output/static/fotos/p_c770.jpg",
+"sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
+"size": 118827
+},
+{
+"file": ".vercel/output/static/fotos/t_big.jpg",
+"sha": "460bfc0191972a1c21ebd343bd104feb4c99f01a",
+"size": 162910
+},
+{
+"file": ".vercel/output/static/fotos/logo.png",
+"sha": "0b94bec6974a5f155824366811645ffd3e767686",
+"size": 377821
+},
+{
+"file": ".vercel/output/static/fotos/p_c400.jpg",
+"sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
+"size": 118827
+},
+{
+"file": ".vercel/output/static/fotos/t_about.jpg",
+"sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+"size": 267317
+},
+{
+"file": ".vercel/output/static/fotos/p_garrafa.jpg",
+"sha": "57b5c65b6bb83496afd15741ca99a7796d7924bd",
+"size": 174613
+},
+{
+"file": ".vercel/output/static/fotos/t_natal.jpg",
+"sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+"size": 241970
+}
+]
 }
