@@ -127,7 +127,8 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .toast.e{background:#8b2a24}
 h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;letter-spacing:.06em!important}#login h1 span,.top h1 span{color:var(--gold)!important}.dnav b{font:500 20px "Cinzel",serif!important}
-</style>
+.sv-trash{}.svr .head{align-items:center}.trash{flex:none;border:1px solid var(--line);background:#ffffff10;color:var(--tx);border-radius:12px;min-width:44px;height:44px;font-size:18px;padding:0 10px}.trash.armed{background:#7a1f1f;border-color:#c33;font-size:13px;font-weight:700;white-space:nowrap}
+.ftc{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.ftc img{width:92px;height:122px;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftc .col{display:grid;gap:8px}.ftc .row{display:flex;gap:6px;flex-wrap:wrap}.ftc .row .btn{padding:8px 11px;font-size:13px}.ftup{cursor:pointer}</style>
 </head>
 <body>
 
@@ -185,6 +186,15 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
     <button class="btn g" id="svadd" style="width:100%;margin-bottom:10px">+ Novo serviço</button>
     <button class="btn" id="svsave" style="width:100%;position:sticky;bottom:calc(env(safe-area-inset-bottom) + 76px);z-index:5;box-shadow:0 10px 30px #000c">Salvar preços</button>
     <div class="msg" id="svmsg"></div>
+  </section>
+
+  <!-- FOTOS -->
+  <section class="pane wrap" id="p-fotos">
+    <h2 style="font-size:30px;margin-bottom:4px">Fotos da galeria</h2>
+    <p class="sm" style="margin-bottom:12px">São as fotos que aparecem em <b>Trabalhos</b> no site. Dá para adicionar várias de uma vez, trocar a ordem e excluir. O <b>nome</b> aparece embaixo da foto: para tirar o nome, apague o texto.</p>
+    <label class="btn ftup" style="display:block;text-align:center;margin-bottom:12px">+ Adicionar fotos<input id="ftadd" type="file" accept="image/*" multiple hidden></label>
+    <div id="ftlist"><p class="sm">Carregando…</p></div>
+    <div class="msg" id="ftmsg"></div>
   </section>
 
   <!-- HORÁRIOS -->
@@ -260,6 +270,7 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
 <nav class="tabs" id="tabs" hidden role="tablist">
   <button role="tab" aria-selected="true" data-t="agenda"><i>📅</i>Agenda</button>
   <button role="tab" aria-selected="false" data-t="precos"><i>💲</i>Preços</button>
+  <button role="tab" aria-selected="false" data-t="fotos"><i>📷</i>Fotos</button>
   <button role="tab" aria-selected="false" data-t="horarios"><i>🕘</i>Horários</button>
   <button role="tab" aria-selected="false" data-t="resumo"><i>💰</i>Faturamento</button>
 </nav>
@@ -298,7 +309,7 @@ function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.d
 /* abas */
 $("tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.setAttribute("aria-selected",x===b)});
  document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-"+b.dataset.t)});scrollTo(0,0);
- if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios")renderCfg();if(b.dataset.t==="resumo")loadRes()};
+ if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="fotos"){$("ftmsg").textContent="";loadFotos()}if(b.dataset.t==="horarios")renderCfg();if(b.dataset.t==="resumo")loadRes()};
 
 function loadCfg(){return Promise.all([sb.from("adn_config").select("*").eq("id",1).single(),sb.from("adn_servicos").select("*").order("ordem").order("id"),sb.from("adn_barbeiros").select("*").order("ordem").order("id")]).then(function(r){
  if(r[0].error||r[1].error||r[2].error){toast("Sem permissão. Entre de novo.",1);return}CFG=r[0].data;SV=r[1].data;BB=r[2].data;
@@ -398,7 +409,7 @@ $("blb").onclick=function(){var d1=$("bld1").value,d2=$("bld2").value||d1,i=$("b
    msg("blmsg",(hora?"Horário bloqueado ✓":dias.length>1?"Folga de "+dias.length+" dias salva ✓":"Folga salva ✓")+" Os clientes já não conseguem marcar.",1);$("bltd").checked=false;$("blm").value="";$("bli").value="";$("blf").value="";$("bld2").value="";loadProx();loadDay()})})};
 
 /* preços */
-function renderSv(){$("svmsg").textContent="";$("svlist").innerHTML=SV.map(function(s,i){return '<div class="card svr" data-i="'+i+'"><div class="head"><input data-k="nome" value="'+esc(s.nome)+'" maxlength="60" aria-label="Nome do serviço"><label class="sw" title="Ativo no site"><input type="checkbox" data-k="ativo"'+(s.ativo?" checked":"")+' aria-label="Mostrar no site"><span></span></label></div>'+
+function renderSv(){$("svmsg").textContent="";$("svlist").innerHTML=SV.map(function(s,i){return '<div class="card svr" data-i="'+i+'"><div class="head"><input data-k="nome" value="'+esc(s.nome)+'" maxlength="60" aria-label="Nome do serviço"><label class="sw" title="Ativo no site"><input type="checkbox" data-k="ativo"'+(s.ativo?" checked":"")+' aria-label="Mostrar no site"><span></span></label><button type="button" class="trash" data-trash="'+i+'" aria-label="Excluir serviço" title="Excluir serviço">🗑</button></div>'+
  '<div class="row2"><input data-k="descricao" value="'+esc(s.descricao||"")+'" maxlength="160" placeholder="Descrição (opcional)" aria-label="Descrição"><div class="pre"><input data-k="preco" inputmode="decimal" value="'+Number(s.preco).toFixed(2).replace(".",",")+'" aria-label="Preço"></div><div class="suf"><input data-k="duracao_min" inputmode="numeric" value="'+s.duracao_min+'" aria-label="Duração em minutos"></div></div>'+
  (s.id?'':'<button class="btn g sm2" data-del="'+i+'" style="justify-self:start">Remover</button>')+'</div>'}).join("")}
 function rowOf(s,i){var p=typeof s.preco==="number"?s.preco:parseFloat(String(s.preco).replace(/\s/g,"").replace(/\.(?=\d{3}(\D|$))/g,"").replace(",",".")),d=parseInt(s.duracao_min,10);
@@ -409,13 +420,36 @@ $("svlist").onchange=function(e){var c=e.target.closest(".svr"),k=e.target.datas
  if(!s.id)return;var r=rowOf(s,i);if(typeof r==="string")return msg("svmsg",r);
  sb.from("adn_servicos").update(r).eq("id",s.id).select().then(function(x){if(x.error||!x.data||!x.data.length){toast("Não salvou. Toque em Salvar preços.",1);return}
   c.classList.remove("dirty");s.preco=+x.data[0].preco;toast("✓ "+r.nome+" salvo: "+brl(r.preco)+" (já está no site)")})};
-$("svlist").onclick=function(e){var d=e.target.closest("[data-del]");if(d){SV.splice(+d.dataset.del,1);renderSv()}};
+$("svlist").onclick=function(e){var d=e.target.closest("[data-del]");if(d){SV.splice(+d.dataset.del,1);renderSv();return}
+ var t=e.target.closest("[data-trash]");if(!t)return;var i=+t.dataset.trash,s=SV[i];if(!s)return;
+ if(!s.id){SV.splice(i,1);renderSv();return}
+ if(!t.dataset.armed){t.dataset.armed="1";t.classList.add("armed");t.textContent="Excluir mesmo?";clearTimeout(t._t);t._t=setTimeout(function(){t.dataset.armed="";t.classList.remove("armed");t.textContent="🗑"},4000);return}
+ t.disabled=true;sb.from("adn_servicos").delete().eq("id",s.id).then(function(r){if(r.error){t.disabled=false;return toast("Não foi possível excluir: "+r.error.message,1)}
+  SV.splice(i,1);renderSv();toast("Serviço excluído. O histórico da agenda continua igual.")})};
 $("svadd").onclick=function(){SV.push({nome:"",descricao:"",preco:0,duracao_min:30,ativo:true,ordem:SV.length+1});renderSv();var l=$("svlist").lastElementChild;l.scrollIntoView({behavior:"smooth",block:"center"});l.querySelector("input").focus({preventScroll:true})};
 $("svsave").onclick=function(){var rows=[],bad="";SV.forEach(function(s,i){var r=rowOf(s,i);if(typeof r==="string")bad=bad||r;else rows.push(r)});
  if(bad)return msg("svmsg",bad);var b=this;b.disabled=true;
  var olds=rows.filter(function(r){return r.id}),news=rows.filter(function(r){return !r.id});
  Promise.all([olds.length?sb.from("adn_servicos").upsert(olds):Promise.resolve({}),news.length?sb.from("adn_servicos").insert(news):Promise.resolve({})]).then(function(r){b.disabled=false;
   var er=r.filter(function(x){return x.error})[0];if(er)return msg("svmsg","Erro: "+er.error.message);loadCfg().then(function(){renderSv();msg("svmsg","Preços salvos ✓ O site já está atualizado.",1);toast("Preços salvos ✓")})})};
+
+/* fotos da galeria */
+var FT=[];
+function shrinkImg(f,max){return new Promise(function(ok,no){var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);c.toBlob(function(b){b?ok(b):no(new Error("img"))},"image/jpeg",.86)};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(f)})}
+function loadFotos(){return sb.from("adn_fotos").select("*").order("ordem").order("id").then(function(r){if(r.error)return;FT=r.data||[];drawFotos()})}
+function drawFotos(){$("ftlist").innerHTML=FT.length?FT.map(function(f,i){return '<div class="card ftc" data-i="'+i+'"><img src="'+esc(f.url)+'" alt=""><div class="col"><label class="f" style="margin:0"><span>Nome (opcional)</span><input data-k="legenda" maxlength="60" value="'+esc(f.legenda||"")+'" placeholder="Sem nome"></label><div class="row"><button type="button" class="btn g" data-up="'+i+'"'+(i?"":" disabled")+' aria-label="Mover para antes">◀</button><button type="button" class="btn g" data-dn="'+i+'"'+(i<FT.length-1?"":" disabled")+' aria-label="Mover para depois">▶</button><button type="button" class="btn g" data-rm="'+i+'">🗑 Excluir</button></div></div></div>'}).join(""):'<p class="sm">Nenhuma foto na galeria. Toque em "+ Adicionar fotos".</p>'}
+function saveOrder(){var rows=FT.map(function(f,i){return{id:f.id,url:f.url,legenda:f.legenda||null,ordem:i+1}});return sb.from("adn_fotos").upsert(rows).then(function(r){if(r.error)toast("Erro ao salvar a ordem: "+r.error.message,1);else toast("Ordem salva ✓ O site já está atualizado.")})}
+$("ftlist").onchange=function(e){var c=e.target.closest(".ftc");if(!c||e.target.dataset.k!=="legenda")return;var f=FT[+c.dataset.i],v=e.target.value.trim();f.legenda=v||null;
+ sb.from("adn_fotos").update({legenda:f.legenda}).eq("id",f.id).then(function(r){if(r.error)return toast("Não salvou: "+r.error.message,1);toast(v?"Nome salvo ✓":"Nome removido ✓")})};
+$("ftlist").onclick=function(e){var u=e.target.closest("[data-up]"),d=e.target.closest("[data-dn]"),x=e.target.closest("[data-rm]");
+ if(u||d){var i=+(u?u.dataset.up:d.dataset.dn),j=u?i-1:i+1;if(j<0||j>=FT.length)return;var t=FT[i];FT[i]=FT[j];FT[j]=t;drawFotos();saveOrder();return}
+ if(!x)return;var k=+x.dataset.rm,f=FT[k];if(!f)return;
+ if(!x.dataset.armed){x.dataset.armed="1";x.textContent="Excluir mesmo?";clearTimeout(x._t);x._t=setTimeout(function(){x.dataset.armed="";x.textContent="🗑 Excluir"},4000);return}
+ x.disabled=true;sb.from("adn_fotos").delete().eq("id",f.id).then(function(r){if(r.error){x.disabled=false;return toast("Não foi possível excluir: "+r.error.message,1)}
+  var m=String(f.url).match(/\/object\/public\/adn\/(.+)$/);if(m)sb.storage.from("adn").remove([decodeURIComponent(m[1])]);
+  FT.splice(k,1);drawFotos();toast("Foto excluída ✓ Saiu do site.")})};
+$("ftadd").onchange=function(e){var files=[].slice.call(e.target.files||[]);e.target.value="";if(!files.length)return;var n=0,bad=0,base=FT.length;toast("Enviando "+files.length+(files.length>1?" fotos…":" foto…"));
+ Array.prototype.reduce.call(files,function(pr,f){return pr.then(function(){return shrinkImg(f,1200).then(function(b){var path="galeria/"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)+".jpg";return sb.storage.from("adn").upload(path,b,{contentType:"image/jpeg"}).then(function(r){if(r.error)throw r.error;var u=sb.storage.from("adn").getPublicUrl(path).data.publicUrl;return sb.from("adn_fotos").insert({url:u,ordem:base+n+1}).then(function(x){if(x.error)throw x.error;n++})})})["catch"](function(){bad++})})},Promise.resolve()).then(function(){msg("ftmsg",n+(n===1?" foto adicionada":" fotos adicionadas")+(bad?" · "+bad+" com erro":"")+". O site já mostra.",!bad);loadFotos()})};
 
 /* horários */
 function renderCfg(){if(!CFG)return;$("cdias").innerHTML=WD.map(function(w,i){return '<label><input type="checkbox" value="'+i+'"'+(CFG.dias.indexOf(i)>=0?" checked":"")+'> '+w+'</label>'}).join("");
