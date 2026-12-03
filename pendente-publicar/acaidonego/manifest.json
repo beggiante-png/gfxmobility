@@ -1,0 +1,81 @@
+{
+ "name": "acaidonego",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "3bfca24262abdfa9682dfec8080df5e55e0238bc",
+   "size": 251410
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "cf87568969dad8c6cdb25149191ebf513405710b",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "0c636f02c5d676ed05edae4b95a1cf4f43ce681e",
+   "size": 170461
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "119329ee8c758e33bcc8f03160874ad470bd526b",
+   "size": 177288
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "533d444d4962d10cc572c9efee604e4e252a7ec3",
+   "size": 56016
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "a440ae3bff5fad46dd03c5d5ee6d1d58e9b8ea21",
+   "size": 677
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "a78339f4917ccfb3863598acb10fcc24e38649ac",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "a78339f4917ccfb3863598acb10fcc24e38649ac",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c550.jpg",
+   "sha": "8975266ff05240217ea97e91c0145534410ab85b",
+   "size": 130667
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c770.jpg",
+   "sha": "a247d283470af6f93fd3b27fe2bfc874eecc673d",
+   "size": 145070
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "492534f6290b1b9079ee133f010799eede72223f",
+   "size": 245320
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c330.jpg",
+   "sha": "3d7701bb02f1dbc1c5b4953f1d429520dbba9ed5",
+   "size": 125998
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "3bfca24262abdfa9682dfec8080df5e55e0238bc",
+   "size": 251410
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  }
+ ]
+}
