@@ -14,13 +14,13 @@
 },
 {
 "file": ".vercel/output/static/sw.js",
-"sha": "810906f5b4d60a7ccaa8f3c6bbf20f1d6c8db103",
+"sha": "0519582a5110be067add02ffd3a06134c57f3584",
 "size": 1041
 },
 {
 "file": ".vercel/output/static/index.html",
-"sha": "8f89d75de9174f6e50f5b12b54edef8538a716b1",
-"size": 187633
+"sha": "4138ed2a78c3ba82cef6f2b1447a1edc9612041f",
+"size": 187634
 },
 {
 "file": ".vercel/output/static/painel.html",
@@ -81,11 +81,6 @@
 "file": ".vercel/output/static/fotos/t_natal.jpg",
 "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
 "size": 241970
-},
-{
-"file": ".vercel/output/static/fotos/t_tigela.jpg",
-"sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
-"size": 221053
 }
 ]
 }
