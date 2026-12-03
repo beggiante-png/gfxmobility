@@ -218,8 +218,9 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
       <label class="f"><span>Aviso no topo do site (opcional)</span><input id="cav" maxlength="200" placeholder="Ex.: Feriado dia 15: fechado"></label>
     </div>
     <div class="card">
-      <b>🎁 Cartão fidelidade</b>
-      <label class="f" style="margin-top:8px"><span>A cada quantos atendimentos o cliente ganha 1 corte grátis? (0 = desligado)</span><input id="cfid" type="number" min="0" max="50" inputmode="numeric"></label>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><b>🎁 Cartão fidelidade</b><label class="sw" title="Ligar ou desligar o cartão fidelidade"><input type="checkbox" id="cfidon" aria-label="Cartão fidelidade ligado"><span></span></label></div>
+      <p class="sm" id="cfidst" style="margin:6px 0 0"></p>
+      <label class="f" id="cfidbox" style="margin-top:8px"><span>A cada quantos atendimentos o cliente ganha 1 corte grátis?</span><input id="cfid" type="number" min="1" max="50" inputmode="numeric"></label>
       <p class="sm">O sistema conta sozinho pelo WhatsApp do cliente. Só contam os marcados como <b>Atendido</b>.</p>
     </div>
     <div class="card">
@@ -478,18 +479,27 @@ $("msave").onclick=function(){var v=$("mtx").value.replace(/\r/g,"").trim(),b=th
  var val=(!v||v===MSG_PADRAO)?null:v;b.disabled=true;sb.from("adn_config").update({msg_agendamento:val}).eq("id",1).then(function(r){b.disabled=false;if(r.error)return msg("mmsg","Erro: "+r.error.message);
   CFG.msg_agendamento=val;MDIRTY=false;if(!val)$("mtx").value=MSG_PADRAO;drawMsg();msg("mmsg",val?"Mensagem salva ✓ Os próximos agendamentos já usam ela.":"Voltou ao texto padrão ✓",1);toast("Mensagem salva ✓")})};
 
+/* cartão fidelidade: liga/desliga */
+function drawFid(){var on=$("cfidon").checked;$("cfidbox").style.opacity=on?"":".45";$("cfid").disabled=!on;
+ $("cfidst").innerHTML=on?"<b style=\"color:#5cd68f\">Ligado.</b> O cliente vê o cartão no site e ganha 1 corte grátis a cada "+($("cfid").value||"?")+" atendimentos. O sistema conta sozinho pelo WhatsApp do cliente. Só contam os marcados como <b>Atendido</b>.":"<b style=\"color:#ff8a80\">Desligado.</b> O cartão some do site e ninguém ganha corte grátis. Os selos já conquistados ficam guardados e voltam quando você ligar de novo."}
+$("cfid").addEventListener("input",drawFid);
+$("cfidon").onchange=function(){var t=this,on=t.checked,v=parseInt($("cfid").value,10),cur=(v>=1&&v<=50)?v:(CFG.fidelidade_n>0?CFG.fidelidade_n:(CFG.fidelidade_lembrado||10)),n=on?cur:0;drawFid();t.disabled=true;
+ sb.from("adn_config").update({fidelidade_n:n,fidelidade_lembrado:cur}).eq("id",1).then(function(r){t.disabled=false;
+  if(r.error){t.checked=!on;drawFid();return toast("Não salvou: "+r.error.message,1)}
+  CFG.fidelidade_n=n;CFG.fidelidade_lembrado=cur;$("cfid").value=cur;drawFid();toast(on?"Cartão fidelidade LIGADO ✓ O site já mostra":"Cartão fidelidade DESLIGADO ✓ Saiu do site")})};
+
 /* horários */
 function renderCfg(){if(!CFG)return;$("cdias").innerHTML=WD.map(function(w,i){return '<label><input type="checkbox" value="'+i+'"'+(CFG.dias.indexOf(i)>=0?" checked":"")+'> '+w+'</label>'}).join("");
- $("cab").value=t5(CFG.abre);$("cfe").value=t5(CFG.fecha);$("cai").value=t5(CFG.almoco_ini);$("caf").value=t5(CFG.almoco_fim);$("civ").value=CFG.intervalo_min;$("cme").value=CFG.meses;$("cwa").value=fone(CFG.whatsapp||"");$("cav").value=CFG.aviso||"";$("cfid").value=CFG.fidelidade_n;$("cmsg").textContent="";renderMsg();
+ $("cab").value=t5(CFG.abre);$("cfe").value=t5(CFG.fecha);$("cai").value=t5(CFG.almoco_ini);$("caf").value=t5(CFG.almoco_fim);$("civ").value=CFG.intervalo_min;$("cme").value=CFG.meses;$("cwa").value=fone(CFG.whatsapp||"");$("cav").value=CFG.aviso||"";$("cfidon").checked=CFG.fidelidade_n>0;$("cfid").value=CFG.fidelidade_n>0?CFG.fidelidade_n:(CFG.fidelidade_lembrado||10);drawFid();$("cmsg").textContent="";renderMsg();
  $("cbarb").innerHTML=BB.map(function(b,i){return '<div class="brow"><input data-bi="'+i+'" value="'+esc(b.nome)+'" maxlength="40" aria-label="Nome do barbeiro"><label class="sw"><input type="checkbox" data-ba="'+i+'"'+(b.ativo?" checked":"")+' aria-label="Ativo"><span></span></label></div>'}).join("")}
 $("csave").onclick=function(){var dias=[].map.call(document.querySelectorAll("#cdias input:checked"),function(x){return +x.value}),ab=$("cab").value,fe=$("cfe").value,ai=$("cai").value,af=$("caf").value,wa=$("cwa").value.replace(/\D/g,"");
  if(!dias.length)return msg("cmsg","Marque pelo menos um dia.");if(!ab||!fe||fe<=ab)return msg("cmsg","Confira o horário de abrir e fechar.");if((ai&&!af)||(!ai&&af)||(ai&&af<=ai))return msg("cmsg","Confira o horário de almoço.");
  if(wa&&wa.length<10)return msg("cmsg","WhatsApp precisa de DDD.");if(wa&&wa.length<=11)wa="55"+wa;
- var fid=parseInt($("cfid").value,10);if(!(fid>=0&&fid<=50))return msg("cmsg","Cartão fidelidade: use um número de 0 a 50.");
+ var fon=$("cfidon").checked,fid=fon?parseInt($("cfid").value,10):0;if(fon&&!(fid>=1&&fid<=50))return msg("cmsg","Cartão fidelidade: use um número de 1 a 50, ou desligue o cartão.");
  var bb=BB.map(function(b,i){return{id:b.id,nome:document.querySelector('[data-bi="'+i+'"]').value.trim(),ativo:document.querySelector('[data-ba="'+i+'"]').checked,ordem:b.ordem}});
  if(bb.some(function(b){return !b.nome}))return msg("cmsg","Todo barbeiro precisa de nome.");if(!bb.some(function(b){return b.ativo}))return msg("cmsg","Deixe pelo menos um barbeiro ligado.");
  var b=this;b.disabled=true;sb.from("adn_barbeiros").upsert(bb).then(function(rb){if(rb.error){b.disabled=false;return msg("cmsg","Erro: "+rb.error.message)}
- sb.from("adn_config").update({fidelidade_n:fid,dias:dias,abre:ab,fecha:fe,almoco_ini:ai||null,almoco_fim:af||null,intervalo_min:+$("civ").value,meses:+$("cme").value,whatsapp:wa||null,aviso:$("cav").value.trim()||null}).eq("id",1).then(function(r){b.disabled=false;
+ sb.from("adn_config").update({fidelidade_n:fid,fidelidade_lembrado:(fid>0?fid:(CFG.fidelidade_lembrado||10)),dias:dias,abre:ab,fecha:fe,almoco_ini:ai||null,almoco_fim:af||null,intervalo_min:+$("civ").value,meses:+$("cme").value,whatsapp:wa||null,aviso:$("cav").value.trim()||null}).eq("id",1).then(function(r){b.disabled=false;
   if(r.error)return msg("cmsg","Erro: "+r.error.message);msg("cmsg","Salvo ✓ O site já está atualizado.",1);loadCfg()})})};
 var SHARED=null;
 function checkShared(){return sb.rpc("adn_conta_compartilhada").then(function(r){SHARED=!r.error&&r.data===true;$("shmsg").hidden=!SHARED;$("pwbox").hidden=!!SHARED;$("pwbox").style.display=SHARED?"none":""})["catch"](function(){})}
