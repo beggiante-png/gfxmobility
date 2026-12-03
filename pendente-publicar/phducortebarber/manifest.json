@@ -1,0 +1,101 @@
+{
+ "name": "phducortebarber",
+ "project": "prj_KsJAGg8iFimM6mc56fUmYVkS3peV",
+ "files": [
+  {
+   "file": "index.html",
+   "sha": "6323efa30209c8349e1239080dd352b116d9d9b4",
+   "size": 34267
+  },
+  {
+   "file": "painel.html",
+   "sha": "9024bdddc33216f320c62cc2e251055a13adacb0",
+   "size": 56380
+  },
+  {
+   "file": "img/g09.jpg",
+   "sha": "463152024f70ca9b5417a2d6cb7f36e370067aa8",
+   "size": 163987
+  },
+  {
+   "file": "img/g06.jpg",
+   "sha": "91172a712483d64bc2cb814a808e7bb6b7a7c0e0",
+   "size": 124561
+  },
+  {
+   "file": "img/perfil.jpg",
+   "sha": "087318b2d3fdc9f27a979167d32f54d02a68af52",
+   "size": 59804
+  },
+  {
+   "file": "img/g07.jpg",
+   "sha": "bcb6ec2e21e989984ca778b153e83d79a6e7cb40",
+   "size": 109893
+  },
+  {
+   "file": "img/g04.jpg",
+   "sha": "e0b716ffaf32b0345bd866c7ae40d7193be880e2",
+   "size": 132828
+  },
+  {
+   "file": "img/g01.jpg",
+   "sha": "b9b2ce5a9523b723e7c863b77d99358d43a9513d",
+   "size": 167049
+  },
+  {
+   "file": "img/g02.jpg",
+   "sha": "84e7b69e5915935464f2bde8301fc7fe52f33b32",
+   "size": 130071
+  },
+  {
+   "file": "img/g08.jpg",
+   "sha": "721a52858f3174707215e8afdb881b9409f4a158",
+   "size": 138090
+  },
+  {
+   "file": "img/g03.jpg",
+   "sha": "e7abcbbed8bd696c093b5785a906a205a2890165",
+   "size": 196516
+  },
+  {
+   "file": "img/g05.jpg",
+   "sha": "7d35d41f6368e4995c5e7e8b6bba6d1fa4c2b386",
+   "size": 97971
+  },
+  {
+   "file": "img/og.jpg",
+   "sha": "685ce9c18e5ca6eb78407984d4bbb88dfd907131",
+   "size": 118451
+  },
+  {
+   "file": "img/icon-192.png",
+   "sha": "3fda1e588415b1248535e2a1c17e12262fef5e3d",
+   "size": 61605
+  },
+  {
+   "file": "img/apple-touch-icon.png",
+   "sha": "dc92775e704ea68c2aea50ea78d246727373cbd7",
+   "size": 55028
+  },
+  {
+   "file": "painel.webmanifest",
+   "sha": "44225628b63a62aeae1af6235578e7b4b9e8ba4d",
+   "size": 729
+  },
+  {
+   "file": "painel-sw.js",
+   "sha": "f79398cf833853e24bf4f6284f3d5f0fa8e90b5d",
+   "size": 1207
+  },
+  {
+   "file": "img/icon-512.png",
+   "sha": "6ef08e3cff99cc6b7414a1bf82d4634952aafedd",
+   "size": 350916
+  },
+  {
+   "file": "img/icon-maskable-512.png",
+   "sha": "c69f3403b6bc652b7a57889d4fde502132e74a66",
+   "size": 221399
+  }
+ ]
+}
