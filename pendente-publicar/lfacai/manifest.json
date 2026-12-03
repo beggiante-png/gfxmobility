@@ -14,13 +14,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "de6b00c26aa698ff9c1c227f3c7b86ffd7d026f6",
+   "sha": "8e8bbd276e4cee0530fa149dc3c108467aed0752",
    "size": 1041
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "67a0e84b7f663a9e795b4c99e85f34c0771be586",
-   "size": 169670
+   "sha": "baa0c32dc72682f33b0424ef955e42a9bdac5418",
+   "size": 169668
   },
   {
    "file": ".vercel/output/static/painel.html",
@@ -76,6 +76,11 @@
    "file": ".vercel/output/static/fotos/p_garrafa.jpg",
    "sha": "57b5c65b6bb83496afd15741ca99a7796d7924bd",
    "size": 174613
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_natal.jpg",
+   "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+   "size": 241970
   }
  ]
 }
