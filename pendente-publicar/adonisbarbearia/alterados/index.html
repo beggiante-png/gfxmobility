@@ -346,6 +346,9 @@ var fidT=0;function fidCheck(){clearTimeout(fidT);var t=$("tel").value.replace(/
 $("tel").addEventListener("input",fidCheck);
 var me=read("adn_eu");if(me){$("nome").value=me.nome||"";$("tel").value=me.tel||""}
 
+/* mensagem que o cliente envia para a barbearia (editável no painel) */
+var MSG_PADRAO="Olá, {barbeiro}! Acabei de agendar pelo site:\n✂️ {servicos}\n📅 {dia} às {hora}\n🙋 {nome}";
+function zapMsg(tpl,v,brinde){var t=String(tpl&&String(tpl).trim()?tpl:MSG_PADRAO);t=t.replace(/\{(nome|barbeiro|servicos|dia|hora|total)\}/g,function(m,k){return v[k]==null?"":v[k]});return t+(brinde?"\n🎁 Corte grátis do cartão fidelidade":"")}
 /* confirmar */
 $("go").onclick=function(){var nome=$("nome").value.trim(),tel=$("tel").value.replace(/\D/g,""),err=$("err");err.textContent="";
  if(nome.length<2){err.textContent="Informe seu nome.";$("nome").focus();return}
@@ -356,7 +359,7 @@ $("go").onclick=function(){var nome=$("nome").value.trim(),tel=$("tel").value.re
   var serv=r.servicos.map(function(s){return s.nome}).join(" + ");store("adn_prox",{dia:r.dia,hora:r.hora,serv:serv});
   $("okres").innerHTML='<div><span>Serviço</span><span>'+esc(serv)+'</span></div><div><span>Barbeiro</span><span>'+esc(r.barbeiro)+'</span></div><div><span>Dia</span><span>'+dlong(r.dia)+'</span></div><div><span>Horário</span><span>'+r.hora+' às '+r.fim+'</span></div><div class="tt"><span>Total</span><b>'+brl(r.total)+'</b></div>'+(r.brinde?'<div><span>🎁 Corte grátis (fidelidade)</span><span>-'+brl(r.desconto)+'</span></div>':"");
   if(D.config.fidelidade){rpc("adn_fidelidade",{p_tel:tel}).then(function(f){var el=$("okfid");el.innerHTML=r.brinde?"🎁 <b>Corte grátis garantido!</b> Seu cartão recomeça depois desse atendimento.":fidHtml(f,"O selo deste corte entra no cartão quando você for atendido.");el.className="fid"+(r.brinde?" win":"");el.hidden=false}).catch(function(){})}
-  var wa=D.config.whatsapp;if(wa){var t="Olá, "+r.barbeiro+"! Acabei de agendar pelo site:\n✂️ "+serv+"\n📅 "+dlong(r.dia)+" às "+r.hora+"\n🙋 "+nome+(r.brinde?"\n🎁 Corte grátis do cartão fidelidade":"");$("okwa").href="https://wa.me/"+wa.replace(/\D/g,"")+"?text="+encodeURIComponent(t);$("okwa").style.display="flex"}
+  var wa=D.config.whatsapp;if(wa){var t=zapMsg(D.config.msg,{nome:nome,barbeiro:r.barbeiro,servicos:serv,dia:dlong(r.dia),hora:r.hora,total:brl(r.total)},r.brinde);$("okwa").href="https://wa.me/"+wa.replace(/\D/g,"")+"?text="+encodeURIComponent(t);$("okwa").style.display="flex"}
   last={dia:r.dia,hora:r.hora,fim:r.fim,serv:serv};
   $("app").style.display="none";$("ok").style.display="block";$("bar").classList.remove("on");scrollTo({top:$("ok").offsetTop-20,behavior:"smooth"});showNext();
  }).catch(function(e){err.textContent=e.message;b.disabled=false;b.textContent="Confirmar agendamento";hora=null;loadOcc().then(upd)})};

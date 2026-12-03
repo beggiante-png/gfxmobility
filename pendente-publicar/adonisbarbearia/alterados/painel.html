@@ -128,7 +128,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.e{background:#8b2a24}
 h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;letter-spacing:.06em!important}#login h1 span,.top h1 span{color:var(--gold)!important}.dnav b{font:500 20px "Cinzel",serif!important}
 .sv-trash{}.svr .head{align-items:center}.trash{flex:none;border:1px solid var(--line);background:#ffffff10;color:var(--tx);border-radius:12px;min-width:44px;height:44px;font-size:18px;padding:0 10px}.trash.armed{background:#7a1f1f;border-color:#c33;font-size:13px;font-weight:700;white-space:nowrap}
-.ftc{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.ftc img{width:92px;height:122px;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftc .col{display:grid;gap:8px}.ftc .row{display:flex;gap:6px;flex-wrap:wrap}.ftc .row .btn{padding:8px 11px;font-size:13px}.ftup{cursor:pointer}</style>
+.ftc{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start}.ftc img{width:92px;height:122px;object-fit:cover;border-radius:12px;background:#0b0b0c;border:1px solid var(--line)}.ftc .col{display:grid;gap:8px}.ftc .row{display:flex;gap:6px;flex-wrap:wrap}.ftc .row .btn{padding:8px 11px;font-size:13px}.ftup{cursor:pointer}.mch{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.mpv{background:#0b3d2e;border:1px solid #14634a;color:#e9fff5;border-radius:14px 14px 4px 14px;padding:12px 14px;white-space:pre-wrap;word-break:break-word;font-size:14.5px;line-height:1.45}#mtx{background:#0b0b0c;border:1px solid var(--line);color:#fff;border-radius:10px;padding:10px;font:inherit;font-size:16px}</style>
 </head>
 <body>
 
@@ -221,6 +221,18 @@ h1,h2{font-family:"Cinzel",Georgia,serif!important;font-weight:500!important;let
       <b>🎁 Cartão fidelidade</b>
       <label class="f" style="margin-top:8px"><span>A cada quantos atendimentos o cliente ganha 1 corte grátis? (0 = desligado)</span><input id="cfid" type="number" min="0" max="50" inputmode="numeric"></label>
       <p class="sm">O sistema conta sozinho pelo WhatsApp do cliente. Só contam os marcados como <b>Atendido</b>.</p>
+    </div>
+    <div class="card">
+      <b>💬 Mensagem do agendamento</b>
+      <p class="sm" style="margin:6px 0 10px">Depois que o cliente agenda, o site mostra o botão <b>"Avisar a barbearia no WhatsApp"</b>. Esta é a mensagem que vai pronta para o seu WhatsApp. Edite o texto como quiser. Toque nos botões abaixo para colocar os dados do cliente.</p>
+      <div class="mch" id="mch"><button type="button" class="btn g sm2" data-ins="{nome}">Nome</button><button type="button" class="btn g sm2" data-ins="{servicos}">Serviço</button><button type="button" class="btn g sm2" data-ins="{dia}">Dia</button><button type="button" class="btn g sm2" data-ins="{hora}">Hora</button><button type="button" class="btn g sm2" data-ins="{barbeiro}">Barbeiro</button><button type="button" class="btn g sm2" data-ins="{total}">Valor</button></div>
+      <label class="f"><span>Mensagem</span><textarea id="mtx" rows="6" maxlength="600" style="width:100%;resize:vertical"></textarea></label>
+      <p class="sm" style="margin:10px 0 4px">Assim o cliente vai enviar (com dados de exemplo):</p>
+      <div class="mpv" id="mpv"></div>
+      <p class="sm" id="mwarn" style="color:var(--gold)" hidden></p>
+      <p class="sm" style="margin-top:8px">Se o cliente ganhar um corte grátis no cartão fidelidade, a linha "🎁 Corte grátis" entra sozinha no final.</p>
+      <div style="display:flex;gap:8px;margin-top:10px"><button type="button" class="btn g" id="mrest" style="flex:1">Voltar ao padrão</button><button type="button" class="btn" id="msave" style="flex:1">Salvar mensagem</button></div>
+      <div class="msg" id="mmsg"></div>
     </div>
     <div class="card">
       <b>💈 Barbeiros</b>
@@ -451,9 +463,24 @@ $("ftlist").onclick=function(e){var u=e.target.closest("[data-up]"),d=e.target.c
 $("ftadd").onchange=function(e){var files=[].slice.call(e.target.files||[]);e.target.value="";if(!files.length)return;var n=0,bad=0,base=FT.length;toast("Enviando "+files.length+(files.length>1?" fotos…":" foto…"));
  Array.prototype.reduce.call(files,function(pr,f){return pr.then(function(){return shrinkImg(f,1200).then(function(b){var path="galeria/"+Date.now().toString(36)+Math.random().toString(36).slice(2,6)+".jpg";return sb.storage.from("adn").upload(path,b,{contentType:"image/jpeg"}).then(function(r){if(r.error)throw r.error;var u=sb.storage.from("adn").getPublicUrl(path).data.publicUrl;return sb.from("adn_fotos").insert({url:u,ordem:base+n+1}).then(function(x){if(x.error)throw x.error;n++})})})["catch"](function(){bad++})})},Promise.resolve()).then(function(){msg("ftmsg",n+(n===1?" foto adicionada":" fotos adicionadas")+(bad?" · "+bad+" com erro":"")+". O site já mostra.",!bad);loadFotos()})};
 
+/* mensagem do agendamento */
+var MSG_PADRAO="Olá, {barbeiro}! Acabei de agendar pelo site:\n✂️ {servicos}\n📅 {dia} às {hora}\n🙋 {nome}",MDIRTY=false;
+function msgPrev(t){var b=(BB.filter(function(x){return x.ativo})[0]||{}).nome||"Adônis",ex={nome:"João Silva",barbeiro:b,servicos:"Corte + Barba",dia:"sexta, 5 de dezembro",hora:"14:30",total:"R$ 45,00"};
+ return String(t).replace(/\{(nome|barbeiro|servicos|dia|hora|total)\}/g,function(m,k){return ex[k]})}
+function drawMsg(){var t=$("mtx").value,pv=$("mpv");pv.textContent=msgPrev(t.trim()?t:MSG_PADRAO);var w=[];if(t.trim()){if(t.indexOf("{nome}")<0)w.push("o nome do cliente");if(t.indexOf("{hora}")<0||t.indexOf("{dia}")<0)w.push("o dia e a hora")}
+ $("mwarn").hidden=!w.length;$("mwarn").textContent=w.length?"⚠️ Sua mensagem não mostra "+w.join(" nem ")+". Você precisa dessas informações para saber quem marcou e quando.":""}
+function renderMsg(force){if(MDIRTY&&!force)return;$("mtx").value=(CFG&&CFG.msg_agendamento)||MSG_PADRAO;MDIRTY=false;drawMsg()}
+$("mtx").addEventListener("input",function(){MDIRTY=true;drawMsg();$("mmsg").textContent=""});
+$("mch").onclick=function(e){var b=e.target.closest("[data-ins]");if(!b)return;var t=$("mtx"),a=t.selectionStart==null?t.value.length:t.selectionStart,z=t.selectionEnd==null?a:t.selectionEnd,v=b.dataset.ins;
+ t.value=t.value.slice(0,a)+v+t.value.slice(z);t.focus();t.selectionStart=t.selectionEnd=a+v.length;MDIRTY=true;drawMsg()};
+$("mrest").onclick=function(){$("mtx").value=MSG_PADRAO;MDIRTY=true;drawMsg();msg("mmsg","Texto padrão colocado. Toque em Salvar mensagem para usar.",1)};
+$("msave").onclick=function(){var v=$("mtx").value.replace(/\r/g,"").trim(),b=this;if(v.length>600)return msg("mmsg","A mensagem pode ter até 600 letras.");
+ var val=(!v||v===MSG_PADRAO)?null:v;b.disabled=true;sb.from("adn_config").update({msg_agendamento:val}).eq("id",1).then(function(r){b.disabled=false;if(r.error)return msg("mmsg","Erro: "+r.error.message);
+  CFG.msg_agendamento=val;MDIRTY=false;if(!val)$("mtx").value=MSG_PADRAO;drawMsg();msg("mmsg",val?"Mensagem salva ✓ Os próximos agendamentos já usam ela.":"Voltou ao texto padrão ✓",1);toast("Mensagem salva ✓")})};
+
 /* horários */
 function renderCfg(){if(!CFG)return;$("cdias").innerHTML=WD.map(function(w,i){return '<label><input type="checkbox" value="'+i+'"'+(CFG.dias.indexOf(i)>=0?" checked":"")+'> '+w+'</label>'}).join("");
- $("cab").value=t5(CFG.abre);$("cfe").value=t5(CFG.fecha);$("cai").value=t5(CFG.almoco_ini);$("caf").value=t5(CFG.almoco_fim);$("civ").value=CFG.intervalo_min;$("cme").value=CFG.meses;$("cwa").value=fone(CFG.whatsapp||"");$("cav").value=CFG.aviso||"";$("cfid").value=CFG.fidelidade_n;$("cmsg").textContent="";
+ $("cab").value=t5(CFG.abre);$("cfe").value=t5(CFG.fecha);$("cai").value=t5(CFG.almoco_ini);$("caf").value=t5(CFG.almoco_fim);$("civ").value=CFG.intervalo_min;$("cme").value=CFG.meses;$("cwa").value=fone(CFG.whatsapp||"");$("cav").value=CFG.aviso||"";$("cfid").value=CFG.fidelidade_n;$("cmsg").textContent="";renderMsg();
  $("cbarb").innerHTML=BB.map(function(b,i){return '<div class="brow"><input data-bi="'+i+'" value="'+esc(b.nome)+'" maxlength="40" aria-label="Nome do barbeiro"><label class="sw"><input type="checkbox" data-ba="'+i+'"'+(b.ativo?" checked":"")+' aria-label="Ativo"><span></span></label></div>'}).join("")}
 $("csave").onclick=function(){var dias=[].map.call(document.querySelectorAll("#cdias input:checked"),function(x){return +x.value}),ab=$("cab").value,fe=$("cfe").value,ai=$("cai").value,af=$("caf").value,wa=$("cwa").value.replace(/\D/g,"");
  if(!dias.length)return msg("cmsg","Marque pelo menos um dia.");if(!ab||!fe||fe<=ab)return msg("cmsg","Confira o horário de abrir e fechar.");if((ai&&!af)||(!ai&&af)||(ai&&af<=ai))return msg("cmsg","Confira o horário de almoço.");
