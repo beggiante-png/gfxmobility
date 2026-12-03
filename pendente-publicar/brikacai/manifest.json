@@ -14,18 +14,18 @@
 },
 {
 "file": ".vercel/output/static/sw.js",
-"sha": "f1f2411f8acc2ba1947406f7f401f68261234c34",
+"sha": "da2a9bd097fd32d0d56dac0c24c6c04d5d726158",
 "size": 1041
 },
 {
 "file": ".vercel/output/static/index.html",
-"sha": "92f306a7829c4d389e8177e2fbf624b49cd256d5",
-"size": 168749
+"sha": "c171b946370edfa9fab4215a6f4b17d81d4d7ff1",
+"size": 187634
 },
 {
 "file": ".vercel/output/static/painel.html",
-"sha": "c81e6778753dd8e79208f9d25ca99f1f602041ab",
-"size": 173579
+"sha": "62188599160f6f82e745f132fcebbacecb30c02d",
+"size": 179168
 },
 {
 "file": ".vercel/output/static/icone-192.png",
