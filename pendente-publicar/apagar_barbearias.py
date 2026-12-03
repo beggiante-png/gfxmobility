@@ -5,10 +5,10 @@
 #   python3 pendente-publicar/apagar_barbearias.py --apagar   -> apaga de verdade (não tem volta)
 import json, subprocess, sys
 
-APAGAR = ['adonisbarbearia', 'alexbarber', 'alexbarber01', 'alexbarber-five', 'barbeariaandersonsantos',
+APAGAR = ['alexbarber', 'alexbarber01', 'alexbarber-five', 'barbeariaandersonsantos',
           'barbeariamarineti', 'casadocavalheiro', 'cortedosamigos', 'elitebarbearia', 'elitebarbearia-flax',
           'elitebarbeer', 'martinsbarbearia', 'wlbarbearia']
-MANTER = ['phducorte', 'phducortebarber', 'phsucessadabarber', 'mlbarbearia', 'ggbarbearia', 'galachabarbershop']
+MANTER = ['adonisbarbearia', 'phducorte', 'phducortebarber', 'phsucessadabarber', 'mlbarbearia', 'ggbarbearia', 'galachabarbershop']
 
 
 def api(m, u):

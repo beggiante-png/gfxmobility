@@ -1,0 +1,56 @@
+{
+ "name": "adonisbarbearia",
+ "project": null,
+ "files": [
+  {
+   "file": "index.html",
+   "sha": "c4cec0f3e60e5a50049de104e3f785cfd43cdbad",
+   "size": 33721
+  },
+  {
+   "file": "painel.html",
+   "sha": "34369e40832d7605e77f08e12e0c4acff9066dc7",
+   "size": 48666
+  },
+  {
+   "file": "img/perfil.jpg",
+   "sha": "c71d5b651eb2730eeba8ac052b55b24add9a7493",
+   "size": 23736
+  },
+  {
+   "file": "img/g04.jpg",
+   "sha": "b62ad84b1b0f348cc8fc4a699efc5ce2e9674a18",
+   "size": 188736
+  },
+  {
+   "file": "img/g01.jpg",
+   "sha": "76eeb53c52746266a2b64d5f545f32f2e3998e3f",
+   "size": 201115
+  },
+  {
+   "file": "img/g02.jpg",
+   "sha": "1b194c64a05db272bafd8df7090f4f6b08519a14",
+   "size": 135379
+  },
+  {
+   "file": "img/g03.jpg",
+   "sha": "f31ba642b93f28e146e207f0b07ded58a25975d0",
+   "size": 111513
+  },
+  {
+   "file": "img/og.jpg",
+   "sha": "cf06c456abb5666d1febacb5b962b4bba9ae8cc8",
+   "size": 59381
+  },
+  {
+   "file": "img/icon-192.png",
+   "sha": "3ec4939f4f442b677d7877bae3302202bb597e1f",
+   "size": 23085
+  },
+  {
+   "file": "img/apple-touch-icon.png",
+   "sha": "aeb43b2583de8f35895973ba5ca4fc15f1299e6e",
+   "size": 20938
+  }
+ ]
+}
