@@ -96,7 +96,10 @@ window.__mvpFillBairros=function(cfg){var s=document.querySelector("[data-cart-b
 document.addEventListener("change",function(e){if(e.target.matches&&e.target.matches("[data-cart-bairro]"))upd()});
 var st=document.createElement("style");st.textContent=".cart-addr{display:grid;gap:12px}.cart-addr select{padding:10px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--surface,#fff);color:inherit;width:100%}.cart-addr select.cart-err{border-color:#e5484d}.cart-addr small{font-size:12.5px;font-weight:700;color:var(--primary)}";document.head.appendChild(st);
 window.__mvpFillBairros(window.__mvpCfg||{});
-})();</script><script>/*lf-eta*/(function(){var d=document;function fmt(e){e=String(e||"").trim();return e}
+})();</script><script>/*lf-ord*/(function(){var d=document,R=["Combo 4 garrafas 300 ml","Combo 4 garrafas 500 ml","Combo 3 copos 400 ml","Combo 3 copos 770 ml"];
+function k(c){var t=c.querySelector("h3");var i=R.indexOf(t?t.textContent.trim():"");return i<0?99:i}
+function ord(){var cs=[].slice.call(d.querySelectorAll('article[data-cat="cat-combos"]'));if(cs.length<2)return;var s=cs.slice().sort(function(a,b){return k(a)-k(b)}),ok=s.every(function(c,i){return c===cs[i]});if(ok)return;var p=cs[0].parentNode,ref=cs[cs.length-1].nextSibling;s.forEach(function(c){p.insertBefore(c,ref)})}
+d.addEventListener("mvp:cfg",ord);ord();[800,2000,4500].forEach(function(t){setTimeout(ord,t)})})();</script><script>/*lf-eta*/(function(){var d=document;function fmt(e){e=String(e||"").trim();return e}
 function up(){var C=window.__mvpCfg||{},e=fmt(C.eta),g=fmt(C.etaRet),a=d.querySelector(".lf-eta:not(.lf-eta-r)"),ar=d.querySelector(".lf-eta-r"),c=d.querySelector(".lf-eta-cart");
 if(a){a.hidden=!e;a.textContent=e?"🛵 Entrega em "+e:""}
 if(ar){ar.hidden=!g;ar.textContent=g?"🏪 Retirada em "+g:""}
