@@ -1,86 +1,86 @@
 {
-"name": "lfacai",
-"project": null,
-"files": [
-{
-"file": ".vercel/output/config.json",
-"sha": "1081c780b93024b83f5e3eb11801b646af116181",
-"size": 326
-},
-{
-"file": ".vercel/output/static/icone-512.png",
-"sha": "0b94bec6974a5f155824366811645ffd3e767686",
-"size": 377821
-},
-{
-"file": ".vercel/output/static/sw.js",
-"sha": "30eb68989c82d8c1465a34c51a78e1e8d44008b9",
-"size": 1041
-},
-{
-"file": ".vercel/output/static/index.html",
-"sha": "7217e8e8776d51cd11f7d74a0742559f50b0e987",
-"size": 171266
-},
-{
-"file": ".vercel/output/static/painel.html",
-"sha": "83d883c1b06992883682b3c7711147db32eea711",
-"size": 175441
-},
-{
-"file": ".vercel/output/static/icone-192.png",
-"sha": "bba9153358fc8f34eb06b6b11ba5156ff9f84612",
-"size": 73188
-},
-{
-"file": ".vercel/output/static/manifest.webmanifest",
-"sha": "adddc453ed58cf023cd82dae875a4af08036a4fd",
-"size": 675
-},
-{
-"file": ".vercel/output/static/admin/index.html",
-"sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
-"size": 343
-},
-{
-"file": ".vercel/output/static/adm/index.html",
-"sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
-"size": 343
-},
-{
-"file": ".vercel/output/static/fotos/p_c770.jpg",
-"sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
-"size": 118827
-},
-{
-"file": ".vercel/output/static/fotos/t_big.jpg",
-"sha": "460bfc0191972a1c21ebd343bd104feb4c99f01a",
-"size": 162910
-},
-{
-"file": ".vercel/output/static/fotos/logo.png",
-"sha": "0b94bec6974a5f155824366811645ffd3e767686",
-"size": 377821
-},
-{
-"file": ".vercel/output/static/fotos/p_c400.jpg",
-"sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
-"size": 118827
-},
-{
-"file": ".vercel/output/static/fotos/t_about.jpg",
-"sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
-"size": 267317
-},
-{
-"file": ".vercel/output/static/fotos/p_garrafa.jpg",
-"sha": "57b5c65b6bb83496afd15741ca99a7796d7924bd",
-"size": 174613
-},
-{
-"file": ".vercel/output/static/fotos/t_natal.jpg",
-"sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
-"size": 241970
-}
-]
+ "name": "lfacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "0b94bec6974a5f155824366811645ffd3e767686",
+   "size": 377821
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "d43ded364a37bc45515a1c45535cf30e26a40dfd",
+   "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "8608ccff76a99420f3c09ec830825d267f20b837",
+   "size": 181479
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "8081f8e83b6c3fd2fdeecd1398f33a78d43441ef",
+   "size": 188373
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "bba9153358fc8f34eb06b6b11ba5156ff9f84612",
+   "size": 73188
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "adddc453ed58cf023cd82dae875a4af08036a4fd",
+   "size": 675
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
+   "size": 343
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "263649695610c19000932f8f3cef62ebdbd1cfe5",
+   "size": 343
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c770.jpg",
+   "sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
+   "size": 118827
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "460bfc0191972a1c21ebd343bd104feb4c99f01a",
+   "size": 162910
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "0b94bec6974a5f155824366811645ffd3e767686",
+   "size": 377821
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c400.jpg",
+   "sha": "a50f81a6c617f689298502c6021c43a0cb52fedb",
+   "size": 118827
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_garrafa.jpg",
+   "sha": "57b5c65b6bb83496afd15741ca99a7796d7924bd",
+   "size": 174613
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_natal.jpg",
+   "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+   "size": 241970
+  }
+ ]
 }
