@@ -1,0 +1,31 @@
+{
+ "name": "Açaí da Jô’s",
+ "short_name": "Açaí da Jô’s",
+ "description": "Açaí da Jô’s: fábrica de açaí em Rio Claro - SP. Potes de 2 L e caixas de 5 e 10 litros direto da fábrica, com delivery.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f7f0fc",
+ "theme_color": "#4a1a7a",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
