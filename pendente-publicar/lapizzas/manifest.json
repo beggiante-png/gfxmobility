@@ -193,6 +193,11 @@
    "size": 171812
   },
   {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "b282dc712fdf0c3dd351b2e84afe791e95517b2a",
+   "size": 117287
+  },
+  {
    "file": ".vercel/output/static/img/apple-touch-icon.png",
    "sha": "52e965e888720fae7805c8d8ad66568ede860688",
    "size": 36653
@@ -223,9 +228,19 @@
    "size": 602
   },
   {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "ff82a45027983e6052600401d60bda0feb0573dd",
+   "size": 1199
+  },
+  {
    "file": ".vercel/output/static/painel.html",
-   "sha": "542ff667631edc16a2bfe9c86d852d22a51381ef",
-   "size": 144188
+   "sha": "7e58b0aae4763ab3f00debf106a832e8d8f44873",
+   "size": 154127
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "56087028a76ff3a8417808f94c1c95932b7e4259",
+   "size": 730
   },
   {
    "file": ".vercel/output/static/sw.js",
