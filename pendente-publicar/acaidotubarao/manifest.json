@@ -1,0 +1,86 @@
+{
+"name": "acaidotubarao",
+"project": null,
+"files": [
+{
+"file": ".vercel/output/config.json",
+"sha": "1081c780b93024b83f5e3eb11801b646af116181",
+"size": 326
+},
+{
+"file": ".vercel/output/static/adm/index.html",
+"sha": "86ee090123e0cf88d8a85daab39fed61c2d84c20",
+"size": 352
+},
+{
+"file": ".vercel/output/static/admin/index.html",
+"sha": "86ee090123e0cf88d8a85daab39fed61c2d84c20",
+"size": 352
+},
+{
+"file": ".vercel/output/static/fotos/logo.png",
+"sha": "80422c456a1a354991f3fb36efb4f44a1780cb61",
+"size": 536163
+},
+{
+"file": ".vercel/output/static/fotos/p_combo.jpg",
+"sha": "5cce6337d64862280babf52c3c11c8b607f1e836",
+"size": 169390
+},
+{
+"file": ".vercel/output/static/fotos/p_g0.jpg",
+"sha": "2c7f1b9ad47a3d55cc59024519596995428200cf",
+"size": 111193
+},
+{
+"file": ".vercel/output/static/fotos/p_g1.jpg",
+"sha": "f59e995341638aac550c5b92a08af08c2bbc8e8f",
+"size": 91220
+},
+{
+"file": ".vercel/output/static/fotos/p_g2.jpg",
+"sha": "cb4dfaa79fbaf73855abcd9ad45f3f6f1354ab79",
+"size": 96453
+},
+{
+"file": ".vercel/output/static/fotos/t_about.jpg",
+"sha": "fd93e5abbf15b06a5e6d72fd5226875d033aef1c",
+"size": 186855
+},
+{
+"file": ".vercel/output/static/fotos/t_big.jpg",
+"sha": "cc78c2324a35a6593ef0d97209799c8cd735c624",
+"size": 164695
+},
+{
+"file": ".vercel/output/static/icone-192.png",
+"sha": "8ee607d3ba2eec9d63283fc897f99d934bbbe478",
+"size": 89332
+},
+{
+"file": ".vercel/output/static/icone-512.png",
+"sha": "80422c456a1a354991f3fb36efb4f44a1780cb61",
+"size": 536163
+},
+{
+"file": ".vercel/output/static/index.html",
+"sha": "6b91092b22e1c945594363b6e52a3c036ce3c72b",
+"size": 173304
+},
+{
+"file": ".vercel/output/static/manifest.webmanifest",
+"sha": "19d66c9d1e0b2037680d558eddd20fc16074ff59",
+"size": 717
+},
+{
+"file": ".vercel/output/static/painel.html",
+"sha": "9fb524a1ed1808466263dbf62f7194922cf83811",
+"size": 171014
+},
+{
+"file": ".vercel/output/static/sw.js",
+"sha": "209a5e4105deee5efbd95210c85445fbed72b015",
+"size": 1041
+}
+]
+}
