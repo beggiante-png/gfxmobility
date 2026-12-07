@@ -233,6 +233,16 @@
 "size": 236322
 },
 {
+"file": ".vercel/output/static/fotos/tema_cor.jpg",
+"sha": "9c9811417f2139b32033330f7598f62f3a21366f",
+"size": 16078
+},
+{
+"file": ".vercel/output/static/fotos/tema_disco.webp",
+"sha": "a7a3a28cfca4529ebfdd575adeeba9a732b6fdc0",
+"size": 67036
+},
+{
 "file": ".vercel/output/static/icone-192.png",
 "sha": "d5fabf265b02022f0f2016b05b90fa53f870e418",
 "size": 49449
@@ -241,6 +251,11 @@
 "file": ".vercel/output/static/icone-512.png",
 "sha": "66a97506ee84c9bd0f30933128e185fed778fd21",
 "size": 301106
+},
+{
+"file": ".vercel/output/static/icone-maskable-512.png",
+"sha": "6dc3caa225ed2ab86c6e99283310f94add7244fd",
+"size": 178302
 },
 {
 "file": ".vercel/output/static/index.html",
@@ -253,24 +268,24 @@
 "size": 657
 },
 {
+"file": ".vercel/output/static/painel-sw.js",
+"sha": "12d716418f1e27e1bc372f058dc806097a09e551",
+"size": 1201
+},
+{
 "file": ".vercel/output/static/painel.html",
-"sha": "3d1263e822ea8e4690eb33b76c6a29230fff3011",
-"size": 258041
+"sha": "344a652f066e5ecd8babf2f31cfaa2db8e171cf9",
+"size": 267973
+},
+{
+"file": ".vercel/output/static/painel.webmanifest",
+"sha": "d8e827c1d93b8f5643f9330c1fea1c9f58391f37",
+"size": 727
 },
 {
 "file": ".vercel/output/static/sw.js",
 "sha": "2c4028ad58f73b8af3e38f0dbe45411820cd8201",
 "size": 1042
-},
-{
-"file": ".vercel/output/static/fotos/tema_disco.webp",
-"sha": "a7a3a28cfca4529ebfdd575adeeba9a732b6fdc0",
-"size": 67036
-},
-{
-"file": ".vercel/output/static/fotos/tema_cor.jpg",
-"sha": "9c9811417f2139b32033330f7598f62f3a21366f",
-"size": 16078
 }
 ]
 }
