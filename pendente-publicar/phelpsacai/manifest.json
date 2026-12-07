@@ -1,0 +1,71 @@
+{
+"name": "phelpsacai",
+"project": null,
+"files": [
+{
+"file": ".vercel/output/config.json",
+"sha": "1081c780b93024b83f5e3eb11801b646af116181",
+"size": 326
+},
+{
+"file": ".vercel/output/static/adm/index.html",
+"sha": "78f2fb8711f558b0583123f2abf8a2d205491f0a",
+"size": 347
+},
+{
+"file": ".vercel/output/static/admin/index.html",
+"sha": "78f2fb8711f558b0583123f2abf8a2d205491f0a",
+"size": 347
+},
+{
+"file": ".vercel/output/static/fotos/logo.png",
+"sha": "8f0760ac94faddbf74084f802504a5827e3faf25",
+"size": 359104
+},
+{
+"file": ".vercel/output/static/fotos/p_promo.jpg",
+"sha": "53c82cfbaff63467d30e7b03fb09fa34da72bdaa",
+"size": 225806
+},
+{
+"file": ".vercel/output/static/fotos/t_about.jpg",
+"sha": "8125133c4dab0ba56dcd4eee3dd8dc762c15e7ff",
+"size": 205857
+},
+{
+"file": ".vercel/output/static/fotos/t_big.jpg",
+"sha": "0fed76a1f0615184bcff34c161dc3792b7177d93",
+"size": 119670
+},
+{
+"file": ".vercel/output/static/icone-192.png",
+"sha": "c0185247e7e970d498d86292f54a9a05d413f379",
+"size": 69552
+},
+{
+"file": ".vercel/output/static/icone-512.png",
+"sha": "8f0760ac94faddbf74084f802504a5827e3faf25",
+"size": 359104
+},
+{
+"file": ".vercel/output/static/index.html",
+"sha": "28876bc067faeeaf311ec3ec581cb515bb32724a",
+"size": 164063
+},
+{
+"file": ".vercel/output/static/manifest.webmanifest",
+"sha": "20977ad0c49dceb001ba36082522090db1006aa3",
+"size": 705
+},
+{
+"file": ".vercel/output/static/painel.html",
+"sha": "a3b8b7d6294a4307690acb5e24b8dcc5c9d743af",
+"size": 168733
+},
+{
+"file": ".vercel/output/static/sw.js",
+"sha": "ea8ac6782a674e7bc708df65699eeff74948bdef",
+"size": 1041
+}
+]
+}
