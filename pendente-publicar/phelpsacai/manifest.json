@@ -43,6 +43,16 @@
 "size": 119670
 },
 {
+"file": ".vercel/output/static/fotos/t_natal.jpg",
+"sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+"size": 241970
+},
+{
+"file": ".vercel/output/static/fotos/t_tigela.jpg",
+"sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
+"size": 221053
+},
+{
 "file": ".vercel/output/static/icone-192.png",
 "sha": "c0185247e7e970d498d86292f54a9a05d413f379",
 "size": 69552
@@ -54,8 +64,8 @@
 },
 {
 "file": ".vercel/output/static/index.html",
-"sha": "1909188ad3e58ee229473035c6f4acc41d5feddf",
-"size": 171686
+"sha": "6d1154e1705ce52737ae4b96868deaaa724e6826",
+"size": 171685
 },
 {
 "file": ".vercel/output/static/manifest.webmanifest",
@@ -69,7 +79,7 @@
 },
 {
 "file": ".vercel/output/static/sw.js",
-"sha": "d2c5345dd822a430890f254c7900699ad0f68770",
+"sha": "8a503a486d808f1f183d6fbe2590b405bcfacdf8",
 "size": 1041
 }
 ]
