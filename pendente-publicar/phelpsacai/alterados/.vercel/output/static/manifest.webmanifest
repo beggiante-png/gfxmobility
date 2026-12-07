@@ -1,7 +1,7 @@
 {
  "name": "Phelps Açaí",
  "short_name": "Phelps Açaí",
- "description": "Phelps Açaí: açaí na garrafa! Mousse de maracujá, mousse de morango, ninho e ninho com Nutella. Promoção 3 garrafas por R$ 25,00. Peça pelo WhatsApp.",
+ "description": "Phelps Açaí: açaí na garrafa! mousse de maracujá, mousse de morango, ninho e ninho com Nutella. Promoção 3 garrafas por R$ 25,00. Peça pelo WhatsApp.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

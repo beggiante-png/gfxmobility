@@ -23,6 +23,11 @@
 "size": 359104
 },
 {
+"file": ".vercel/output/static/fotos/p_garrafa.jpg",
+"sha": "457e3d5c64b4ba550ac697123be5c07b5836a758",
+"size": 178435
+},
+{
 "file": ".vercel/output/static/fotos/p_promo.jpg",
 "sha": "53c82cfbaff63467d30e7b03fb09fa34da72bdaa",
 "size": 225806
@@ -49,22 +54,22 @@
 },
 {
 "file": ".vercel/output/static/index.html",
-"sha": "38af137c2d50cc20e7b7e6d0a6c898b5233c3ee5",
-"size": 165932
+"sha": "1909188ad3e58ee229473035c6f4acc41d5feddf",
+"size": 171686
 },
 {
 "file": ".vercel/output/static/manifest.webmanifest",
-"sha": "20977ad0c49dceb001ba36082522090db1006aa3",
+"sha": "35ed8df761f6c922bfe8571857d9dce8d9cf5f8a",
 "size": 705
 },
 {
 "file": ".vercel/output/static/painel.html",
-"sha": "a3b8b7d6294a4307690acb5e24b8dcc5c9d743af",
-"size": 168733
+"sha": "76da60a8620849826ce9e89c30e8379da2529d4b",
+"size": 171177
 },
 {
 "file": ".vercel/output/static/sw.js",
-"sha": "1e228609ed5db4de7f17d60aa27ef80854b401d5",
+"sha": "d2c5345dd822a430890f254c7900699ad0f68770",
 "size": 1041
 }
 ]
