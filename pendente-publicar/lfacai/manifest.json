@@ -14,13 +14,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "f0d9b808ba01f91e4bcb1a74fb98911dc71bb40a",
+   "sha": "68457d746f8457241daab7c102f955d24b6eefe3",
    "size": 1042
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "68f2046c996077f3b4a7a514dc8e4857d602cd42",
-   "size": 197071
+   "sha": "f91d0d6d0b81545443ed9024403aef9f9492b955",
+   "size": 202310
   },
   {
    "file": ".vercel/output/static/painel.html",
