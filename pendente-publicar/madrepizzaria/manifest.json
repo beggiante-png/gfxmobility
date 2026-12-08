@@ -1,291 +1,291 @@
 {
-"name": "madrepizzaria",
-"project": null,
-"files": [
-{
-"file": ".vercel/output/config.json",
-"sha": "1081c780b93024b83f5e3eb11801b646af116181",
-"size": 326
-},
-{
-"file": ".vercel/output/static/adm/index.html",
-"sha": "6b5562d2434e5c86792fdb2b58936067ca437449",
-"size": 348
-},
-{
-"file": ".vercel/output/static/admin/index.html",
-"sha": "6b5562d2434e5c86792fdb2b58936067ca437449",
-"size": 348
-},
-{
-"file": ".vercel/output/static/fotos/logo.png",
-"sha": "291623972c701437aaee7eddd25fd3c8bd83a194",
-"size": 652343
-},
-{
-"file": ".vercel/output/static/fotos/p_4queijos.jpg",
-"sha": "ab8acfcda8b2954653ec1f051745c413334890e9",
-"size": 186648
-},
-{
-"file": ".vercel/output/static/fotos/p_alhobacon.jpg",
-"sha": "ba8054f55b0ec2aaa3e5927faedf979748c120de",
-"size": 178182
-},
-{
-"file": ".vercel/output/static/fotos/p_amora.jpg",
-"sha": "8cca570e0b5ab32f98f8b9ba513194357fad6555",
-"size": 211979
-},
-{
-"file": ".vercel/output/static/fotos/p_avela.jpg",
-"sha": "23000ed81d59c569911250a392a791de23570c2d",
-"size": 171837
-},
-{
-"file": ".vercel/output/static/fotos/p_banana.jpg",
-"sha": "0ad555997d02f83d19e709d07e9b7102aa674f83",
-"size": 200252
-},
-{
-"file": ".vercel/output/static/fotos/p_calabacon.jpg",
-"sha": "171e3bc01e5d0c3f2800714da95464eb0b44de85",
-"size": 182576
-},
-{
-"file": ".vercel/output/static/fotos/p_calabresa.jpg",
-"sha": "fbea158d617ca5441ac23c8021442d4d8fe79c86",
-"size": 209432
-},
-{
-"file": ".vercel/output/static/fotos/p_catuperu.jpg",
-"sha": "0242967c4faa8a72399c5888148c1d90b86de441",
-"size": 159750
-},
-{
-"file": ".vercel/output/static/fotos/p_cheddarbacon.jpg",
-"sha": "d17d4222d8fcb6ed3ee0c83caf6a46e7b1905b0b",
-"size": 172413
-},
-{
-"file": ".vercel/output/static/fotos/p_coca2l.jpg",
-"sha": "3ffcd7395494af18576f33934591f0c5d070c737",
-"size": 35646
-},
-{
-"file": ".vercel/output/static/fotos/p_cocalata.jpg",
-"sha": "4e08fb2a2afaeb0c4ed1c7739751c3177b901081",
-"size": 162149
-},
-{
-"file": ".vercel/output/static/fotos/p_combo_missao.jpg",
-"sha": "ae29af367a02e1bc3d4b34fe016e35d4c225b624",
-"size": 196587
-},
-{
-"file": ".vercel/output/static/fotos/p_costelinha.jpg",
-"sha": "378d21552690b9d01cf3ab1be0bac481dab75526",
-"size": 207581
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_avela.jpg",
-"sha": "cbffb182570e299e1b4e9df395e9fc2716203d8d",
-"size": 200870
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_calabresa.jpg",
-"sha": "0b6d86203d35aa6f5c3610fc8409e9f96a2e9cbf",
-"size": 142317
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_calbacon.jpg",
-"sha": "4f30329939d25d2be65df33c48a4e4c60f559446",
-"size": 151807
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_costelinha.jpg",
-"sha": "f46f58dd3a56e4f7444490abb77fa8b0ca7992b4",
-"size": 150990
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_frango.jpg",
-"sha": "e108c3af3762f02c9127b0d50535b02c5e4d0846",
-"size": 152140
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_frangobacon.jpg",
-"sha": "f57974c4f09a2acf415b0a59a212484c56bfedfc",
-"size": 173005
-},
-{
-"file": ".vercel/output/static/fotos/p_cz_marguerita.jpg",
-"sha": "f6f2384d2d322fd12004154f9837b2498db68e33",
-"size": 116408
-},
-{
-"file": ".vercel/output/static/fotos/p_damadre.jpg",
-"sha": "441538a7d5f45bd801199e65041d5f0a60c902df",
-"size": 175089
-},
-{
-"file": ".vercel/output/static/fotos/p_frangocatu.jpg",
-"sha": "28d6b318f0de5abe9b142e91bb94f7ffc0474289",
-"size": 187563
-},
-{
-"file": ".vercel/output/static/fotos/p_guar1l.jpg",
-"sha": "99ddf4f2e4c318b353237338b197002b9e47db60",
-"size": 156547
-},
-{
-"file": ".vercel/output/static/fotos/p_guar2l.jpg",
-"sha": "9b6241d3f390c938b0e78a9e5d6cbd3111fb21ec",
-"size": 41714
-},
-{
-"file": ".vercel/output/static/fotos/p_guarlata.jpg",
-"sha": "62bac10952d14b0333f0089588bb2759a767dc96",
-"size": 84926
-},
-{
-"file": ".vercel/output/static/fotos/p_lombo.jpg",
-"sha": "f941bbb9a158f0844556946de36868fd82f70ac4",
-"size": 185695
-},
-{
-"file": ".vercel/output/static/fotos/p_marguerita.jpg",
-"sha": "469b58c59ef99ce7b7f7f44c5eafa74d6bfceae3",
-"size": 177137
-},
-{
-"file": ".vercel/output/static/fotos/p_pacoca.jpg",
-"sha": "9f645e262f54973b4a3eb21202c48534d987f4ba",
-"size": 224617
-},
-{
-"file": ".vercel/output/static/fotos/p_palmito.jpg",
-"sha": "93374709905861afabf926f8eb775fa4474283b2",
-"size": 168798
-},
-{
-"file": ".vercel/output/static/fotos/p_portuguesa.jpg",
-"sha": "7ccd9280d3b9e58e089d88fe5b98809d688c90c7",
-"size": 171130
-},
-{
-"file": ".vercel/output/static/fotos/p_suco.jpg",
-"sha": "3da4f6bfb96f788d49f95d0e851a5bcfb4795632",
-"size": 84711
-},
-{
-"file": ".vercel/output/static/fotos/p_suprema.jpg",
-"sha": "441538a7d5f45bd801199e65041d5f0a60c902df",
-"size": 175089
-},
-{
-"file": ".vercel/output/static/fotos/p_trancada.jpg",
-"sha": "38f120fbd0d203d89e64284b0ca7be2ce49fe519",
-"size": 196824
-},
-{
-"file": ".vercel/output/static/fotos/p_vaquinha.jpg",
-"sha": "2e75f589d5b201cecd8a851bdd6d526045e2b694",
-"size": 189227
-},
-{
-"file": ".vercel/output/static/fotos/p_vegetariana.jpg",
-"sha": "34f154fce1562576f5098238328ed131b6042cd0",
-"size": 199155
-},
-{
-"file": ".vercel/output/static/fotos/t_about.jpg",
-"sha": "a64682fdfbb79ddc6cacafbad6fa61689c436a98",
-"size": 218104
-},
-{
-"file": ".vercel/output/static/fotos/t_atend.jpg",
-"sha": "ec53f728ac23498ecca76e259481d672ac55e4c3",
-"size": 236322
-},
-{
-"file": ".vercel/output/static/fotos/t_big.jpg",
-"sha": "5d28fba8fde3985e1ca05993443a701a9cd52a04",
-"size": 270359
-},
-{
-"file": ".vercel/output/static/fotos/t_hero.jpg",
-"sha": "e19c5c4319267e27990d396332bda948f37941bf",
-"size": 258350
-},
-{
-"file": ".vercel/output/static/fotos/t_hor.jpg",
-"sha": "e26a21b07698ab00cbd231a2678af251049b5433",
-"size": 210926
-},
-{
-"file": ".vercel/output/static/fotos/t_natal.jpg",
-"sha": "ce2ecea0f11abe1384f610092e9a50fcba03da9b",
-"size": 120002
-},
-{
-"file": ".vercel/output/static/fotos/t_pizza.jpg",
-"sha": "ec53f728ac23498ecca76e259481d672ac55e4c3",
-"size": 236322
-},
-{
-"file": ".vercel/output/static/fotos/tema_cor.jpg",
-"sha": "9c9811417f2139b32033330f7598f62f3a21366f",
-"size": 16078
-},
-{
-"file": ".vercel/output/static/fotos/tema_disco.webp",
-"sha": "a7a3a28cfca4529ebfdd575adeeba9a732b6fdc0",
-"size": 67036
-},
-{
-"file": ".vercel/output/static/icone-192.png",
-"sha": "d5fabf265b02022f0f2016b05b90fa53f870e418",
-"size": 49449
-},
-{
-"file": ".vercel/output/static/icone-512.png",
-"sha": "66a97506ee84c9bd0f30933128e185fed778fd21",
-"size": 301106
-},
-{
-"file": ".vercel/output/static/icone-maskable-512.png",
-"sha": "6dc3caa225ed2ab86c6e99283310f94add7244fd",
-"size": 178302
-},
-{
-"file": ".vercel/output/static/index.html",
-"sha": "df5f38879b131b89202b77fc24b26939ae3db0f0",
-"size": 249850
-},
-{
-"file": ".vercel/output/static/manifest.webmanifest",
-"sha": "78fbe0d319569f58efa94f09816df62c60d73fef",
-"size": 657
-},
-{
-"file": ".vercel/output/static/painel-sw.js",
-"sha": "12d716418f1e27e1bc372f058dc806097a09e551",
-"size": 1201
-},
-{
-"file": ".vercel/output/static/painel.html",
-"sha": "344a652f066e5ecd8babf2f31cfaa2db8e171cf9",
-"size": 267973
-},
-{
-"file": ".vercel/output/static/painel.webmanifest",
-"sha": "d8e827c1d93b8f5643f9330c1fea1c9f58391f37",
-"size": 727
-},
-{
-"file": ".vercel/output/static/sw.js",
-"sha": "2c4028ad58f73b8af3e38f0dbe45411820cd8201",
-"size": 1042
-}
-]
+ "name": "madrepizzaria",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "6b5562d2434e5c86792fdb2b58936067ca437449",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "6b5562d2434e5c86792fdb2b58936067ca437449",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "291623972c701437aaee7eddd25fd3c8bd83a194",
+   "size": 652343
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_4queijos.jpg",
+   "sha": "ab8acfcda8b2954653ec1f051745c413334890e9",
+   "size": 186648
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_alhobacon.jpg",
+   "sha": "ba8054f55b0ec2aaa3e5927faedf979748c120de",
+   "size": 178182
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_amora.jpg",
+   "sha": "8cca570e0b5ab32f98f8b9ba513194357fad6555",
+   "size": 211979
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_avela.jpg",
+   "sha": "23000ed81d59c569911250a392a791de23570c2d",
+   "size": 171837
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_banana.jpg",
+   "sha": "0ad555997d02f83d19e709d07e9b7102aa674f83",
+   "size": 200252
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_calabacon.jpg",
+   "sha": "171e3bc01e5d0c3f2800714da95464eb0b44de85",
+   "size": 182576
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_calabresa.jpg",
+   "sha": "fbea158d617ca5441ac23c8021442d4d8fe79c86",
+   "size": 209432
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_catuperu.jpg",
+   "sha": "0242967c4faa8a72399c5888148c1d90b86de441",
+   "size": 159750
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cheddarbacon.jpg",
+   "sha": "d17d4222d8fcb6ed3ee0c83caf6a46e7b1905b0b",
+   "size": 172413
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_coca2l.jpg",
+   "sha": "3ffcd7395494af18576f33934591f0c5d070c737",
+   "size": 35646
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cocalata.jpg",
+   "sha": "4e08fb2a2afaeb0c4ed1c7739751c3177b901081",
+   "size": 162149
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_combo_missao.jpg",
+   "sha": "ae29af367a02e1bc3d4b34fe016e35d4c225b624",
+   "size": 196587
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_costelinha.jpg",
+   "sha": "378d21552690b9d01cf3ab1be0bac481dab75526",
+   "size": 207581
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_avela.jpg",
+   "sha": "cbffb182570e299e1b4e9df395e9fc2716203d8d",
+   "size": 200870
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_calabresa.jpg",
+   "sha": "0b6d86203d35aa6f5c3610fc8409e9f96a2e9cbf",
+   "size": 142317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_calbacon.jpg",
+   "sha": "4f30329939d25d2be65df33c48a4e4c60f559446",
+   "size": 151807
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_costelinha.jpg",
+   "sha": "f46f58dd3a56e4f7444490abb77fa8b0ca7992b4",
+   "size": 150990
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_frango.jpg",
+   "sha": "e108c3af3762f02c9127b0d50535b02c5e4d0846",
+   "size": 152140
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_frangobacon.jpg",
+   "sha": "f57974c4f09a2acf415b0a59a212484c56bfedfc",
+   "size": 173005
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cz_marguerita.jpg",
+   "sha": "f6f2384d2d322fd12004154f9837b2498db68e33",
+   "size": 116408
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_damadre.jpg",
+   "sha": "441538a7d5f45bd801199e65041d5f0a60c902df",
+   "size": 175089
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_frangocatu.jpg",
+   "sha": "28d6b318f0de5abe9b142e91bb94f7ffc0474289",
+   "size": 187563
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_guar1l.jpg",
+   "sha": "99ddf4f2e4c318b353237338b197002b9e47db60",
+   "size": 156547
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_guar2l.jpg",
+   "sha": "9b6241d3f390c938b0e78a9e5d6cbd3111fb21ec",
+   "size": 41714
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_guarlata.jpg",
+   "sha": "62bac10952d14b0333f0089588bb2759a767dc96",
+   "size": 84926
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_lombo.jpg",
+   "sha": "f941bbb9a158f0844556946de36868fd82f70ac4",
+   "size": 185695
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_marguerita.jpg",
+   "sha": "469b58c59ef99ce7b7f7f44c5eafa74d6bfceae3",
+   "size": 177137
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca.jpg",
+   "sha": "9f645e262f54973b4a3eb21202c48534d987f4ba",
+   "size": 224617
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_palmito.jpg",
+   "sha": "93374709905861afabf926f8eb775fa4474283b2",
+   "size": 168798
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_portuguesa.jpg",
+   "sha": "7ccd9280d3b9e58e089d88fe5b98809d688c90c7",
+   "size": 171130
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_suco.jpg",
+   "sha": "3da4f6bfb96f788d49f95d0e851a5bcfb4795632",
+   "size": 84711
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_suprema.jpg",
+   "sha": "441538a7d5f45bd801199e65041d5f0a60c902df",
+   "size": 175089
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trancada.jpg",
+   "sha": "38f120fbd0d203d89e64284b0ca7be2ce49fe519",
+   "size": 196824
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vaquinha.jpg",
+   "sha": "2e75f589d5b201cecd8a851bdd6d526045e2b694",
+   "size": 189227
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vegetariana.jpg",
+   "sha": "34f154fce1562576f5098238328ed131b6042cd0",
+   "size": 199155
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "a64682fdfbb79ddc6cacafbad6fa61689c436a98",
+   "size": 218104
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_atend.jpg",
+   "sha": "ec53f728ac23498ecca76e259481d672ac55e4c3",
+   "size": 236322
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "5d28fba8fde3985e1ca05993443a701a9cd52a04",
+   "size": 270359
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_hero.jpg",
+   "sha": "e19c5c4319267e27990d396332bda948f37941bf",
+   "size": 258350
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_hor.jpg",
+   "sha": "e26a21b07698ab00cbd231a2678af251049b5433",
+   "size": 210926
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_natal.jpg",
+   "sha": "ce2ecea0f11abe1384f610092e9a50fcba03da9b",
+   "size": 120002
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_pizza.jpg",
+   "sha": "ec53f728ac23498ecca76e259481d672ac55e4c3",
+   "size": 236322
+  },
+  {
+   "file": ".vercel/output/static/fotos/tema_cor.jpg",
+   "sha": "9c9811417f2139b32033330f7598f62f3a21366f",
+   "size": 16078
+  },
+  {
+   "file": ".vercel/output/static/fotos/tema_disco.webp",
+   "sha": "a7a3a28cfca4529ebfdd575adeeba9a732b6fdc0",
+   "size": 67036
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "d5fabf265b02022f0f2016b05b90fa53f870e418",
+   "size": 49449
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "66a97506ee84c9bd0f30933128e185fed778fd21",
+   "size": 301106
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "6dc3caa225ed2ab86c6e99283310f94add7244fd",
+   "size": 178302
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "742fbb5ab1da782dee0d024af3416c5a7cc02205",
+   "size": 249850
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "78fbe0d319569f58efa94f09816df62c60d73fef",
+   "size": 657
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "12d716418f1e27e1bc372f058dc806097a09e551",
+   "size": 1201
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "3243d377e549fb9c63fe03f18b2812e901e580d0",
+   "size": 267973
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "d8e827c1d93b8f5643f9330c1fea1c9f58391f37",
+   "size": 727
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "2c4028ad58f73b8af3e38f0dbe45411820cd8201",
+   "size": 1042
+  }
+ ]
 }
