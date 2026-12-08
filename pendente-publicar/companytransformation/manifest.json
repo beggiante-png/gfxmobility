@@ -3,6 +3,11 @@
 "project": "prj_RqM6NJzV0oAyN32vohmRbwYvdriW",
 "files": [
 {
+"file": "img/l_adonis.png",
+"sha": "df0a5aeb29b0813191054c47a5e758a8e299c855",
+"size": 42188
+},
+{
 "file": "img/l_anacai.png",
 "sha": "a529bc857db82c73d143bf84f611bbfa0bfb1d4c",
 "size": 91831
@@ -28,6 +33,11 @@
 "size": 62642
 },
 {
+"file": "img/l_lf.png",
+"sha": "e3a10efa6cc66ced694dfa8ade8ec0d8de3a8bc7",
+"size": 119763
+},
+{
 "file": "img/l_ph.png",
 "sha": "21e5c4c9474b626fa7339d8403996fac9ca5c4d0",
 "size": 121507
@@ -36,6 +46,16 @@
 "file": "img/l_recanto.png",
 "sha": "2f94370db840b21fd29be1e65e65e24850ce6481",
 "size": 154800
+},
+{
+"file": "img/l_tubarao.png",
+"sha": "4ab783e2c1377a681f10e01edbca92c7fb1b64f5",
+"size": 145518
+},
+{
+"file": "img/s_adonis.jpg",
+"sha": "a914ecabf4aad06b60be6e927acfa2cedc4e146c",
+"size": 108248
 },
 {
 "file": "img/s_anacai.jpg",
@@ -63,6 +83,11 @@
 "size": 141249
 },
 {
+"file": "img/s_lf.jpg",
+"sha": "eca2703483323bd34971196ee49388ab7eb78fd0",
+"size": 99538
+},
+{
 "file": "img/s_ph.jpg",
 "sha": "64ff7b032ea71da303dec4d9f00987bd8e45a975",
 "size": 129904
@@ -73,9 +98,14 @@
 "size": 131286
 },
 {
+"file": "img/s_tubarao.jpg",
+"sha": "02300304a1e815dc232a23386607cddf42ab95c4",
+"size": 110678
+},
+{
 "file": "index.html",
-"sha": "f388da081ea0eb7863ca4e5b08e536431a27b321",
-"size": 27474
+"sha": "ebd78da545875d7e6f10b4f72959fae4ae87682d",
+"size": 31537
 }
 ]
 }
