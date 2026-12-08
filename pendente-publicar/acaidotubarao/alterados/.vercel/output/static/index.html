@@ -46,7 +46,7 @@ function route(a,b){var u="https://router.project-osrm.org/route/v1/driving/"+a.
 function dist(a,b){return route(a,b).then(function(d){return d!=null?{km:d,via:"rota"}:{km:hav(a,b),via:"reta"}})}
 var CUR={rua:"",num:"",bairro:"",comp:""},GPSL="";
 function fv(id){var e=document.getElementById(id);return e?e.value.replace(/\s+/g," ").trim():""}
-function comp(){CUR.rua=fv("tub-rua");CUR.num=fv("tub-num");CUR.bairro=fv("tub-bai");CUR.comp=fv("tub-cmp");var t=[];if(CUR.rua)t.push(CUR.rua+(CUR.num?", "+CUR.num:""));if(CUR.bairro)t.push("Bairro "+CUR.bairro);var x=t.join(" - ");if(CUR.comp)x+=(x?" ":"")+"("+CUR.comp+")";if(GPSL)x+=(x?" | ":"")+"Localização: "+GPSL;return x}
+function comp(){CUR.rua=fv("tub-rua");CUR.num=fv("tub-num");CUR.bairro=fv("tub-bai");CUR.comp="";var t=[];if(CUR.rua)t.push(CUR.rua+(CUR.num?", "+CUR.num:""));if(CUR.bairro)t.push("Bairro "+CUR.bairro);var x=t.join(" - ");if(CUR.comp)x+=(x?" ":"")+"("+CUR.comp+")";if(GPSL)x+=(x?" | ":"")+"Localização: "+GPSL;return x}
 function ready(){return CUR.rua.length>=3&&CUR.bairro.length>=2}
 function sync(){var inp=document.querySelector("[data-cart-address]");if(!inp)return"";var v=comp();var set=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,"value").set;set.call(inp,v);inp.dispatchEvent(new Event("input",{bubbles:true}));return v}
 function geoFields(){var r=CUR.rua,n=CUR.num,bx=CUR.bairro,P=", Porto Velho, Rondônia",tries=[];if(n)tries.push(r+" "+n+", "+bx+P);if(n)tries.push(r+" "+n+P);tries.push(r+", "+bx+P);tries.push(r+P);tries.push(bx+P);var i=0,approx=false;
@@ -54,10 +54,10 @@ function geoFields(){var r=CUR.rua,n=CUR.num,bx=CUR.bairro,P=", Porto Velho, Ron
  return next()}
 var APX=false;
 function box(){var b=document.getElementById("tub-km");if(b)return b;var inp=document.querySelector("[data-cart-address]");if(!inp)return null;var lb=inp.closest("label")||inp.parentNode;lb.style.display="none";b=document.createElement("div");b.id="tub-km";
- b.innerHTML='<label class="km-f">Rua<input id="tub-rua" type="text" autocomplete="address-line1" maxlength="80" placeholder="Ex.: Av. Mamoré"></label><div class="km-row"><label class="km-f">Número<input id="tub-num" type="text" inputmode="numeric" maxlength="8" placeholder="Ex.: 5220"></label><label class="km-f">Bairro<input id="tub-bai" type="text" autocomplete="address-level3" maxlength="60" placeholder="Ex.: Esperança da Comunidade"></label></div><label class="km-f">Complemento ou ponto de referência (opcional)<input id="tub-cmp" type="text" maxlength="80" placeholder="Ex.: casa azul, perto da escola"></label><button type="button" id="tub-gps">📍 Usar minha localização</button><div class="km-s" id="tub-st" hidden></div>';
+ b.innerHTML='<label class="km-f">Rua<input id="tub-rua" type="text" autocomplete="address-line1" maxlength="80" placeholder="Ex.: Av. Mamoré"></label><div class="km-row"><label class="km-f">Número<input id="tub-num" type="text" inputmode="numeric" maxlength="8" placeholder="Ex.: 5220"></label><label class="km-f">Bairro<input id="tub-bai" type="text" autocomplete="address-level3" maxlength="60" placeholder="Ex.: Esperança da Comunidade"></label></div><button type="button" id="tub-gps">📍 Usar minha localização</button><div class="km-s" id="tub-st" hidden></div>';
  lb.insertAdjacentElement("afterend",b);b.querySelector("#tub-gps").addEventListener("click",gps);
  var go=function(now){clearTimeout(timer);var run=function(){GPSL="";var v=sync();calc(v,null)};if(now)run();else timer=setTimeout(run,1100)};
- ["tub-rua","tub-num","tub-bai","tub-cmp"].forEach(function(id){var e=b.querySelector("#"+id);e.addEventListener("input",function(){go(false)});e.addEventListener("blur",function(){go(true)})});return b}
+ ["tub-rua","tub-num","tub-bai"].forEach(function(id){var e=b.querySelector("#"+id);e.addEventListener("input",function(){go(false)});e.addEventListener("blur",function(){go(true)})});return b}
 function modeEnt(){var r=document.querySelector('input[name="cart-mode"]:checked');return !r||r.value==="Entrega"}
 var REF=0;function refresh(){REF=1;try{var r=document.querySelector('input[name="cart-mode"]:checked');if(r)r.dispatchEvent(new Event("change",{bubbles:true}))}finally{REF=0}}
 function show(t,cls){var e=document.getElementById("tub-st");if(!e)return;e.hidden=!t;e.textContent=t||"";e.className="km-s "+(cls||"")}
