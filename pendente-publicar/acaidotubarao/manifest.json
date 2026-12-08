@@ -74,8 +74,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "cdcc13c6645be162d5cd8f5903dcac10aa752c26",
-   "size": 172622
+   "sha": "792397dedd256e187ee9caa1dfe1d8b1eadf7487",
+   "size": 182557
   },
   {
    "file": ".vercel/output/static/sw.js",
@@ -91,6 +91,21 @@
    "file": ".vercel/output/static/fotos/t_tigela.jpg",
    "sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
    "size": 221053
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "50d80b9a6d59b6998cc72dd2f024fb42d8d471b5",
+   "size": 748
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "fe7b5033a0c9ec922c2d5ae4efd00707241d0de2",
+   "size": 219633
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "d243f727c312521b1237c6d1c149f36cd7751a5c",
+   "size": 1205
   }
  ]
 }
