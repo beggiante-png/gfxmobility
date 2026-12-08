@@ -39,7 +39,7 @@ def collage():
     for i,n in enumerate(['copo2','casc2','brow5']):c.paste(cov(Image.open(FIN+n+'.jpg').convert('RGB'),rw,rh),(lw+g//2+g//2,i*(rh+g)))
     return c
 _h=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'hero_origem.jpg')).convert('RGB');save('hero.jpg',_h.resize((1400,int(_h.height*1400/_h.width)),Image.LANCZOS),84)
-save('sobre.jpg',cov if False else Image.open(FIN+'pao_pacote.jpg').convert('RGB').resize((1000,int(Image.open(FIN+'pao_pacote.jpg').height*1000/Image.open(FIN+'pao_pacote.jpg').width))),84)
+_s=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sobre_origem.jpg')).convert('RGB');save('sobre.jpg',_s.resize((1400,int(_s.height*1400/_s.width)),Image.LANCZOS),84)
 # ---------- cardápio ----------
 ACOMP=['Paçoca','Leite condensado','Sucrilhos','Confete','Leite em pó','Banana','Amendoim']
 ADIC=[('Mousse de Maracujá',3),('Creme de Ninho',4),('Creme de Avelã',4),('Brigadeiro',4)]
