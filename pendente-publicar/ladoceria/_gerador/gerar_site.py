@@ -112,7 +112,7 @@ print('index ok',len(s))
 def jrep(p,marker,newobj,off=0):
     j=p.index(marker)+(len(marker) if marker.endswith('>') else len(marker)-1);o,e=json.JSONDecoder().raw_decode(p[j:]);return p[:j]+json.dumps(newobj,ensure_ascii=False)+p[j+e:]
 p=open(SRC+'painel.html',encoding='utf8').read()
-store={"name":"La Doceria","logo":"fotos/logo.png","wa":"5519971004205","niche":"","demo":False,"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
+store={"name":"La Doceria","logo":"fotos/logo.png","wa":"5519971004205","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
 p=jrep(p,'id="mvp-store">',store)
 p=jrep(p,'DEF={',{x['id']:x['o'] for x in P})
 p=jrep(p,'NAMES={',{x['id']:x['n'] for x in P})
