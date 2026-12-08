@@ -34,7 +34,7 @@ document.addEventListener("DOMContentLoaded",pixbox);
 document.addEventListener("mvp:order",function(e){var d=e.detail||{};if(d.payment!=="Pix")return;D=d;F=null;var m=build();m.querySelector("#lfa-v").textContent=money(d.total);m.querySelector("#lfa-fn").textContent="";m.querySelector("#lfa-file").value="";m.hidden=false;setTimeout(function(){m.hidden=false},400)});
 })();</script><style>#tub-km{display:grid;gap:6px;font-size:13px}#tub-km button{justify-self:start;padding:8px 14px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--card,#fff);font-weight:700;font-size:13px;cursor:pointer;color:inherit}#tub-km button:disabled{opacity:.5}#tub-km .km-s{padding:9px 12px;border-radius:12px;background:var(--bg,#f4eefb);line-height:1.4}#tub-km .km-s.ok{color:#1a7f37}#tub-km .km-s.fee{color:#b45309}#tub-km[hidden]{display:none}</style>
 <script>/*tub-km*/(function(){
-var LIM=5,TAXA=5,BOX="-64.15,-8.55,-63.60,-8.98",LOJA="Avenida Mamoré 5220, Esperança da Comunidade, Porto Velho, Rondônia, Brasil",CK="tub-loja-geo-v1",seq=0,timer=null,last="";
+var LIM=5,TAXA=10,BOX="-64.15,-8.55,-63.60,-8.98",LOJA="Avenida Mamoré 5220, Esperança da Comunidade, Porto Velho, Rondônia, Brasil",CK="tub-loja-geo-v1",seq=0,timer=null,last="";
 function brl(v){return "R$ "+v.toFixed(2).replace(".",",")}
 function rad(x){return x*Math.PI/180}
 function hav(a,b){var R=6371,dLa=rad(b.lat-a.lat),dLo=rad(b.lon-a.lon),h=Math.sin(dLa/2)*Math.sin(dLa/2)+Math.cos(rad(a.lat))*Math.cos(rad(b.lat))*Math.sin(dLo/2)*Math.sin(dLo/2);return 2*R*Math.asin(Math.sqrt(h))}
