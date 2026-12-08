@@ -1,0 +1,161 @@
+{
+ "name": "ladoceria",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "4b92f5433718949200adb51bb58d0d893835aa62",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "4b92f5433718949200adb51bb58d0d893835aa62",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/fotos/acai1.jpg",
+   "sha": "11ec046cb3d278413ed3bed724d545182da99019",
+   "size": 93547
+  },
+  {
+   "file": ".vercel/output/static/fotos/acai2.jpg",
+   "sha": "06e6fff49b78db577947b0098c94c6d962b66bb8",
+   "size": 80087
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow1.jpg",
+   "sha": "54afe417bc82dcd85a3948c0b61f20524abb48c3",
+   "size": 56376
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow2.jpg",
+   "sha": "920f946683179abc33a83a3e690591f71023a1ab",
+   "size": 58362
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow3.jpg",
+   "sha": "2cf386fc5594d1346f602f6846b3f5c18d9ce1f6",
+   "size": 59464
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow4.jpg",
+   "sha": "d4d63114a941b5e777e3e9a1b497534e1ca6190c",
+   "size": 63461
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow5.jpg",
+   "sha": "9d16c3d6b8346f381146d532462bc25b7ab7c429",
+   "size": 60658
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow6.jpg",
+   "sha": "e97f50e8ec5a4b5c16b1afe1cebe1c0a9ee9efb7",
+   "size": 72749
+  },
+  {
+   "file": ".vercel/output/static/fotos/brow7.jpg",
+   "sha": "d82850ff309a7a6027ce6e4d9531408ab3c8a5ef",
+   "size": 69263
+  },
+  {
+   "file": ".vercel/output/static/fotos/cascone.jpg",
+   "sha": "814344b4c8b89d6e87641b9ad67b4b545ae73ea7",
+   "size": 74104
+  },
+  {
+   "file": ".vercel/output/static/fotos/cone.jpg",
+   "sha": "673542af7f2d83954b0efe7b16e6dbe8e1a5f246",
+   "size": 74738
+  },
+  {
+   "file": ".vercel/output/static/fotos/copo1.jpg",
+   "sha": "45f482f399212fc9309735a286c00d03439f8f28",
+   "size": 68015
+  },
+  {
+   "file": ".vercel/output/static/fotos/copo2.jpg",
+   "sha": "9672c1f28051c0b8d77438b61596f8d618c43f4c",
+   "size": 75922
+  },
+  {
+   "file": ".vercel/output/static/fotos/copo3.jpg",
+   "sha": "9af35638c0e14f3351e9fc19106332718f90dab0",
+   "size": 73841
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa.jpg",
+   "sha": "ed1e945226ccd5b3d3f27d59e6999be72a5318a5",
+   "size": 74801
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "22a5fef7a658aeab5450b7e52f09a0b91433b406",
+   "size": 195819
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "34c902a956812d323f7fb3b727dfbb39beca206e",
+   "size": 171377
+  },
+  {
+   "file": ".vercel/output/static/fotos/pao.jpg",
+   "sha": "8b8fa296fd3e279375337633ada4abf73874df17",
+   "size": 126721
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "0c85debf48bdc83fce7ac330a5362a04044d6488",
+   "size": 177146
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "07687301e888b8600eb419c0848391c4b801355d",
+   "size": 38456
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "34c902a956812d323f7fb3b727dfbb39beca206e",
+   "size": 171377
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "f83b4a547cc0daf826c4c61cc80b87aa64a81168",
+   "size": 117438
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "ee6796b596eb0db9f436574d1c3f3e58c8e2caf5",
+   "size": 190078
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "286e00e94c87a52109c3f83d01e48a31b1dd37cf",
+   "size": 672
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "09f07dcb12b65211fe517d14f294bfa46a11c721",
+   "size": 1197
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "95ea346ee34b00014c644a522e7176f2c0509175",
+   "size": 190322
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "e540760cb494faa4cbbe21b07653811da389eb6e",
+   "size": 724
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "2ef29a1fb3bb13d6cd5969f2efd478ce51dc3b2c",
+   "size": 1041
+  }
+ ]
+}
