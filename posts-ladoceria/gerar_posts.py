@@ -42,7 +42,7 @@ post('04-fatia-pizza-brownie.jpg',['brow5'],'Fatia Pizza de Brownie','7 sabores:
 post('05-cones-trufados.jpg',['cone2'],'Cones Trufados','Brigadeiro, Oreo, Ninho, Ferrero Rocher e mais sabores.','R$ 10 cada')
 post('06-cascone-gourmet.jpg',['casc2'],'Cascone Gourmet','9 sabores, de Kinder Bueno a surpresa de uva.','R$ 15 cada')
 post('07-pao-de-mel.jpg',['pao_pacote'],'Pão de Mel','Doce de leite, prestígio, brigadeiro ou maracujá.','R$ 10 cada')
-post('08-hora-marcada-encomendas.jpg',['pao_fatia','copo1','brow3'],'Somente com hora marcada','Entregamos em Rio Claro. Aceitamos encomendas! WhatsApp (19) 97100-4205.',None,'Agende pelo link')
+post('08-hora-marcada-encomendas.jpg',['pao_fatia','copo1','brow3'],'Aceitamos encomendas','Entregamos em toda Rio Claro. Chame no WhatsApp (19) 97100-4205.',None,'Peça pelo link')
 # story com link
 W,H=1080,1920;c=Image.new('RGB',(W,H),BR);d=ImageDraw.Draw(c)
 for i,(p,y) in enumerate([('copo2',0),('casc2',0)]):c.paste(cov(Image.open(F+p+'.jpg').convert('RGB'),W//2-4,820),(i*(W//2+4),160))
@@ -50,5 +50,5 @@ c.paste(cov(Image.open(F+'brow5.jpg').convert('RGB'),W,520),(0,990))
 l,m=lg(220);c.paste(l,((W-220)//2,-10+0),m) if False else None
 ctext(d,40,'La Doceria',ft(80),WH)
 d.rounded_rectangle((90,1560,W-90,1760),50,fill=PK);ctext(d,1590,'PEÇA PELO SITE',ft(72),WH);ctext(d,1685,'Cardápio digital · toque no link',ft(40),WH)
-ctext(d,1810,'Somente com hora marcada · Rio Claro',ft(36),(240,214,205))
+ctext(d,1810,'Entregamos em toda Rio Claro',ft(36),(240,214,205))
 c.save('09-story-link.jpg',quality=90)

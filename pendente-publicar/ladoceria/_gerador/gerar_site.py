@@ -38,7 +38,7 @@ def collage():
     rw=W-lw-g//2;rh=(H-2*g)//3
     for i,n in enumerate(['copo2','casc2','brow5']):c.paste(cov(Image.open(FIN+n+'.jpg').convert('RGB'),rw,rh),(lw+g//2+g//2,i*(rh+g)))
     return c
-save('hero.jpg',collage(),84)
+_h=Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'hero_origem.jpg')).convert('RGB');save('hero.jpg',_h.resize((1400,int(_h.height*1400/_h.width)),Image.LANCZOS),84)
 save('sobre.jpg',cov if False else Image.open(FIN+'pao_pacote.jpg').convert('RGB').resize((1000,int(Image.open(FIN+'pao_pacote.jpg').height*1000/Image.open(FIN+'pao_pacote.jpg').width))),84)
 # ---------- cardápio ----------
 ACOMP=['Paçoca','Leite condensado','Sucrilhos','Confete','Leite em pó','Banana','Amendoim']
@@ -84,13 +84,13 @@ s=re.sub(r'<div class="bt-grid">.*?</div><p class="empty"',lambda m:grid,s,count
 menu={'notes':True,'upsell':[],'promos':[],'products':{p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}}
 s=re.sub(r'(<script type="application/json" id="mvp-menu">).*?(</script>)',lambda m:m.group(1)+json.dumps(menu,ensure_ascii=False)+m.group(2),s,count=1,flags=re.S)
 # textos
-R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.','confeitaria em Rio Claro: açaí, copo da felicidade, brownie, cones trufados e pão de mel. Somente com hora marcada.'),('Porto Velho · Aberto das 13h30 às 20h30','Rio Claro · Somente com hora marcada'),
+R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.','confeitaria em Rio Claro: açaí, copo da felicidade, brownie, cones trufados e pão de mel. Entregamos em Rio Claro.'),('Porto Velho · Aberto das 13h30 às 20h30','Rio Claro · Doces feitos com carinho'),
 ('O açaí mais viciante de Porto Velho.','Doces que dão água na boca em Rio Claro.'),
-('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Açaí, copo da felicidade, fatia pizza de brownie, cones trufados, cascone gourmet e pão de mel. Peça pelo site e escolha seu horário.'),
-('Aberto todos os dias · 13h30 às 20h30','Somente com hora marcada'),
-('<strong>Entrega e Retirada</strong>','<strong>Entregamos em Rio Claro · Aceitamos encomendas</strong>'),
+('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Açaí, copo da felicidade, fatia pizza de brownie, cones trufados, cascone gourmet e pão de mel. Peça pelo site e receba em casa.'),
+('<small>Horário</small><strong>Aberto todos os dias · 13h30 às 20h30</strong>','<small>Encomendas</small><strong>Aceitamos encomendas · chame no WhatsApp</strong>'),('Aberto todos os dias · 13h30 às 20h30','Entregamos em toda Rio Claro · Encomendas'),
+('<strong>Entrega e Retirada</strong>','<strong>Entregamos em toda Rio Claro</strong>'),
 ('Mordida de tubarão em cada gole','Feito com carinho, do jeitinho que você gosta'),
-('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','A La Doceria é uma confeitaria de Rio Claro com açaí cremoso, copo da felicidade, fatia pizza de brownie, cones trufados, cascone gourmet e pão de mel. Atendemos somente com hora marcada e entregamos em toda a cidade. Aceitamos encomendas: chame no WhatsApp!'),
+('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','A La Doceria é uma confeitaria de Rio Claro com açaí cremoso, copo da felicidade, fatia pizza de brownie, cones trufados, cascone gourmet e pão de mel. Entregamos em toda a cidade. Aceitamos encomendas: chame no WhatsApp!'),
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Av. 1 SCT, 326 · São Caetano 2, Rio Claro - SP'),
 ('Av.+Mamor%C3%A9+5220+Porto+Velho+RO','Av+1+SCT+326+S%C3%A3o+Caetano+2+Rio+Claro+SP'),
 ('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/la_doceriarc/'),
@@ -129,7 +129,7 @@ for d in ('adm','admin'):
     f=OUT+d+'/index.html';x=open(f,encoding='utf8').read().replace('Açaí do Tubarão','La Doceria');open(f,'w',encoding='utf8').write(x)
 for f in ('sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
     x=open(SRC+f,encoding='utf8').read()
-    x=x.replace('tub-v17','ldc-v1').replace('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.','Confeitaria em Rio Claro: açaí, copo da felicidade, brownie, cones trufados e pão de mel. Somente com hora marcada.')
+    x=x.replace('tub-v17','ldc-v1').replace('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.','Confeitaria em Rio Claro: açaí, copo da felicidade, brownie, cones trufados e pão de mel. Entregamos em Rio Claro.')
     x=x.replace('Açaí do Tubarão','La Doceria').replace('Painel Tubarão','Painel La Doceria').replace('Tubarão','La Doceria').replace('#f6effd','#fbf3ee').replace('#3b0f6b',BR).replace('#2e0e5c','#3a2014').replace('tub','ldc')
     open(OUT+f,'w',encoding='utf8').write(x)
 # push + banco
