@@ -19,8 +19,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/logo.png",
-   "sha": "80422c456a1a354991f3fb36efb4f44a1780cb61",
-   "size": 536163
+   "sha": "159b0b7391b3ebbdf88ee622b3f046974d1f0c83",
+   "size": 442903
   },
   {
    "file": ".vercel/output/static/fotos/p_combo.jpg",
@@ -54,13 +54,13 @@
   },
   {
    "file": ".vercel/output/static/icone-192.png",
-   "sha": "8ee607d3ba2eec9d63283fc897f99d934bbbe478",
-   "size": 89332
+   "sha": "dc1b0159daebbd4c35a606a67a0a2cb5240a46a4",
+   "size": 76313
   },
   {
    "file": ".vercel/output/static/icone-512.png",
-   "sha": "80422c456a1a354991f3fb36efb4f44a1780cb61",
-   "size": 536163
+   "sha": "159b0b7391b3ebbdf88ee622b3f046974d1f0c83",
+   "size": 442903
   },
   {
    "file": ".vercel/output/static/index.html",
@@ -79,7 +79,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "454a43b7d68b59d9c0ca4b5d8115eb88493d601e",
+   "sha": "d825c106de163629d24e5cda180f50b19e4e76fe",
    "size": 1042
   },
   {
@@ -99,8 +99,8 @@
   },
   {
    "file": ".vercel/output/static/icone-maskable-512.png",
-   "sha": "fe7b5033a0c9ec922c2d5ae4efd00707241d0de2",
-   "size": 219633
+   "sha": "ea1ec5510fe5e3aee9805fbb572e2b30bf10125e",
+   "size": 300509
   },
   {
    "file": ".vercel/output/static/painel-sw.js",
