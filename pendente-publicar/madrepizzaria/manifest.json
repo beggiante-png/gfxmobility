@@ -19,8 +19,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/logo.png",
-   "sha": "291623972c701437aaee7eddd25fd3c8bd83a194",
-   "size": 652343
+   "sha": "49ee48e400266e0fee06fc19086d4a6de2996966",
+   "size": 805651
   },
   {
    "file": ".vercel/output/static/fotos/p_4queijos.jpg",
@@ -244,18 +244,18 @@
   },
   {
    "file": ".vercel/output/static/icone-192.png",
-   "sha": "d5fabf265b02022f0f2016b05b90fa53f870e418",
-   "size": 49449
+   "sha": "202bac91ee9c7a8a52aae413dfabfa69a1ee2027",
+   "size": 52851
   },
   {
    "file": ".vercel/output/static/icone-512.png",
-   "sha": "66a97506ee84c9bd0f30933128e185fed778fd21",
-   "size": 301106
+   "sha": "fea410e73f2ba0fb189dd3d5f53d1157542003dc",
+   "size": 345320
   },
   {
    "file": ".vercel/output/static/icone-maskable-512.png",
-   "sha": "6dc3caa225ed2ab86c6e99283310f94add7244fd",
-   "size": 178302
+   "sha": "7176ed60f08724cc3525e6ed1aedfdc5e7669052",
+   "size": 194511
   },
   {
    "file": ".vercel/output/static/index.html",
