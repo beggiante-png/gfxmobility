@@ -1,0 +1,101 @@
+{
+ "name": "acaie",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "bd4ad1fcdfaeb5778e51005a14b8293fbda67485",
+   "size": 341
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "bd4ad1fcdfaeb5778e51005a14b8293fbda67485",
+   "size": 341
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "4ce39e20e73f3b3491eca24c7a8ed48d9abd713a",
+   "size": 169324
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "850dfaa99f11f93b8287142a608f91a4ac297407",
+   "size": 394649
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
+   "sha": "a249c9925d95310131dceed768c9b157958137e8",
+   "size": 111243
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango.jpg",
+   "sha": "cd63e901fa833fbd1ecb59568cfcd2fb0ba93298",
+   "size": 105417
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse.jpg",
+   "sha": "129051043a4e36b20078a5cd31cfb85b8f5e5b76",
+   "size": 93535
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho.jpg",
+   "sha": "4b70920b76eb45ff75053ad53e309819fb080efe",
+   "size": 101922
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "0128ee23bfb58129a04d62dfb47cde4d55985cc9",
+   "size": 209643
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "be4bfd74d79ae8b0a24ad24e153640a53b582ed0",
+   "size": 56496
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "72d256cb1e0f09eb051eaa3e53f17d97befd7f0b",
+   "size": 299334
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "42b491e1d9b9a3aba4a15f22a79bbd0cf2ca1e24",
+   "size": 186116
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "558f293ebd59530988bf6b57af9695e76170f347",
+   "size": 166649
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "c5285a449f0d4a9bc797a24ac9b67622cbb65f53",
+   "size": 667
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "c361e26fc66b214b49aedfe73484f0737260a149",
+   "size": 1194
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "a8b03238189ea0c63aac882793f0c18156a1ec32",
+   "size": 184348
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "50393d645623a76f8d92f6cd9eeeb33dd8ea2035",
+   "size": 715
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "f2b5c2288dde444e041ea35bcc2686682d7407df",
+   "size": 1041
+  }
+ ]
+}
