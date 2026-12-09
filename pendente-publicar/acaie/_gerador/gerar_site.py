@@ -25,7 +25,7 @@ sab=[('morango','Morango com Nutella'),('mousse','Mousse de Maracujá'),('maracu
 for k,(cx,top) in cs.items():
     s=560;x0=min(max(0,cx-s//2),P0.width-s);save(f'p_{k}.jpg',P0.crop((x0,top,x0+s,top+s)).resize((700,700),Image.LANCZOS),84)
 P=[dict(id=uid(k),n=n,p=PRECO,c='Açaí na garrafa',img=f'fotos/p_{k}.jpg',d=f'Açaí na garrafa, gelado e cremoso, sabor {n.lower()}.',o=[]) for k,n in sab]
-save('hero.jpg',P0.crop((60,455,1060,1181)),85)
+_h=Image.open(H+'/fontes/hero.jpg').convert('RGB');save('hero.jpg',_h.resize((1400,int(_h.height*1400/_h.width)),Image.LANCZOS),85)
 w=1000;save('sobre.jpg',P0.resize((w,int(P0.height*w/P0.width))),84)
 def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').replace('í','i')).strip('-')
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
@@ -48,12 +48,12 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('Porto Velho · Aberto das 13h30 às 20h30','Gandu · Delivery de açaí na garrafa'),
 ('O açaí mais viciante de Porto Velho.','Açaí na garrafa que deixa você feliz.'),
 ('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Sabores cremosos com Nutella, ninho e mousse de maracujá. Peça pelo site e receba em casa.'),
-('<small>Horário</small><strong>Aberto todos os dias · 13h30 às 20h30</strong>','<small>Pedidos</small><strong>Peça pelo site ou pelo WhatsApp</strong>'),
+('<small>Horário</small><strong>Aberto todos os dias · 13h30 às 20h30</strong>','<small>Pedidos</small><strong>Peça em poucos toques</strong>'),
 ('<strong>Entrega e Retirada</strong>','<strong>Delivery em Gandu</strong>'),
 ('Mordida de tubarão em cada gole','Doce como mel, cremoso como deve ser'),
 ('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','A Açaiê faz açaí na garrafa cremoso, em sabores como morango com Nutella, mousse de maracujá, maracujá com Nutella e ninho com Nutella. Fazemos delivery em Gandu. Peça já o seu pelo site!'),
 ('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span>Delivery em Gandu - BA</span>'),
-('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Gandu - BA'),('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Pedidos pelo site ou pelo WhatsApp</span>'),
+('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Gandu - BA'),('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Peça em poucos toques</span>'),
 ('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acaie_gandu/'),
 ('5569993906216','5573998264531'),
 ('Açaí do Tubarão','Açaiê'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]

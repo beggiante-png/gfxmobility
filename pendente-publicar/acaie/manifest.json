@@ -19,8 +19,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/hero.jpg",
-   "sha": "4ce39e20e73f3b3491eca24c7a8ed48d9abd713a",
-   "size": 169324
+   "sha": "39d012ce30409ab284929e80066fe4b5a2d6932a",
+   "size": 256910
   },
   {
    "file": ".vercel/output/static/fotos/logo.png",
@@ -69,8 +69,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "558f293ebd59530988bf6b57af9695e76170f347",
-   "size": 166649
+   "sha": "f12a863149e62b3a63a0a94e86564011766d6337",
+   "size": 166627
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
