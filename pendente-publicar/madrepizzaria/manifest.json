@@ -173,6 +173,11 @@
    "size": 171130
   },
   {
+   "file": ".vercel/output/static/fotos/p_promo_calzones.jpg",
+   "sha": "71a2214c79cce58071cb8f33a8ebd386fb5e2fd5",
+   "size": 134012
+  },
+  {
    "file": ".vercel/output/static/fotos/p_suco.jpg",
    "sha": "3da4f6bfb96f788d49f95d0e851a5bcfb4795632",
    "size": 84711
@@ -259,8 +264,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "eec46313ff40e76f2dc17a0b1ab18822fb03a8f1",
-   "size": 249865
+   "sha": "d084eb6360eb92a21a5706a23bb34228ef6179ad",
+   "size": 252057
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -274,8 +279,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "9afbb3cd26d82651f46ad44a184546c8b74a494c",
-   "size": 267983
+   "sha": "2de91d1d868e0e50644df1fa762cee424a152e70",
+   "size": 268280
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
