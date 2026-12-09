@@ -1,0 +1,32 @@
+{
+  "name": "Painel Fresh Açaí",
+  "short_name": "Painel Fresh Açaí",
+  "description": "Pedidos, cardápio e avisos de novos pedidos do Fresh Açaí.",
+  "lang": "pt-BR",
+  "start_url": "/painel.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4eefb",
+  "theme_color": "#2e0e5c",
+  "icons": [
+    {
+      "src": "/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

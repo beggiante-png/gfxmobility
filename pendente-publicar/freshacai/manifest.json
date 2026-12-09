@@ -1,0 +1,111 @@
+{
+ "name": "freshacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "ae86f16f97769fc64f58fd32baac85dc8ea3b532",
+   "size": 346
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "ae86f16f97769fc64f58fd32baac85dc8ea3b532",
+   "size": 346
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "55a6f2daf77c15f30ac601d1102e2e4d07892280",
+   "size": 231256
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "a3762a55f725dcf3bd367104499033d592fdb260",
+   "size": 345449
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cravejado.jpg",
+   "sha": "03b095076a5b57100547c70b823a065f0773bf12",
+   "size": 116409
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_fondue.jpg",
+   "sha": "3c6dec920504a4d523b2d1ecca42da9b6741a8d6",
+   "size": 81675
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_garrafa.jpg",
+   "sha": "42093a10aabaaf90a6dd1d93f3e8363a18fc27a6",
+   "size": 56778
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_limao.jpg",
+   "sha": "afeed81e91095fce7f8be6478d362be19f0d997f",
+   "size": 26441
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
+   "sha": "f1606145330d840fd258824d024d532a6658a7c1",
+   "size": 30371
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango.jpg",
+   "sha": "da75f9d9bf351a937bc899c3d9df264a33872717",
+   "size": 31143
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "dd61b3376cf0dc0b5d567076dd52c93ca40f225f",
+   "size": 94859
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "b6c58148e3c798de60bf1d72d040fdd659be475b",
+   "size": 51055
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "6a8f2712b6a9e86320d95c85681a36348637a206",
+   "size": 264108
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "226eec1f2eaa8a599c81661f57a6891c4789179e",
+   "size": 165391
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "479f5b2f46b3eca09f38ae765e75677d2e8865c5",
+   "size": 186042
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "c59c839ed096f774ac841bd948502562584bbde1",
+   "size": 689
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "08161e13a0dc8ed6b289c81469e7921218e66dd9",
+   "size": 1199
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "07af3bed90a65fad719fc28f15142bb1a1192827",
+   "size": 192203
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "0d520dfa2c7dc75155044544e489c0f771a3bb4c",
+   "size": 730
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "e7b8b68270b6c37a343f5d5afe7e2e440d118a3f",
+   "size": 1041
+  }
+ ]
+}
