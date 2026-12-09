@@ -19,8 +19,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/logo.png",
-   "sha": "49ee48e400266e0fee06fc19086d4a6de2996966",
-   "size": 805651
+   "sha": "d86ebd0e4fc4313271cbadd1807e5222cdc968ef",
+   "size": 733467
   },
   {
    "file": ".vercel/output/static/fotos/p_4queijos.jpg",
@@ -244,23 +244,23 @@
   },
   {
    "file": ".vercel/output/static/icone-192.png",
-   "sha": "202bac91ee9c7a8a52aae413dfabfa69a1ee2027",
-   "size": 52851
+   "sha": "b09540ca7bafd51665f45f2fb4fd487fa69e6ad8",
+   "size": 47837
   },
   {
    "file": ".vercel/output/static/icone-512.png",
-   "sha": "fea410e73f2ba0fb189dd3d5f53d1157542003dc",
-   "size": 345320
+   "sha": "86e8bbff89b326784dc7df85839610f88a948eab",
+   "size": 312436
   },
   {
    "file": ".vercel/output/static/icone-maskable-512.png",
-   "sha": "7176ed60f08724cc3525e6ed1aedfdc5e7669052",
-   "size": 194511
+   "sha": "4c003b85c0d1215a504fb76a6b38279bfd9760c6",
+   "size": 204773
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "742fbb5ab1da782dee0d024af3416c5a7cc02205",
-   "size": 249850
+   "sha": "eec46313ff40e76f2dc17a0b1ab18822fb03a8f1",
+   "size": 249865
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -274,17 +274,17 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "3243d377e549fb9c63fe03f18b2812e901e580d0",
-   "size": 267973
+   "sha": "9afbb3cd26d82651f46ad44a184546c8b74a494c",
+   "size": 267983
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
-   "sha": "d8e827c1d93b8f5643f9330c1fea1c9f58391f37",
-   "size": 727
+   "sha": "87c1345b0bd2c95d13f8ccd0d0917715b6ef8d9b",
+   "size": 742
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "2c4028ad58f73b8af3e38f0dbe45411820cd8201",
+   "sha": "1ecea3c58594a0a797e9e653b3690a79c86de4e4",
    "size": 1042
   }
  ]
