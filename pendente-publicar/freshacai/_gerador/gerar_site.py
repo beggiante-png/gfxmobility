@@ -39,7 +39,7 @@ add('monte','Monte sua garrafa',20.99,'Monte sua garrafa','p_garrafa.jpg','Garra
  grp('a','Escolha até 2 cremes',1,2,['Maracujá','Morango','Ninho','Nutella','Doce de leite','Creme de paçoca']),
  grp('b','Escolha 2 recheios',2,2,['Ovomaltine','Bis','Neston','Leite em pó','M&Ms','Paçoca']),
  grp('c','Escolha 1 geleia',1,1,['Geleia de maracujá','Geleia de morango','Cocada cremosa'])])
-for n,i in [('Morango','p_morango.jpg'),('Maracujá','p_maracuja.jpg'),('Limão','p_limao.jpg')]:add('bat-'+n,f'Batidinha de {n.lower()}',18.99,'Batidinhas',i,f'Batidinha de {n.lower()} de 500 ml. Alcoólica opcional: avise na observação do pedido.')
+for n,i in [('Morango','p_morango.jpg'),('Maracujá','p_maracuja.jpg'),('Limão','p_limao.jpg')]:add('bat-'+n,f'Batidinha de {n.lower()}',18.99,'Batidinhas',i,f'Batidinha de {n.lower()} de 500 ml. Escolha se quer com ou sem álcool.',[grp('t','Escolha o tipo',1,1,['Sem álcool','Com álcool'])])
 add('fondue','Fondue no copo',22.99,'Fondue no copo','p_fondue.jpg','Copo de 400 ml, monte do seu jeito: fruta, creme e crocante.',[
  grp('f','Escolha sua fruta',1,1,['Morango','Uva','Misto']),
  grp('c','Escolha seu creme',1,1,['Creme de ninho cravejado','Creme de leitinho','Creme de chocolate black','Misto (leitinho + chocolate black)']),
