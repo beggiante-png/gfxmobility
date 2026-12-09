@@ -264,8 +264,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "9ee96e113dd2d3af679e3487718f2e8ddfee2df9",
-   "size": 254153
+   "sha": "9b9ded082bf356874be8db1c71a4320586651d51",
+   "size": 248612
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -279,8 +279,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "cb83f21bef26423b335b59ab9063cb15b20b6dc0",
-   "size": 268821
+   "sha": "6a6c2e20796ec9b29a717adae092382af10895ed",
+   "size": 268582
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -289,7 +289,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "6e4dd1b5f20df9e4df5698814eb38eddf2097995",
+   "sha": "a0fa009c67c3dba21ab3f754220040dbb978fb0e",
    "size": 1042
   }
  ]
