@@ -26,6 +26,7 @@ for k,(cx,top) in cs.items():
     s=560;x0=min(max(0,cx-s//2),P0.width-s);save(f'p_{k}.jpg',P0.crop((x0,top,x0+s,top+s)).resize((700,700),Image.LANCZOS),84)
 P=[dict(id=uid(k),n=n,p=PRECO,c='Açaí na garrafa',img=f'fotos/p_{k}.jpg',d=f'Açaí na garrafa, gelado e cremoso, sabor {n.lower()}.',o=[]) for k,n in sab]
 _h=Image.open(H+'/fontes/hero.jpg').convert('RGB');save('hero.jpg',_h.resize((1400,int(_h.height*1400/_h.width)),Image.LANCZOS),85)
+shutil.copy(SRC+'fotos/t_tigela.jpg',OUT+'fotos/t_tigela.jpg')
 w=1000;save('sobre.jpg',P0.resize((w,int(P0.height*w/P0.width))),84)
 def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').replace('í','i')).strip('-')
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
@@ -56,7 +57,7 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Gandu - BA'),('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Peça em poucos toques</span>'),
 ('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acaie_gandu/'),
 ('5569993906216','5573998264531'),
-('Açaí do Tubarão','Açaiê'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
+('Açaí do Tubarão','Açaiê'),('t_logo.jpg','hero.jpg')]
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
     s=s.replace(a_,b_)
@@ -78,7 +79,7 @@ for d in ('adm','admin'):
     x=open(SRC+d+'/index.html',encoding='utf8').read().replace('Açaí do Tubarão','Açaiê');open(OUT+d+'/index.html','w',encoding='utf8').write(x)
 for f in ('sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
     x=open(SRC+f,encoding='utf8').read()
-    x=x.replace('tub-v17','aie-v1').replace('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC)
+    x=x.replace('tub-v17','aie-v4').replace('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC)
     x=x.replace('Açaí do Tubarão','Açaiê').replace('Painel Tubarão','Painel Açaiê').replace('Tubarão','Açaiê').replace('tub','aie')
     open(OUT+f,'w',encoding='utf8').write(x)
 # manifest.json
