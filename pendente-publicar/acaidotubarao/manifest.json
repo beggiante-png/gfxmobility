@@ -53,34 +53,9 @@
    "size": 164695
   },
   {
-   "file": ".vercel/output/static/icone-192.png",
-   "sha": "dc1b0159daebbd4c35a606a67a0a2cb5240a46a4",
-   "size": 76313
-  },
-  {
-   "file": ".vercel/output/static/icone-512.png",
-   "sha": "159b0b7391b3ebbdf88ee622b3f046974d1f0c83",
-   "size": 442903
-  },
-  {
-   "file": ".vercel/output/static/index.html",
-   "sha": "dd971dbbabf886a03ca6abb485dafd953fad69b4",
-   "size": 190103
-  },
-  {
-   "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "fbcedba1af03516918eaff5194ee8c5d10c11c5a",
-   "size": 738
-  },
-  {
-   "file": ".vercel/output/static/painel.html",
-   "sha": "6ba50abb8a1c21d02350643fe224d054b3ceea52",
-   "size": 187726
-  },
-  {
-   "file": ".vercel/output/static/sw.js",
-   "sha": "40fa2c69d06591dc53825675789029bad2e6e3c6",
-   "size": 1042
+   "file": ".vercel/output/static/fotos/t_logo.jpg",
+   "sha": "e636b309e5838db6d1dde9f962aaff3b75d1fde6",
+   "size": 428764
   },
   {
    "file": ".vercel/output/static/fotos/t_natal.jpg",
@@ -93,9 +68,14 @@
    "size": 221053
   },
   {
-   "file": ".vercel/output/static/painel.webmanifest",
-   "sha": "50d80b9a6d59b6998cc72dd2f024fb42d8d471b5",
-   "size": 748
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "dc1b0159daebbd4c35a606a67a0a2cb5240a46a4",
+   "size": 76313
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "159b0b7391b3ebbdf88ee622b3f046974d1f0c83",
+   "size": 442903
   },
   {
    "file": ".vercel/output/static/icone-maskable-512.png",
@@ -103,14 +83,34 @@
    "size": 300509
   },
   {
+   "file": ".vercel/output/static/index.html",
+   "sha": "07148fb4cb42afed3e095070cb6ea20efc34163c",
+   "size": 190406
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "fbcedba1af03516918eaff5194ee8c5d10c11c5a",
+   "size": 738
+  },
+  {
    "file": ".vercel/output/static/painel-sw.js",
    "sha": "d243f727c312521b1237c6d1c149f36cd7751a5c",
    "size": 1205
   },
   {
-   "file": ".vercel/output/static/fotos/t_logo.jpg",
-   "sha": "e636b309e5838db6d1dde9f962aaff3b75d1fde6",
-   "size": 428764
+   "file": ".vercel/output/static/painel.html",
+   "sha": "2894da2c992566d2eedd214470c2d6ee88c2887f",
+   "size": 188206
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "50d80b9a6d59b6998cc72dd2f024fb42d8d471b5",
+   "size": 748
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "7493f535866aff29e7d2edc371eb7dfb7f80c592",
+   "size": 1042
   }
  ]
 }
