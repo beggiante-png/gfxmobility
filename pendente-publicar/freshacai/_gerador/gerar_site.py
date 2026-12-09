@@ -25,7 +25,7 @@ save('p_garrafa.jpg',square(G.crop((25,485,565,1765))),86)
 save('p_fondue.jpg',square(FD.crop((540,470,1284,1250))),86)
 save('p_cravejado.jpg',square(CV.crop((70,500,870,1300))),86)
 save('p_morango.jpg',fruta((85,1825,245,1960)));save('p_maracuja.jpg',fruta((525,1862,665,1948)));save('p_limao.jpg',fruta((915,1825,1045,1960)))
-save('hero.jpg',CV.crop((0,0,1284,963)),85)
+_h=Image.open(H+'/fontes/hero.jpg').convert('RGB');save('hero.jpg',_h.resize((1400,int(_h.height*1400/_h.width)),Image.LANCZOS),85)
 save('sobre.jpg',square(G.crop((0,470,600,1780)),1000),84)
 # ---------- produtos ----------
 def grp(gid,name,mn,mx,ch):return {'id':gid,'name':name,'min':mn,'max':mx,'choices':[{'id':f'{gid}{i}','name':n,'price':0} for i,n in enumerate(ch)]}
@@ -79,6 +79,7 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
     s=s.replace(a_,b_)
+s=s.replace('.bt-hero .bt-bigpic{aspect-ratio:4/3}','.bt-hero .bt-bigpic{aspect-ratio:16/10}')
 s=s.replace('Tubarão','Fresh Açaí').replace('tubarão','Fresh Açaí').replace('tub','fre')
 print('restos index:',[m.group(0) for m in re.finditer(r'.{30}(?i:tub|porto velho|mamor|13h30|ldc).{30}',s)][:6])
 open(OUT+'index.html','w',encoding='utf8').write(s)
