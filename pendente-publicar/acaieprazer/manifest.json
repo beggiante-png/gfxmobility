@@ -1,0 +1,96 @@
+{
+ "name": "acaieprazer",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "0187c017b9e9ecb2c1d000b96ff2565326261f06",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "0187c017b9e9ecb2c1d000b96ff2565326261f06",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "ad574c0906604527a9085832383292091fc6a228",
+   "size": 280784
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "8781b6c33a7cc9eaa81ff82aeed91027932398c8",
+   "size": 320027
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai.jpg",
+   "sha": "67353772e2cd37f284e9f9437b20ee5d78fdee16",
+   "size": 113040
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango.jpg",
+   "sha": "a3f4a3ecd1a48f25054d9ffd11690c3fe50a9ec2",
+   "size": 145021
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado.jpg",
+   "sha": "4b181ed37af1c9be5ace2ba0c82138275a806295",
+   "size": 133293
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "6ebc119a77bf97af5d91054b086e835be3892ac7",
+   "size": 383098
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "5fe31217e1808a180e4cbad123198d6912dca911",
+   "size": 48327
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "210fc7fe642b1c4ca13b4c8ffc25a4ad8e0893fd",
+   "size": 242120
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "e8f51dadb548ca4715124099510dbe5c99fd421e",
+   "size": 153018
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "8337026bfac2431c67e97d1f982feba7b8dd0cc3",
+   "size": 181614
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "8501c8eb9d0a9593dc0006198be36c0ffb728ff5",
+   "size": 701
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "be1407e55310cf0be44175d8c0c92dfb083baec0",
+   "size": 1202
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "ebd72b12bfcec84a0af94d622837d34e038cc750",
+   "size": 195789
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "fd5d312ae14bf7199747f8a26f9f5720c09a8c7d",
+   "size": 739
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "cbc53de697716d3c31fa9f5ea961a63f36c70978",
+   "size": 1041
+  }
+ ]
+}
