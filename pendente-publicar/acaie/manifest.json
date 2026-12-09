@@ -69,8 +69,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "fc9777053b4e894677a3bc8a96bf45d693b74878",
-   "size": 166631
+   "sha": "7ff1a83649a888ad8ce833efda561cd72ca169fa",
+   "size": 166634
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,8 +94,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "ac38046b8537bd0abe98771b4e2e248340cd88a5",
+   "sha": "1ac521936359ea2b0d9d65fa8d899aca64933299",
    "size": 1041
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_tigela.jpg",
+   "sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
+   "size": 221053
   }
  ]
 }
