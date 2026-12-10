@@ -24,6 +24,7 @@ sq=square(lg.convert('RGB'),700,BG) if False else None
 _l=Image.new('RGB',(700,700),BG);_x=lg.resize((620,620),Image.LANCZOS);_l.paste(_x,(40,40),_x);save('p_acai.jpg',_l)
 _h=Image.new('RGB',(1000,1000),BG);_y=lg.resize((900,900),Image.LANCZOS);_h.paste(_y,(50,50),_y);save('hero.jpg',_h,86)
 save('sobre.jpg',C.resize((1000,int(C.height*1000/C.width))),84)
+shutil.copy(SRC+'fotos/t_tigela.jpg',OUT+'fotos/t_tigela.jpg')
 def grp(gid,name,mn,mx,ch):return {'id':gid,'name':name,'min':mn,'max':mx,'choices':[{'id':f'{gid}{i}','name':n,'price':p} for i,(n,p) in enumerate(ch)]}
 ADIC=[('Banana',0),('Morango',0),('Cereja',0),('Uva',0),('Leite condensado',0),('Nutella',0),('Granola',0),('Paçoca',0),('Leite ninho',0),('Farinha láctea',0),('Confetes',0),('Ovomaltine',0),('Canudos wafer',0),('Cereal ball',0),('Creme de ninho',3),('Kit Kat',2),('Bolacha Oreo',2),('Bis',2)]
 P=[]
@@ -60,7 +61,7 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Village Veneza'),
 ('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Aberto 24 horas, todos os dias</span>'),
 ('5569993906216','5562981948847'),
-('Açaí do Tubarão','Açaí do Zezim'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
+('Açaí do Tubarão','Açaí do Zezim'),('t_logo.jpg','hero.jpg')]
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
     s=s.replace(a_,b_)
