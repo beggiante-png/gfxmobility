@@ -52,17 +52,17 @@ s=re.sub(r'(<script type="application/json" id="mvp-menu">).*?(</script>)',lambd
 s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acai.combobagem2026/')
 DESC='Açaí com Bobagem: alegria e sabor. Açaí na garrafa e açaí trufado, com delivery em Cachoeiro de Itapemirim.'
 R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC),
-('Porto Velho · Aberto das 13h30 às 20h30','Cachoeiro de Itapemirim · Delivery das 13h às 23h'),
+('Porto Velho · Aberto das 13h30 às 20h30','Cachoeiro de Itapemirim · Delivery todos os dias · 13h às 23h'),
 ('O açaí mais viciante de Porto Velho.','Alegria e sabor em cada garrafa.'),
 ('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Açaí na garrafa de 300 ou 500 ml e o açaí trufado de 400 ml. Sabor de verdade, no conforto do seu lar. Peça pelo site.'),
-('Aberto todos os dias · 13h30 às 20h30','Delivery das 13h às 23h'),
+('Aberto todos os dias · 13h30 às 20h30','Delivery todos os dias · 13h às 23h'),
 ('<strong>Entrega e Retirada</strong>','<strong>Delivery</strong>'),
 ('Mordida de tubarão em cada gole','Alegria e sabor'),
 ('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Açaí com Bobagem é alegria e sabor: açaí na garrafa de 300 ml (R$ 15) ou 500 ml (R$ 20), com recheios de paçoca, ninho, Nutella, maracujá e morango, e o açaí trufado de 400 ml, com recheio lateral, no meio e em cima. Sabor de verdade, no conforto do seu lar, com delivery em Cachoeiro de Itapemirim. Peça pelo site!'),
 ('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Cachoeiro+de+Itapemirim+ES" target="_blank" rel="noopener" style="color:inherit">Cachoeiro de Itapemirim - ES</a></span>'),
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Cachoeiro de Itapemirim - ES'),
-('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Delivery das 13h às 23h</span>'),
-('5569993906216','5500000000000'),
+('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Delivery todos os dias · 13h às 23h</span>'),
+('5569993906216','5511910551114'),
 ('Açaí do Tubarão','Açaí com Bobagem'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
@@ -75,11 +75,11 @@ open(OUT+'index.html','w',encoding='utf8').write(s)
 def jrep(p,marker,obj):
     j=p.index(marker)+(len(marker) if marker.endswith('>') else len(marker)-1);o,e=json.JSONDecoder().raw_decode(p[j:]);return p[:j]+json.dumps(obj,ensure_ascii=False)+p[j+e:]
 p=open(SRC+'painel.html',encoding='utf8').read()
-store={"name":"Açaí com Bobagem","logo":"fotos/logo.png","wa":"5500000000000","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
+store={"name":"Açaí com Bobagem","logo":"fotos/logo.png","wa":"5511910551114","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
 p=jrep(p,'id="mvp-store">',store)
 p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n'] for x in P});p=jrep(p,'OPT={',{x['id']:{"n":"","o":[]} for x in P})
 p=p.replace('CID="Porto Velho - RO"','CID="Cachoeiro de Itapemirim - ES"').replace('PREMIO0="1 copo de açaí de 300 ml grátis"','PREMIO0="1 garrafa de 300 ml grátis"')
-p=p.replace('Açaí do Tubarão','Açaí com Bobagem').replace('Painel Tubarão','Painel Açaí com Bobagem').replace('Tubarão','Açaí com Bobagem').replace('5569993906216','5500000000000').replace('tub','bob')
+p=p.replace('Açaí do Tubarão','Açaí com Bobagem').replace('Painel Tubarão','Painel Açaí com Bobagem').replace('Tubarão','Açaí com Bobagem').replace('5569993906216','5511910551114').replace('tub','bob')
 print('restos painel:',[m.group(0) for m in re.finditer(r'.{25}(?i:tub|porto velho).{25}',p)][:6])
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for d in ('adm','admin'):
