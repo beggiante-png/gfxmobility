@@ -14,12 +14,12 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "91f460f97f9eb4af4c30352238ca7490c788577e",
+   "sha": "4346c15c11ed7455f4a892925d3841a74076d108",
    "size": 1041
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "19a7342bb4eeed47aa93a4f9c115dc37db046b0a",
+   "sha": "63b36b8dd0d5063ef546ad830db18b4df78dcc72",
    "size": 170459
   },
   {
@@ -81,6 +81,11 @@
    "file": ".vercel/output/static/fotos/t_natal.jpg",
    "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
    "size": 241970
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_copos.jpg",
+   "sha": "ba31d9ff2e4cd6c0c19481376b67a9e733192576",
+   "size": 184243
   }
  ]
 }

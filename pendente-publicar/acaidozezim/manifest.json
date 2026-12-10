@@ -54,8 +54,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a3da1fe34ce161b5e9d6d400c87b20b1214195cd",
-   "size": 172073
+   "sha": "839277017fa6663336b7ed7805dc4fd33c441461",
+   "size": 172141
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -69,7 +69,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5f4ef124172de4595055c35884856353bc329599",
+   "sha": "d48dd1bc0ae3ac0a9f8b96a73c3ef9ff0ed70a2c",
    "size": 189272
   },
   {
@@ -79,8 +79,18 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "21ab72c48ac65025cd44b909849ce22c1a844127",
+   "sha": "bfe4b041ace5c670842a7558f31b19bcf7c64610",
    "size": 1042
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_copos.jpg",
+   "sha": "ba31d9ff2e4cd6c0c19481376b67a9e733192576",
+   "size": 184243
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_tigela.jpg",
+   "sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
+   "size": 221053
   }
  ]
 }
