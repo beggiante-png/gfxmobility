@@ -1,0 +1,86 @@
+{
+ "name": "acaidozezim",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "b38124e1f2a85d783d1391b803ce5728ad5995e8",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "b38124e1f2a85d783d1391b803ce5728ad5995e8",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "185f20e11b32eeaf7f98c77aa96b186df4e06698",
+   "size": 108458
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "ca02c8fa4248d6604611773b7699d96627917b1d",
+   "size": 362543
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai.jpg",
+   "sha": "39e46303b74382cdaae2f4f28458a0b8523a5b4f",
+   "size": 65944
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "19273bbb5bf9f6fe7f3a14bd89f1dbf81f610658",
+   "size": 183156
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "73e09d75e27fce4a397f1b85ac96bded322822c8",
+   "size": 49758
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "224a6786cfd8f341397cdc9785a443c96dc5b48d",
+   "size": 272214
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "19c9dd99e8fe96e0a37a067bc5a37e2d63d512ef",
+   "size": 168472
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "a3da1fe34ce161b5e9d6d400c87b20b1214195cd",
+   "size": 172073
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "81ee45a7a9efa926df1d056369fe90ce1f9a682c",
+   "size": 709
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "ed5ab8083186eecfc7827be0be139695cdb67d72",
+   "size": 1202
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "5f4ef124172de4595055c35884856353bc329599",
+   "size": 189272
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "44a4ea7f7d1277a47449dbca70f66ffd5df6ccff",
+   "size": 739
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "21ab72c48ac65025cd44b909849ce22c1a844127",
+   "size": 1042
+  }
+ ]
+}
