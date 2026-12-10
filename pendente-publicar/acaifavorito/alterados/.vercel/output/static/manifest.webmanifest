@@ -1,0 +1,31 @@
+{
+ "name": "Favorito Açaí",
+ "short_name": "Favorito Açaí",
+ "description": "Favorito Açaí: Favorito Açaí: o novo jeito de tomar açaí. Açaí na garrafa, cremoso, gelado e irresistível. Bragança Paulista, de terça a domingo.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
