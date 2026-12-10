@@ -54,8 +54,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a3da1fe34ce161b5e9d6d400c87b20b1214195cd",
-   "size": 172073
+   "sha": "d30645269557f6b8886bcd260799a10df6485f24",
+   "size": 172076
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +79,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "21ab72c48ac65025cd44b909849ce22c1a844127",
+   "sha": "af3cbfc968bca9e414e8da8bdb646da9310aa2cc",
    "size": 1042
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_copos.jpg",
+   "sha": "ba31d9ff2e4cd6c0c19481376b67a9e733192576",
+   "size": 184243
   }
  ]
 }
