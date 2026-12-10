@@ -14,13 +14,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "cf87568969dad8c6cdb25149191ebf513405710b",
+   "sha": "91f460f97f9eb4af4c30352238ca7490c788577e",
    "size": 1041
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0c636f02c5d676ed05edae4b95a1cf4f43ce681e",
-   "size": 170461
+   "sha": "19a7342bb4eeed47aa93a4f9c115dc37db046b0a",
+   "size": 170459
   },
   {
    "file": ".vercel/output/static/painel.html",
@@ -76,6 +76,11 @@
    "file": ".vercel/output/static/fotos/t_about.jpg",
    "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
    "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_natal.jpg",
+   "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+   "size": 241970
   }
  ]
 }
