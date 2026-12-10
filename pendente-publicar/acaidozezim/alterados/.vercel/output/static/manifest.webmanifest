@@ -1,0 +1,31 @@
+{
+ "name": "Açaí do Zezim",
+ "short_name": "Açaí do Zezim",
+ "description": "Açaí do Zezim: Açaí do Zezim: o açaí que conquista no primeiro copo. Monte o seu açaí com 5 adicionais grátis. Delivery e retirada, aberto 24 horas.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
