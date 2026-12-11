@@ -71,6 +71,10 @@ def mascot(im,y,src=None,S=340):
     lg=(src or Image.open(LOGO)).convert('RGB').resize((S,S),Image.LANCZOS);m=Image.new('L',(S,S),0);ImageDraw.Draw(m).ellipse((0,0,S-1,S-1),fill=255)
     R=S+40;ring=Image.new('RGBA',(R,R),(0,0,0,0));ImageDraw.Draw(ring).ellipse((0,0,R-1,R-1),fill=YEL)
     im.alpha_composite(ring,((W-R)//2,y));im.paste(lg,((W-S)//2,y+20),m)
+    if src is not None:
+        d=ImageDraw.Draw(im);f=F(30);t='imagem ilustrativa';tw=int(f.getlength(t))+56;cx=W//2;yy=y+20+S-92
+        ov=Image.new('RGBA',(W,Hh),(0,0,0,0));ImageDraw.Draw(ov).rounded_rectangle((cx-tw//2,yy,cx+tw//2,yy+58),29,fill=(20,10,30,215));im.alpha_composite(ov)
+        d.text((cx,yy+29),t,font=f,fill=(255,255,255),anchor='mm')
 def make(name,word,top,lines,sizes,sub=None,subline=None,wa=True,icon='warn',foto=None):
     im=bg();ghost(im,word);fruits(im)
     if icon=='warn':warn(im,W//2,330)
