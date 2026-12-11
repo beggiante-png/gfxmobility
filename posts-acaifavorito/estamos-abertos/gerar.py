@@ -99,3 +99,4 @@ make('03-peca-pelo-link.jpg','CARDÁPIO',0,['PEÇA PELO','LINK'],[200,300],sub='
 make('04-garrafa-500ml.jpg','500 ML',0,['QUALQUER SABOR','GARRAFA 500 ML'],[170,170],subline='por apenas R$ 25 · peça pelo link',icon='500 ml',foto=MARACUJA)
 make('05-sete-sabores.jpg','SABORES',0,['7 SABORES','GARRAFA 300 ML'],[220,170],subline='R$ 20 cada · escolha o seu',icon='R$ 20',foto=MORANGO)
 make('06-aberto-terca-a-domingo.jpg','HORÁRIO',0,['TERÇA A DOMINGO','11H ÀS 23H'],[170,200],subline='Bragança Paulista · delivery',icon='11h')
+make('07-fidelidade-10-pedidos.jpg','GRÁTIS',0,['A CADA 10 PEDIDOS','GANHE 1 GARRAFA'],[160,170],subline='300 ml grátis · peça pelo link',icon='10x',foto=MORANGO)
