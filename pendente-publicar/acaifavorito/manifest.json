@@ -89,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "614adbe3f1c21fc1c5a89067d9002fc6ca3a2bc7",
-   "size": 175709
+   "sha": "0b1f61beb74b3b16cc9e777eb93497faffd405b5",
+   "size": 181912
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -114,13 +114,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "898d5615ca47b37c37d0f64cc24ac750d13092bf",
+   "sha": "6d0fe5593ceae61906b4454092deb274846cdcdc",
    "size": 1042
-  },
-  {
-   "file": ".vercel/output/static/fotos/t_garrafas.jpg",
-   "sha": "5c0537cc7d7ec3b677148825e9dbd660a8fb6546",
-   "size": 180086
   }
  ]
 }

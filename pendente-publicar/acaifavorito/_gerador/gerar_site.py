@@ -39,7 +39,12 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 s=open(SRC+'index.html',encoding='utf8').read()
-a=s.index('<style>.lfa-pov');e2=s.index('</script>',s.index('/*tub-km*/'))+9;s=s[:a]+s[e2:]
+a=s.index('<style>.lfa-pov');e2=s.index('</script>',s.index('/*tub-km*/'))+9
+PIX=s[a:a+6565]
+PIX=PIX.replace('KEY="69830801000180",DISP="69.830.801/0001-80",BANCO="Mercado Pago",NOME="Luan Henrique Pontes Tavares"','KEY="11981661352",DISP="(11) 98166-1352",BANCO="Nubank",NOME="Sabrina de Moura Silva"').replace('Chave Pix (CNPJ)','Chave Pix (celular)')
+PIX=PIX.replace('</style>','.lfa-tot{background:#5b21b6!important;color:#fff!important}.lfa-tot b,.lfa-tot span{color:#fff!important}</style>',1)
+assert 'Sabrina' in PIX and 'CNPJ' not in PIX
+s=s[:a]+PIX+s[e2:]
 chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button>'+''.join(f'<button type="button" data-filter="{slug(c)}" aria-pressed="false">{c}</button>' for c in cats)
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 PLUS='<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-plus"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg>'
