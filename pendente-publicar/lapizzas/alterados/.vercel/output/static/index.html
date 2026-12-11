@@ -213,16 +213,16 @@ function promoCalc(){var P=window.__PROMOS||[],L=CART.map(function(x){var q=prod
 var TRK=null,TRKT=0;try{TRK=JSON.parse(localStorage.getItem("lps_pedido")||"null");if(TRK&&Date.now()-TRK.at>8*36e5)TRK=null}catch(e){TRK=null}
 function trkSave(){try{localStorage.setItem("lps_pedido",JSON.stringify(TRK))}catch(e){}}
 function trkAtivo(){return TRK&&TRK.st!=="concluido"&&TRK.st!=="cancelado"}
-function trkSteps(){var ret=TRK.mode==="Retirada";return[["novo","📩","Pedido recebido","A pizzaria já recebeu seu pedido."],["andamento","👩‍🍳","Em preparo","Sua pizza está sendo preparada com amor."],["saiu",ret?"🏪":"🛵",ret?"Pronto para retirada":"Saiu para entrega",ret?"Pode vir buscar!":"O entregador já está a caminho."],["concluido","✅",ret?"Retirado":"Entregue","Bom apetite! 🍕"]]}
-function trkHTML(){var S=trkSteps(),k=["novo","andamento","saiu","concluido"].indexOf(TRK.st);
+function trkSteps(){var ret=TRK.mode==="Retirada";return[["novo","📩","Pedido recebido","A pizzaria já recebeu seu pedido."],["andamento","👩\u200d🍳","Em preparo","Sua pizza está sendo preparada com amor."],["concluido","✅",ret?"Retirado":"Entregue","Bom apetite! 🍕"]]}
+function trkHTML(){var S=trkSteps(),k={novo:1,andamento:1,saiu:1,concluido:2,cancelado:-1}[TRK.st];if(k==null)k=1;
  var h='<button class="x" type="button" data-close aria-label="Fechar">×</button><div class="ok"><div class="ic">'+(TRK.st==="cancelado"?"✕":"✓")+'</div><h3>Pedido #'+TRK.num+(TRK.st==="cancelado"?' cancelado':' recebido!')+'</h3><p>Total '+brl(TRK.total)+'. Acompanhe aqui o andamento.'+(TRK.st==="cancelado"||TRK.st==="concluido"||!etaTxt(TRK.mode)?'':' Previsão: <b>'+esc(etaTxt(TRK.mode))+'</b>')+'</p></div>';
  if(TRK.st==="cancelado")h+='<p class="trk-c">O pedido foi cancelado pela loja. Fale com a gente no WhatsApp.</p>';
  else h+='<ol class="trk">'+S.map(function(s,i){return'<li class="'+(i<k?"ok":i===k?"now":"")+'"><i>'+s[1]+'</i><div><b>'+s[2]+'</b>'+(i===k?'<small>'+s[3]+'</small>':'')+'</div></li>'}).join("")+'</ol>';
  return h+'<a class="btn wa full" href="'+TRK.wa+'" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>'}
 function trkShow(){if(!TRK)return;$("pC").innerHTML=trkHTML();$("shC").classList.add("on");trkChip()}
 function trkChip(){var c=$("trkchip");if(!c){c=document.createElement("button");c.id="trkchip";c.type="button";c.className="trkchip";c.onclick=function(){trkShow()};document.body.appendChild(c)}
- var L={novo:"enviado",andamento:"em preparo",saiu:TRK&&TRK.mode==="Retirada"?"pronto para retirada":"saiu para entrega"};c.hidden=!trkAtivo();if(trkAtivo())c.textContent="🍕 Pedido #"+TRK.num+" · "+L[TRK.st]}
-function trkPoll(){clearTimeout(TRKT);if(!trkAtivo()||!TRK.uid)return;rpc("lps_order_status",{p_id:TRK.uid}).then(function(s){s=String(s||"");if(s&&s!==TRK.st){TRK.st=s;trkSave();trkChip();if($("shC").classList.contains("on")&&$("pC").querySelector(".trk,.trk-c"))$("pC").innerHTML=trkHTML()}}).catch(function(){}).then(function(){TRKT=setTimeout(trkPoll,15000)})}
+ var L={novo:"em preparo",andamento:"em preparo",saiu:TRK&&TRK.mode==="Retirada"?"pronto para retirada":"saiu para entrega"};c.hidden=!trkAtivo();if(trkAtivo())c.textContent="🍕 Pedido #"+TRK.num+" · "+L[TRK.st]}
+function trkPoll(){clearTimeout(TRKT);if(!trkAtivo()||!TRK.uid)return;rpc("lps_order_status",{p_id:TRK.uid}).then(function(s){s=String(s||"");if(s==="novo"||s==="saiu")s="andamento";if(s&&s!==TRK.st){TRK.st=s;trkSave();trkChip();if($("shC").classList.contains("on")&&$("pC").querySelector(".trk,.trk-c"))$("pC").innerHTML=trkHTML()}}).catch(function(){}).then(function(){TRKT=setTimeout(trkPoll,15000)})}
 setTimeout(function(){if(TRK){trkChip();trkPoll()}},500);
 var CUP=null,CUPMSG="";
 function cupDisc(PC){if(!CUP)return 0;var n=sub();if(n<CUP.min)return 0;var M=Math.max(0,n-PC.discount);return Math.round(Math.min(M,CUP.type==="%"?M*CUP.value/100:CUP.value)*100)/100}
@@ -321,7 +321,7 @@ function send(){keep();var er=$("cerr"),b=$("cgo");er.textContent="";if(!diasR()
   var t="Olá, La Pizza's! 🍕 Fiz "+(r.reserva?"a reserva":"o pedido")+" *#"+r.num+"* pelo site:\n"+(r.reserva?"⏰ *RESERVA: "+r.reserva+"*\n":"")+r.itens.map(function(i){return"• "+i.qtd+"x "+i.nome}).join("\n")+"\n\n"+(ent?"🚗 Entrega":"🏪 Retirada")+(ent&&F.para?"\n🎁 Para: "+F.para:"")+(ent?"\n📍 "+endC():"")+(F.cartao?"\n💌 Cartão: "+F.cartao:"")+(r.ta>0?"\n➕ Taxa brotinho assado: "+brl(r.ta):"")+"\n💳 "+F.pagamento+"\n💰 Total: "+brl(r.total)+"\n🙋 "+F.cliente;
   var wa="https://wa.me/"+(D.config.whatsapp||"5533998590562")+"?text="+encodeURIComponent(t);
   CART=[];save();bar();
-  TRK={uid:r.uid,num:r.num,total:r.total,mode:r.mode,st:"novo",wa:wa,at:Date.now()};trkSave();trkShow();trkPoll();
+  TRK={uid:r.uid,num:r.num,total:r.total,mode:r.mode,st:"andamento",wa:wa,at:Date.now()};trkSave();trkShow();trkPoll();
   try{window.__petalas()}catch(x){}
   try{window.open(wa,"_blank","noopener")}catch(x){}
  }).catch(function(x){er.textContent=x.message;b.disabled=false;b.textContent=F.rdia?"⏰ Reservar pedido":"Fazer pedido"})}
