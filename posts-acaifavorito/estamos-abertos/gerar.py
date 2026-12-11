@@ -67,10 +67,10 @@ def wapp(im,y,num='11 98166-1352'):
     f=F(58);w=int(f.getlength(num))+150;x0=(W-w)//2;d=ImageDraw.Draw(im)
     d.rounded_rectangle((x0,y,x0+w,y+100),28,fill=(60,10,120),outline=YEL,width=4);d.text((x0+34,y+50),num,font=f,fill=YEL,anchor='lm')
     cx=x0+w-60;d.ellipse((cx-34,y+16,cx+34,y+84),fill=YEL);d.ellipse((cx-17,y+33,cx+17,y+67),outline=(60,10,120),width=6);return y+100
-def mascot(im,y,src=None):
-    lg=(src or Image.open(LOGO)).convert('RGB').resize((340,340),Image.LANCZOS);m=Image.new('L',(340,340),0);ImageDraw.Draw(m).ellipse((0,0,339,339),fill=255)
-    ring=Image.new('RGBA',(380,380),(0,0,0,0));ImageDraw.Draw(ring).ellipse((0,0,379,379),fill=YEL)
-    im.alpha_composite(ring,((W-380)//2,y));im.paste(lg,((W-340)//2,y+20),m)
+def mascot(im,y,src=None,S=340):
+    lg=(src or Image.open(LOGO)).convert('RGB').resize((S,S),Image.LANCZOS);m=Image.new('L',(S,S),0);ImageDraw.Draw(m).ellipse((0,0,S-1,S-1),fill=255)
+    R=S+40;ring=Image.new('RGBA',(R,R),(0,0,0,0));ImageDraw.Draw(ring).ellipse((0,0,R-1,R-1),fill=YEL)
+    im.alpha_composite(ring,((W-R)//2,y));im.paste(lg,((W-S)//2,y+20),m)
 def make(name,word,top,lines,sizes,sub=None,subline=None,wa=True,icon='warn',foto=None):
     im=bg();ghost(im,word);fruits(im)
     if icon=='warn':warn(im,W//2,330)
@@ -83,13 +83,15 @@ def make(name,word,top,lines,sizes,sub=None,subline=None,wa=True,icon='warn',fot
         t=cond(subline,70,(255,255,255,255),0.8);im.alpha_composite(t,((W-t.width)//2,y+30));y+=30+t.height
     y=linkbar(im,y+34)
     if wa:y=wapp(im,y+34)
-    mascot(im,min(Hh-420,y+40),foto)
+    mascot(im,min(Hh-(480 if foto else 420),y+40),foto,440 if foto else 340)
     im.convert('RGB').save(os.path.join(H,name),quality=92)
-SITE=os.path.abspath(H+'/../../pendente-publicar/acaifavorito/alterados/.vercel/output/static/fotos/')
-def prod(n):return Image.open(SITE+'/'+n).convert('RGB').resize((340,340),Image.LANCZOS)
+def foto(n,box):
+    return Image.open(H+'/fotos/'+n).convert('RGB').crop(box)
+MARACUJA=foto('garrafa_maracuja.jpg',(500,20,1220,740))
+MORANGO=foto('garrafa_morango.jpg',(320,10,1060,750))
 make('01-estamos-abertos.jpg','AVISO',0,['ESTAMOS','ABERTOS'],[250,250],sub='faça já seu pedido')
 make('02-estamos-fechados.jpg','AVISO',0,['ESTAMOS','FECHADOS'],[240,240],subline='voltamos amanhã às 11h')
 make('03-peca-pelo-link.jpg','CARDÁPIO',0,['PEÇA PELO','LINK'],[200,300],sub='cardápio digital',icon='LINK')
-make('04-garrafa-500ml.jpg','500 ML',0,['QUALQUER SABOR','GARRAFA 500 ML'],[170,170],subline='por apenas R$ 25 · peça pelo link',icon='500 ml',foto=prod('p_g500.jpg'))
-make('05-sete-sabores.jpg','SABORES',0,['7 SABORES','GARRAFA 300 ML'],[220,170],subline='R$ 20 cada · escolha o seu',icon='R$ 20',foto=prod('p_g4.jpg'))
+make('04-garrafa-500ml.jpg','500 ML',0,['QUALQUER SABOR','GARRAFA 500 ML'],[170,170],subline='por apenas R$ 25 · peça pelo link',icon='500 ml',foto=MARACUJA)
+make('05-sete-sabores.jpg','SABORES',0,['7 SABORES','GARRAFA 300 ML'],[220,170],subline='R$ 20 cada · escolha o seu',icon='R$ 20',foto=MORANGO)
 make('06-aberto-terca-a-domingo.jpg','HORÁRIO',0,['TERÇA A DOMINGO','11H ÀS 23H'],[170,200],subline='Bragança Paulista · delivery',icon='11h')
