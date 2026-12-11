@@ -58,7 +58,7 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span>Loja delivery</span>'),
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Loja delivery'),
 ('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Seg a sex 13h–23h · Sáb e dom 13h–22h</span>'),
-('5569993906216','5500000000000'),
+('5569993906216','5522992918827'),
 ('Açaí do Tubarão','Açaí na Garrafa'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
@@ -71,11 +71,11 @@ open(OUT+'index.html','w',encoding='utf8').write(s)
 def jrep(p,marker,obj):
     j=p.index(marker)+(len(marker) if marker.endswith('>') else len(marker)-1);o,e=json.JSONDecoder().raw_decode(p[j:]);return p[:j]+json.dumps(obj,ensure_ascii=False)+p[j+e:]
 p=open(SRC+'painel.html',encoding='utf8').read()
-store={"name":"Açaí na Garrafa","logo":"fotos/logo.png","wa":"5500000000000","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
+store={"name":"Açaí na Garrafa","logo":"fotos/logo.png","wa":"5522992918827","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
 p=jrep(p,'id="mvp-store">',store)
 p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n'] for x in P});p=jrep(p,'OPT={',{x['id']:{"n":"","o":[]} for x in P})
 p=p.replace('CID="Porto Velho - RO"','CID="Delivery"').replace('PREMIO0="1 copo de açaí de 300 ml grátis"','PREMIO0="1 garrafa de 500 ml grátis"')
-p=p.replace('Açaí do Tubarão','Açaí na Garrafa').replace('Painel Tubarão','Painel Açaí na Garrafa').replace('Tubarão','Açaí na Garrafa').replace('5569993906216','5500000000000').replace('tub','gar')
+p=p.replace('Açaí do Tubarão','Açaí na Garrafa').replace('Painel Tubarão','Painel Açaí na Garrafa').replace('Tubarão','Açaí na Garrafa').replace('5569993906216','5522992918827').replace('tub','gar')
 print('restos painel:',[m.group(0) for m in re.finditer(r'.{25}(?i:tub|porto velho).{25}',p)][:6])
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for d in ('adm','admin'):
