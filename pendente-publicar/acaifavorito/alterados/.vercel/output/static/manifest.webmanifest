@@ -1,7 +1,7 @@
 {
- "name": "Favorito Açaí",
- "short_name": "Favorito Açaí",
- "description": "Favorito Açaí: Favorito Açaí: o novo jeito de tomar açaí. Açaí na garrafa, cremoso, gelado e irresistível. Bragança Paulista, de terça a domingo.",
+ "name": "Açaí Gourmet Favorito",
+ "short_name": "Açaí Gourmet Favorito",
+ "description": "Açaí Gourmet Favorito: Açaí Gourmet Favorito: o novo jeito de tomar açaí. Açaí na garrafa, cremoso, gelado e irresistível. Bragança Paulista, de terça a domingo.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

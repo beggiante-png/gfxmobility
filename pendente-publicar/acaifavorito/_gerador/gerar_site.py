@@ -1,4 +1,4 @@
-# Gera o pacote do site Favorito Açaí (modelo: pacote do Açaí do Tubarão atual). Rodar: python3 gerar_site.py
+# Gera o pacote do site Açaí Gourmet Favorito (modelo: pacote do Açaí do Tubarão atual). Rodar: python3 gerar_site.py
 import re,json,os,shutil,uuid,hashlib
 from PIL import Image,ImageDraw
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/'
@@ -11,7 +11,7 @@ NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5
 C=Image.open(H+'/fontes/cardapio.jpg').convert('RGB');L0=Image.open(H+'/fontes/logo_origem.jpg').convert('RGB')
 BG=(24,10,40)
 def save(n,im,q=86):im.convert('RGB').save(OUT+'fotos/'+n,quality=q,optimize=True)
-lg=L0.crop((218,15,1066,863)).convert('RGBA');m=Image.new('L',lg.size,0);ImageDraw.Draw(m).ellipse((0,0,lg.width-1,lg.height-1),fill=255);lg.putalpha(m)
+lg=L0.crop((224,61,1060,897)).convert('RGBA');m=Image.new('L',lg.size,0);ImageDraw.Draw(m).ellipse((0,0,lg.width-1,lg.height-1),fill=255);lg.putalpha(m)
 lg.resize((512,512),Image.LANCZOS).save(OUT+'fotos/logo.png')
 def icon(s,pad):
     c=Image.new('RGB',(s,s),(59,15,107));t=s-2*pad;x=lg.resize((t,t),Image.LANCZOS);c.paste(x,(pad,pad),x);return c
@@ -55,8 +55,8 @@ grid='<div class="bt-grid">'+''.join(card(i,p) for i,p in enumerate(P))+'</div><
 s=re.sub(r'<div class="bt-grid">.*?</div><p class="empty"',lambda m:grid,s,count=1,flags=re.S)
 menu={'notes':True,'upsell':[],'promos':[],'products':{p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}}
 s=re.sub(r'(<script type="application/json" id="mvp-menu">).*?(</script>)',lambda m:m.group(1)+json.dumps(menu,ensure_ascii=False)+m.group(2),s,count=1,flags=re.S)
-s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/favoritoacaimch/')
-DESC='Favorito Açaí: o novo jeito de tomar açaí. Açaí na garrafa, cremoso, gelado e irresistível. Bragança Paulista, de terça a domingo.'
+s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acaigourmet_favorito/')
+DESC='Açaí Gourmet Favorito: o novo jeito de tomar açaí. Açaí na garrafa, cremoso, gelado e irresistível. Bragança Paulista, de terça a domingo.'
 R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC),
 ('Porto Velho · Aberto das 13h30 às 20h30','Bragança Paulista · Terça a domingo, 11h às 23h'),
 ('O açaí mais viciante de Porto Velho.','O novo jeito de tomar açaí.'),
@@ -64,16 +64,16 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('Aberto todos os dias · 13h30 às 20h30','Terça a domingo · 11h às 23h'),
 ('<strong>Entrega e Retirada</strong>','<strong>Delivery e Retirada</strong>'),
 ('Mordida de tubarão em cada gole','Cremoso, gelado, irresistível'),
-('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Favorito Açaí é o novo jeito de tomar açaí: na garrafa, cremoso, gelado e irresistível. São 7 sabores, como Ninho com Nutella, Maracujá com Nutella e Morango, em garrafas de 300 ml (R$ 20) ou 500 ml (R$ 25, qualquer sabor). Atendemos de terça a domingo, das 11h às 23h, em Bragança Paulista. Peça pelo site!'),
+('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Açaí Gourmet Favorito é o novo jeito de tomar açaí: na garrafa, cremoso, gelado e irresistível. São 7 sabores, como Ninho com Nutella, Maracujá com Nutella e Morango, em garrafas de 300 ml (R$ 20) ou 500 ml (R$ 25, qualquer sabor). Atendemos de terça a domingo, das 11h às 23h, em Bragança Paulista. Peça pelo site!'),
 ('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Bragan%C3%A7a+Paulista+SP" target="_blank" rel="noopener" style="color:inherit">Bragança Paulista - SP</a></span>'),
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Bragança Paulista - SP'),
 ('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Terça a domingo · 11h às 23h</span>'),
 ('5569993906216','5511981661352'),
-('Açaí do Tubarão','Favorito Açaí'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
+('Açaí do Tubarão','Açaí Gourmet Favorito'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
 for a_,b_ in R_:
     if a_ not in s:print('FALTOU',a_[:60])
     s=s.replace(a_,b_)
-s=s.replace('Tubarão','Favorito Açaí').replace('tubarão','Favorito Açaí').replace('tub','fav')
+s=s.replace('Tubarão','Açaí Gourmet Favorito').replace('tubarão','Açaí Gourmet Favorito').replace('tub','fav')
 print('restos index:',[m.group(0) for m in re.finditer(r'.{30}(?i:tub|porto velho|mamor[eé]|13h30|ldc).{30}',s)][:6])
 s=re.sub(r',w\.products\.some\(p=>p&&/mousse de maracuj/i\.test\(p\.name\|\|""\)\)\|\|w\.products\.push\(\{id:"a00f5716.*?available:!0\}\)','',s,count=1,flags=re.S)
 assert 'a00f5716' not in s
@@ -81,19 +81,19 @@ open(OUT+'index.html','w',encoding='utf8').write(s)
 def jrep(p,marker,obj):
     j=p.index(marker)+(len(marker) if marker.endswith('>') else len(marker)-1);o,e=json.JSONDecoder().raw_decode(p[j:]);return p[:j]+json.dumps(obj,ensure_ascii=False)+p[j+e:]
 p=open(SRC+'painel.html',encoding='utf8').read()
-store={"name":"Favorito Açaí","logo":"fotos/logo.png","wa":"5511981661352","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
+store={"name":"Açaí Gourmet Favorito","logo":"fotos/logo.png","wa":"5511981661352","niche":"","demo":False,"cfg":{"open":True,"fee":0,"min":0,"eta":"30-45 min"},"coupons":[],"inbox":[],"orders":[],"panel":{"hide":[],"labels":{},"links":[],"style":"","cls":"pnl","button":True},"products":[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":True} for x in P]}
 p=jrep(p,'id="mvp-store">',store)
 p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n'] for x in P});p=jrep(p,'OPT={',{x['id']:{"n":"","o":[]} for x in P})
 p=p.replace('CID="Porto Velho - RO"','CID="Bragança Paulista - SP"').replace('PREMIO0="1 copo de açaí de 300 ml grátis"','PREMIO0="1 garrafa de 300 ml grátis"')
-p=p.replace('Açaí do Tubarão','Favorito Açaí').replace('Painel Tubarão','Painel Favorito Açaí').replace('Tubarão','Favorito Açaí').replace('5569993906216','5511981661352').replace('tub','fav')
+p=p.replace('Açaí do Tubarão','Açaí Gourmet Favorito').replace('Painel Tubarão','Painel Açaí Gourmet Favorito').replace('Tubarão','Açaí Gourmet Favorito').replace('5569993906216','5511981661352').replace('tub','fav')
 print('restos painel:',[m.group(0) for m in re.finditer(r'.{25}(?i:tub|porto velho).{25}',p)][:6])
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for d in ('adm','admin'):
-    x=open(SRC+d+'/index.html',encoding='utf8').read().replace('Açaí do Tubarão','Favorito Açaí');open(OUT+d+'/index.html','w',encoding='utf8').write(x)
+    x=open(SRC+d+'/index.html',encoding='utf8').read().replace('Açaí do Tubarão','Açaí Gourmet Favorito');open(OUT+d+'/index.html','w',encoding='utf8').write(x)
 for f in ('sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
     x=open(SRC+f,encoding='utf8').read()
     x=x.replace('tub-v17','fav-v1').replace('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC)
-    x=x.replace('Açaí do Tubarão','Favorito Açaí').replace('Painel Tubarão','Painel Favorito Açaí').replace('Tubarão','Favorito Açaí').replace('tub','fav')
+    x=x.replace('Açaí do Tubarão','Açaí Gourmet Favorito').replace('Painel Tubarão','Painel Açaí Gourmet Favorito').replace('Tubarão','Açaí Gourmet Favorito').replace('tub','fav')
     open(OUT+f,'w',encoding='utf8').write(x)
 base=R+'acaifavorito/alterados/';fl=[]
 for root,_,fs in os.walk(base):

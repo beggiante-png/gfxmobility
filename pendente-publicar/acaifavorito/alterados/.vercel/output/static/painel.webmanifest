@@ -1,7 +1,7 @@
 {
-  "name": "Painel Favorito Açaí",
-  "short_name": "Painel Favorito Açaí",
-  "description": "Pedidos, cardápio e avisos de novos pedidos do Favorito Açaí.",
+  "name": "Painel Açaí Gourmet Favorito",
+  "short_name": "Painel Açaí Gourmet Favorito",
+  "description": "Pedidos, cardápio e avisos de novos pedidos do Açaí Gourmet Favorito.",
   "lang": "pt-BR",
   "start_url": "/painel.html",
   "scope": "/",
