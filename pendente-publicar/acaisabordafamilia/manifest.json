@@ -1,91 +1,86 @@
 {
-  "name": "acaisabordafamilia",
-  "project": null,
-  "files": [
-    {
-      "file": ".vercel/output/config.json",
-      "sha": "1081c780b93024b83f5e3eb11801b646af116181",
-      "size": 326
-    },
-    {
-      "file": ".vercel/output/static/adm/index.html",
-      "sha": "4fb116e61b9923498d25a01a1028ea8e817367b3",
-      "size": 358
-    },
-    {
-      "file": ".vercel/output/static/admin/index.html",
-      "sha": "4fb116e61b9923498d25a01a1028ea8e817367b3",
-      "size": 358
-    },
-    {
-      "file": ".vercel/output/static/fotos/hero.jpg",
-      "sha": "e64ca6478b55e789693aa51f37491854a9a6e470",
-      "size": 142335
-    },
-    {
-      "file": ".vercel/output/static/fotos/logo.png",
-      "sha": "ffafa72fbf3e4229e0578b62507d50304f342de1",
-      "size": 360443
-    },
-    {
-      "file": ".vercel/output/static/fotos/p_gar.jpg",
-      "sha": "96f472d53c207be523e987ecbea68820feec4fd4",
-      "size": 89043
-    },
-    {
-      "file": ".vercel/output/static/fotos/sobre.jpg",
-      "sha": "d618270acefaa74b71f2756f8588c9026e5289b5",
-      "size": 125568
-    },
-    {
-      "file": ".vercel/output/static/icone-192.png",
-      "sha": "70293849c8a9a7c549ff2db20f8a022cf3e9ed1a",
-      "size": 55155
-    },
-    {
-      "file": ".vercel/output/static/icone-512.png",
-      "sha": "d22829fb929ff95ea5e37cf0824ec70635b1b253",
-      "size": 282034
-    },
-    {
-      "file": ".vercel/output/static/icone-maskable-512.png",
-      "sha": "31d0d8316f1afdb803e24be0781b468d5f073749",
-      "size": 176650
-    },
-    {
-      "file": ".vercel/output/static/index.html",
-      "sha": "5314f8e2536cb554190eaee4b063e83040933a8a",
-      "size": 176144
-    },
-    {
-      "file": ".vercel/output/static/manifest.webmanifest",
-      "sha": "2c8ea7dffbc29c9818cfd321219724281fbefadc",
-      "size": 754
-    },
-    {
-      "file": ".vercel/output/static/painel-sw.js",
-      "sha": "434c0d32393317d4ff71eadfed680943a418c4ae",
-      "size": 1211
-    },
-    {
-      "file": ".vercel/output/static/painel.html",
-      "sha": "f103a400b0ad137e86e0a8ec3ffbb86c31e7a92e",
-      "size": 187482
-    },
-    {
-      "file": ".vercel/output/static/painel.webmanifest",
-      "sha": "17649bc0846083c280893735af55d2fa0a39a895",
-      "size": 766
-    },
-    {
-      "file": ".vercel/output/static/sw.js",
-      "sha": "960a46721232cb13c9d30d86c10202e973cd27b2",
-      "size": 1042
-    },
-    {
-      "file": ".vercel/output/static/fotos/t_garrafas.jpg",
-      "sha": "5c0537cc7d7ec3b677148825e9dbd660a8fb6546",
-      "size": 180086
-    }
-  ]
+ "name": "acaisabordafamilia",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "4fb116e61b9923498d25a01a1028ea8e817367b3",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "4fb116e61b9923498d25a01a1028ea8e817367b3",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "e64ca6478b55e789693aa51f37491854a9a6e470",
+   "size": 142335
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "ffafa72fbf3e4229e0578b62507d50304f342de1",
+   "size": 360443
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar.jpg",
+   "sha": "96f472d53c207be523e987ecbea68820feec4fd4",
+   "size": 89043
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "d618270acefaa74b71f2756f8588c9026e5289b5",
+   "size": 125568
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "70293849c8a9a7c549ff2db20f8a022cf3e9ed1a",
+   "size": 55155
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "d22829fb929ff95ea5e37cf0824ec70635b1b253",
+   "size": 282034
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "31d0d8316f1afdb803e24be0781b468d5f073749",
+   "size": 176650
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "9fa295656ba52a75666c5069dabca617b5c6f034",
+   "size": 175962
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "2c8ea7dffbc29c9818cfd321219724281fbefadc",
+   "size": 754
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "434c0d32393317d4ff71eadfed680943a418c4ae",
+   "size": 1211
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "f103a400b0ad137e86e0a8ec3ffbb86c31e7a92e",
+   "size": 187482
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "17649bc0846083c280893735af55d2fa0a39a895",
+   "size": 766
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "6b76dcb9893c3026cd4962c0c9f0c974adfcb7eb",
+   "size": 1042
+  }
+ ]
 }

@@ -1,0 +1,31 @@
+{
+ "name": "Açaí de Garrafa 017",
+ "short_name": "Açaí de Garrafa 017",
+ "description": "Açaí de Garrafa 017: Açaí de Garrafa 017: açaí gourmet de verdade, feito na hora, em Tanabi-SP. Peça pelo site, com delivery.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

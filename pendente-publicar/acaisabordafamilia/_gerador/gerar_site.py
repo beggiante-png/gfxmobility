@@ -47,7 +47,7 @@ grid='<div class="bt-grid">'+''.join(card(i,p) for i,p in enumerate(P))+'</div><
 s=re.sub(r'<div class="bt-grid">.*?</div><p class="empty"',lambda m:grid,s,count=1,flags=re.S)
 menu={'notes':True,'upsell':[],'promos':[],'products':{p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}}
 s=re.sub(r'(<script type="application/json" id="mvp-menu">).*?(</script>)',lambda m:m.group(1)+json.dumps(menu,ensure_ascii=False)+m.group(2),s,count=1,flags=re.S)
-s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acai.sabor_da_famlia/')
+s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/acai.sabor_da_familia/')
 DESC='Açaí Sabor da Família: mais que açaí, uma experiência de sabor! Açaí cremoso e caprichado, feito com carinho pra você. Peça pelo site, com delivery.'
 R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC),
 ('Porto Velho · Aberto das 13h30 às 20h30','Delivery · Todos os dias 14h–22h'),
