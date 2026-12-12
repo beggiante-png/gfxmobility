@@ -1,0 +1,31 @@
+{
+ "name": "Açaí Sabor da Família",
+ "short_name": "Açaí Sabor da Família",
+ "description": "Açaí Sabor da Família: Açaí Sabor da Família: mais que açaí, uma experiência de sabor! Açaí cremoso e caprichado, feito com carinho pra você. Peça pelo site, com delivery.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
