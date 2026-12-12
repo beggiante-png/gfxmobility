@@ -53,13 +53,13 @@ R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e c
 ('Porto Velho · Aberto das 13h30 às 20h30','Tanabi-SP · Delivery'),
 ('O açaí mais viciante de Porto Velho.','Açaí gourmet de verdade, feito na hora.'),
 ('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Açaí de garrafa em 300 ml e 500 ml com 3 adicionais inclusos, e Guaraná da Amazônia. Peça pelo site e receba rápido.'),
-('Aberto todos os dias · 13h30 às 20h30','Terça, quinta, sexta, sábado e domingo'),
+('Aberto todos os dias · 13h30 às 20h30','Ter 18h30–23h45 · Qui 18h30–23h · Sex e sáb 18h30–23h59 · Dom 13h30–23h'),
 ('<strong>Entrega e Retirada</strong>','<strong>Delivery</strong>'),
 ('Mordida de tubarão em cada gole','Gourmet de verdade, feito na hora'),
-('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Açaí de Garrafa 017 é gourmet de verdade, feito na hora, em Tanabi-SP. A garrafa de 300 ml custa R$ 16 e a de 500 ml, R$ 20, com 3 adicionais inclusos: creme de avelã, creme de ninho, leite em pó, leite condensado ou paçoca. Também temos o Guaraná da Amazônia, de 500 ml, por R$ 25. Taxa de entrega de R$ 5. Peça pelo site!'),
+('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Açaí de Garrafa 017 é gourmet de verdade, feito na hora, em Tanabi-SP. A garrafa de 300 ml custa R$ 16 e a de 500 ml, R$ 20, com 3 adicionais inclusos: creme de avelã, creme de ninho, leite em pó, leite condensado ou paçoca. Também temos o Guaraná da Amazônia, de 500 ml, por R$ 25. Taxa de entrega de R$ 5. Abrimos terça, quinta, sexta, sábado (a partir das 18h30) e domingo (a partir das 13h30); fechado às segundas e quartas. Peça pelo site!'),
 ('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span>Loja delivery</span>'),
 ('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Loja delivery'),
-('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Terça, quinta, sexta, sábado e domingo</span>'),
+('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Ter 18h30–23h45 · Qui 18h30–23h · Sex e sáb 18h30–23h59 · Dom 13h30–23h</span>'),
 ('5569993906216','5517974003437'),
 ('Açaí do Tubarão','Açaí de Garrafa 017'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
 for a_,b_ in R_:
