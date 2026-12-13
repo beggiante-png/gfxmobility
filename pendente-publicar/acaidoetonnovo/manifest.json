@@ -64,13 +64,13 @@
     },
     {
       "file": ".vercel/output/static/index.html",
-      "sha": "dc08b9ab8cdb6665f122f30af163228840b5004b",
-      "size": 181366
+      "sha": "a0468342b962804305a9deb9793339fd17b25b6f",
+      "size": 181334
     },
     {
       "file": ".vercel/output/static/manifest.webmanifest",
-      "sha": "1360a900bbff5eb68c87e656e750b5c1132b232f",
-      "size": 682
+      "sha": "9c75b6c3401c1dab51e09c4db40af83c802e764b",
+      "size": 666
     },
     {
       "file": ".vercel/output/static/painel-sw.js",

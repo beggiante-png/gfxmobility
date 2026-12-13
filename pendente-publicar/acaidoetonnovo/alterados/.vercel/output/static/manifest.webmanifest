@@ -1,7 +1,7 @@
 {
  "name": "Açaí do Eton",
  "short_name": "Açaí do Eton",
- "description": "Açaí do Eton: Açaí do Eton: seu açaí favorito em Espera Feliz - MG. Copos e garrafinhas com delivery grátis. Peça pelo site.",
+ "description": "Açaí do Eton: seu açaí favorito em Espera Feliz - MG. Copos e garrafinhas com delivery grátis. Peça pelo site.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
