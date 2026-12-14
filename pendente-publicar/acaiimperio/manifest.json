@@ -1,86 +1,91 @@
 {
- "name": "acaiimperio",
- "project": null,
- "files": [
-  {
-   "file": ".vercel/output/config.json",
-   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
-   "size": 326
-  },
-  {
-   "file": ".vercel/output/static/adm/index.html",
-   "sha": "c9cf93f6d253c8f4a0752def4aee36c496120803",
-   "size": 352
-  },
-  {
-   "file": ".vercel/output/static/admin/index.html",
-   "sha": "c9cf93f6d253c8f4a0752def4aee36c496120803",
-   "size": 352
-  },
-  {
-   "file": ".vercel/output/static/fotos/hero.jpg",
-   "sha": "42f77b3c01c091d55c8adfb9a16270f227d8b6af",
-   "size": 190651
-  },
-  {
-   "file": ".vercel/output/static/fotos/logo.png",
-   "sha": "d7490cd2451247c33c7138a3fd9cec6774235845",
-   "size": 492608
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_gar.jpg",
-   "sha": "5618cd49d15bb57628b877f40bccd42a96aa2523",
-   "size": 152001
-  },
-  {
-   "file": ".vercel/output/static/fotos/sobre.jpg",
-   "sha": "41380b2b099b1a8f1033834e32c72b0dd04db795",
-   "size": 169339
-  },
-  {
-   "file": ".vercel/output/static/icone-192.png",
-   "sha": "46e08937539d9252851d30a4798ba12111047c95",
-   "size": 66101
-  },
-  {
-   "file": ".vercel/output/static/icone-512.png",
-   "sha": "69233f894b50f1373d2e2c58d97d379ae2cf1fa3",
-   "size": 377407
-  },
-  {
-   "file": ".vercel/output/static/icone-maskable-512.png",
-   "sha": "15ed3973480597c3387980ff1b23adacbc3fe872",
-   "size": 228419
-  },
-  {
-   "file": ".vercel/output/static/index.html",
-   "sha": "67011f4893ff8086ed0e75730ce2bb09b67ddeff",
-   "size": 174173
-  },
-  {
-   "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "7f39af65eaa9c430456b1c6460c9374e137e5149",
-   "size": 729
-  },
-  {
-   "file": ".vercel/output/static/painel-sw.js",
-   "sha": "7781ced80c770e6b8597b242d26ae41b0c9d0d39",
-   "size": 1205
-  },
-  {
-   "file": ".vercel/output/static/painel.html",
-   "sha": "99dcbea7251a744ceda73fb2d5bdb36f79e6d1c7",
-   "size": 189889
-  },
-  {
-   "file": ".vercel/output/static/painel.webmanifest",
-   "sha": "98b443153f6ee43f04870ea4209ef57f69f8085a",
-   "size": 748
-  },
-  {
-   "file": ".vercel/output/static/sw.js",
-   "sha": "3ff44986c5d72231fe2d1d149ca5dcd659c9562f",
-   "size": 1042
-  }
- ]
+  "name": "acaiimperio",
+  "project": null,
+  "files": [
+    {
+      "file": ".vercel/output/config.json",
+      "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+      "size": 326
+    },
+    {
+      "file": ".vercel/output/static/adm/index.html",
+      "sha": "c9cf93f6d253c8f4a0752def4aee36c496120803",
+      "size": 352
+    },
+    {
+      "file": ".vercel/output/static/admin/index.html",
+      "sha": "c9cf93f6d253c8f4a0752def4aee36c496120803",
+      "size": 352
+    },
+    {
+      "file": ".vercel/output/static/fotos/hero.jpg",
+      "sha": "42f77b3c01c091d55c8adfb9a16270f227d8b6af",
+      "size": 190651
+    },
+    {
+      "file": ".vercel/output/static/fotos/logo.png",
+      "sha": "d7490cd2451247c33c7138a3fd9cec6774235845",
+      "size": 492608
+    },
+    {
+      "file": ".vercel/output/static/fotos/p_gar.jpg",
+      "sha": "5618cd49d15bb57628b877f40bccd42a96aa2523",
+      "size": 152001
+    },
+    {
+      "file": ".vercel/output/static/fotos/sobre.jpg",
+      "sha": "41380b2b099b1a8f1033834e32c72b0dd04db795",
+      "size": 169339
+    },
+    {
+      "file": ".vercel/output/static/icone-192.png",
+      "sha": "46e08937539d9252851d30a4798ba12111047c95",
+      "size": 66101
+    },
+    {
+      "file": ".vercel/output/static/icone-512.png",
+      "sha": "69233f894b50f1373d2e2c58d97d379ae2cf1fa3",
+      "size": 377407
+    },
+    {
+      "file": ".vercel/output/static/icone-maskable-512.png",
+      "sha": "15ed3973480597c3387980ff1b23adacbc3fe872",
+      "size": 228419
+    },
+    {
+      "file": ".vercel/output/static/index.html",
+      "sha": "748549b7cd32263942958c84f1cf31b3a6e369cf",
+      "size": 174349
+    },
+    {
+      "file": ".vercel/output/static/manifest.webmanifest",
+      "sha": "7f39af65eaa9c430456b1c6460c9374e137e5149",
+      "size": 729
+    },
+    {
+      "file": ".vercel/output/static/painel-sw.js",
+      "sha": "7781ced80c770e6b8597b242d26ae41b0c9d0d39",
+      "size": 1205
+    },
+    {
+      "file": ".vercel/output/static/painel.html",
+      "sha": "99dcbea7251a744ceda73fb2d5bdb36f79e6d1c7",
+      "size": 189889
+    },
+    {
+      "file": ".vercel/output/static/painel.webmanifest",
+      "sha": "98b443153f6ee43f04870ea4209ef57f69f8085a",
+      "size": 748
+    },
+    {
+      "file": ".vercel/output/static/sw.js",
+      "sha": "eae2f9dd72d20c978bdb8fc220e468f66865491c",
+      "size": 1042
+    },
+    {
+      "file": ".vercel/output/static/fotos/t_copos5.jpg",
+      "sha": "7bc3d979fb69e36ef055e6555c34daca8f66682c",
+      "size": 242603
+    }
+  ]
 }
