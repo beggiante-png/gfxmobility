@@ -1,0 +1,31 @@
+{
+ "name": "Império do Açaí",
+ "short_name": "Império do Açaí",
+ "description": "Império do Açaí: Império do Açaí: o sabor que conquista você! Copos de açaí de 330 a 750 ml com acompanhamentos à sua escolha. Peça pelo site, com tele-entrega.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
