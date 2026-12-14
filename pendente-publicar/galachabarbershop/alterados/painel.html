@@ -319,9 +319,12 @@ $("eqlist").onclick=function(e){var b=e.target.closest("[data-eqd]");if(!b)retur
 $("eqb").onclick=function(){var b=this;b.disabled=true;sb.rpc("glc_equipe_add",{p_email:$("eqe").value,p_senha:$("eqs").value,p_nome:$("eqn").value,p_barbeiro:+$("eqbar").value}).then(function(r){b.disabled=false;if(r.error)return msg("eqm","Erro ao salvar. Tente de novo.");if(!r.data.ok)return msg("eqm",r.data.erro||"Erro");msg("eqm","Atendente criado! Passe o e-mail e a senha para ele.",1);$("eqe").value=$("eqs").value=$("eqn").value="";loadEq()})};
 var HD={},HB={};
 function loadCfg(){return Promise.all([sb.from("glc_barb_horarios").select("*"),sb.from("glc_horarios_dia").select("*"),sb.from("glc_config").select("*").eq("id",1).single(),sb.from("glc_servicos").select("*").order("ordem").order("id"),sb.from("glc_barbeiros").select("*").order("ordem").order("id")]).then(function(r0){HB={};(r0[0].data||[]).forEach(function(x){HB[x.barbeiro_id+"_"+x.dow]=x});HD={};(r0[1].data||[]).forEach(function(x){HD[x.dow]=x});r0.shift();r0.shift();return r0}).then(function(r){
- if(r[0].error||r[1].error||r[2].error){toast("Sem permissão. Entre de novo.",1);return}CFG=r[0].data;SV=r[1].data;BB=r[2].data;
+ if(r[0].error||r[1].error||r[2].error){toast("Sem permissão. Entre de novo.",1);return}CFG=r[0].data;SV=r[1].data;BB=r[2].data||[];
+ if(!BB.length)return sb.rpc("glc_publico").then(function(p){var l=(p&&p.data&&p.data.barbeiros)||[];BB=l.map(function(b,i){return{id:b.id,nome:b.nome,ativo:true,ordem:i+1,comissao:60}});if(!BB.length)toast("Lista de barbeiros vazia. Entre de novo.",1);finishCfg()});
+ finishCfg()}).catch(function(){toast("Erro ao carregar. Atualize a página.",1)})}
+function finishCfg(){
  if(PAPEL==="atendente"&&MYB)BAR=MYB;if(PAPEL==="atendente"&&!MYB)toast("Peça ao dono para escolher a sua agenda.",1);var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
- if(!(PAPEL==="atendente"&&MYB)&&(!BAR||!act.some(function(b){return b.id===BAR})))BAR=(act.filter(function(b){return b.id===keep})[0]||act[0]||BB[0]||{}).id;renderBsel();renderEnc()})}
+ if(!(PAPEL==="atendente"&&MYB)&&(!BAR||!act.some(function(b){return b.id===BAR})))BAR=(act.filter(function(b){return b.id===keep})[0]||act[0]||BB[0]||{}).id;renderBsel();renderEnc()}
 function bnm(id){var b=BB.filter(function(x){return x.id===id})[0];return b?b.nome:""}
 function renderBsel(){$("bsel").innerHTML=BB.filter(function(b){return b.ativo}).map(function(b){return '<button role="tab" data-b="'+b.id+'" aria-selected="'+(b.id===BAR)+'">'+esc(b.nome)+'<small>clientes do '+esc(b.nome)+'</small></button>'}).join("");$("bsel").style.display=BB.filter(function(b){return b.ativo}).length<2?"none":"";
  document.querySelectorAll(".bn").forEach(function(x){x.textContent="· "+bnm(BAR)})}
