@@ -51,16 +51,16 @@ s=re.sub(r'(<script type="application/json" id="mvp-menu">).*?(</script>)',lambd
 s=s.replace('https://www.instagram.com/acaidotubarao01/','https://www.instagram.com/_acaiimperio/')
 DESC='Império do Açaí: o sabor que conquista você! Copos de açaí de 330 a 750 ml com acompanhamentos à sua escolha. Peça pelo site, com tele-entrega.'
 R_=[('o açaí mais viciante de Porto Velho! Garrafas de 300 ml em 7 sabores e combo 2 açaí com taxa grátis até 5 km. Entrega rápida, aberto das 13h30 às 20h30.',DESC),
-('Porto Velho · Aberto das 13h30 às 20h30','Tele-entrega · Aceitamos cartão'),
+('Porto Velho · Aberto das 13h30 às 20h30','Porto Alegre · Ter a dom · Tele-entrega'),
 ('O açaí mais viciante de Porto Velho.','O sabor que conquista você!'),
 ('Garrafas de 300 ml em 7 sabores cremosos e o combo 2 açaí com taxa grátis até 5 km. Peça pelo site e receba rápido.','Copos de açaí de 330 a 750 ml com acompanhamentos à sua escolha. Peça pelo site e receba em casa.'),
-('Aberto todos os dias · 13h30 às 20h30','Tele-entrega · Aceitamos cartão'),
+('Aberto todos os dias · 13h30 às 20h30','Terça a domingo · fechado às segundas'),
 ('<strong>Entrega e Retirada</strong>','<strong>Delivery</strong>'),
 ('Mordida de tubarão em cada gole','Sabor que conquista'),
 ('O Açaí do Tubarão é o açaí mais viciante de Porto Velho. São garrafas de 300 ml em 7 sabores irresistíveis, como Nutella com Ninho, Ninho com morango e açaí com mousse de maracujá ou cupuaçu, sempre geladas e cremosas. Entrega rápida, aberto das 13h30 às 20h30, e taxa grátis em pedidos de 2 açaí até 5 km. Peça já o seu!','O Império do Açaí tem o sabor que conquista você! Copos de 330 ml (R$ 18) a 750 ml (R$ 26), com acompanhamentos livres como granola, leite condensado, Ovomaltine e paçoca, e extras como Nutella e cremes. Tele-entrega e aceitamos cartão. Peça pelo site!'),
-('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span>Loja delivery</span>'),
-('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Loja delivery'),
-('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Tele-entrega · Aceitamos cartão</span>'),
+('<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Mamor%C3%A9+5220+Porto+Velho+RO" target="_blank" rel="noopener" style="color:inherit">Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO</a></span>','<span><a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+do+Lami+5611+Bel%C3%A9m+Novo+Porto+Alegre+RS" target="_blank" rel="noopener" style="color:inherit">Av. do Lami, 5611 · Belém Novo, Porto Alegre - RS</a></span>'),
+('Av. Mamoré, 5220 · Esperança da Comunidade, Porto Velho - RO','Av. do Lami, 5611 · Belém Novo, Porto Alegre - RS'),
+('<span>Aberto todos os dias · 13h30 às 20h30</span>','<span>Terça a domingo · fechado às segundas</span>'),
 ('5569993906216','5551995040344'),
 ('Açaí do Tubarão','Império do Açaí'),('t_logo.jpg','hero.jpg'),('t_tigela.jpg','sobre.jpg')]
 for a_,b_ in R_:
