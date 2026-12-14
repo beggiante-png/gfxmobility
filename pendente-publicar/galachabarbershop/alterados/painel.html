@@ -129,7 +129,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .toast.e{background:#8b2a24}
 #login h1,.top h1{font-family:"Rubik Wet Paint","Bebas Neue",sans-serif!important;letter-spacing:.01em}#login h1 span,.top h1 span{color:var(--gold)!important}
-.eqp .tabs,.eqp #p-agenda .kpi:nth-child(n+2),.eqp .vl{display:none!important}.eqp #p-agenda .kpis{grid-template-columns:1fr}.eqrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}</style>
+.eqp #bsel,.eqp .tag.brinde,.eqp .so-dono,.eqp .tabs,.eqp #p-agenda .kpi:nth-child(n+2),.eqp .vl{display:none!important}.eqp #p-agenda .kpis{grid-template-columns:1fr}.eqrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}</style>
 </head>
 <body>
 
@@ -171,7 +171,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
         <div class="chips" id="bltp"><button type="button" data-t="dia" aria-pressed="true">Folga (dia inteiro)</button><button type="button" data-t="hora" aria-pressed="false">Só alguns horários</button></div>
         <div class="g2"><label class="f"><span id="bld1l">Do dia</span><input type="date" id="bld1"></label><label class="f" id="bld2w"><span>Até o dia (opcional)</span><input type="date" id="bld2"></label></div>
         <div class="g2" id="blhr" style="display:none"><label class="f"><span>Das</span><input type="time" id="bli" step="300"></label><label class="f"><span>Até</span><input type="time" id="blf" step="300"></label></div>
-        <label class="f" style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="bltd" style="width:auto"> <span style="margin:0;font-size:14px;color:var(--tx)">Barbearia toda fechada (vale para todos os barbeiros)</span></label>
+        <label class="f so-dono" style="display:flex;align-items:center;gap:8px"><input type="checkbox" id="bltd" style="width:auto"> <span style="margin:0;font-size:14px;color:var(--tx)">Barbearia toda fechada (vale para todos os barbeiros)</span></label>
         <label class="f"><span>Motivo (opcional)</span><input id="blm" maxlength="80" placeholder="Ex.: férias, feriado, médico"></label>
         <button class="btn" id="blb" style="width:100%">Salvar folga</button><div class="msg" id="blmsg"></div>
         <div style="margin-top:14px"><b style="font-size:14px">Próximas folgas e bloqueios</b><div id="blprox" style="margin-top:8px"></div></div>
@@ -222,9 +222,10 @@ details.card summary:after{content:" ▾";color:var(--mut)}
     <button class="btn" id="csave" style="width:100%">Salvar funcionamento</button><div class="msg" id="cmsg"></div>
     <div class="card" id="eqcard" hidden>
       <b>👥 Equipe (só agenda)</b>
-      <p class="sm" style="margin:2px 0 8px">Quem você cadastrar aqui entra com o próprio e-mail e senha e vê <b>só a agenda</b>: marcar, encaixar, cancelar e excluir clientes. Não vê faturamento, preços, comissões nem horários.</p>
+      <p class="sm" style="margin:2px 0 8px">Quem você cadastrar aqui entra com o próprio e-mail e senha e vê <b>só a agenda do barbeiro escolhido</b>: marcar, encaixar, cancelar e excluir clientes. Não vê faturamento, preços, comissões nem horários.</p>
       <div id="eqlist"></div>
       <label class="f"><span>Nome</span><input id="eqn" maxlength="40" placeholder="Ex.: Maria"></label>
+      <label class="f"><span>Agenda de qual barbeiro?</span><select id="eqbar"></select></label>
       <label class="f"><span>E-mail de acesso</span><input id="eqe" type="email" autocomplete="off" inputmode="email"></label>
       <label class="f"><span>Senha (mínimo 8)</span><input id="eqs" type="text" autocomplete="off"></label>
       <button class="btn g" id="eqb" type="button" style="width:100%">+ Adicionar atendente</button><div class="msg" id="eqm"></div>
@@ -292,21 +293,21 @@ $("lf").onsubmit=function(e){e.preventDefault();var b=$("lb");b.disabled=true;$(
 $("sair").onclick=function(){sb.auth.signOut().then(function(){clearInterval(poll);show(false)})};
 sb.auth.getSession().then(function(r){if(r.data.session)start();else show(false)});
 
-var PAPEL="dono";function papel(){return sb.rpc("glc_meu_papel").then(function(r){PAPEL=(!r.error&&r.data==="atendente")?"atendente":"dono";document.body.classList.toggle("eqp",PAPEL==="atendente");var q=$("eqcard");if(q)q.hidden=PAPEL!=="dono"})["catch"](function(){})}
-function start(){show(true);papel();sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
+var PAPEL="dono",MYB=null;function papel(){return Promise.all([sb.rpc("glc_meu_papel"),sb.rpc("glc_meu_barbeiro")]).then(function(rr){var r=rr[0];MYB=(!rr[1].error&&rr[1].data)?+rr[1].data:null;PAPEL=(!r.error&&r.data==="atendente")?"atendente":"dono";document.body.classList.toggle("eqp",PAPEL==="atendente");var q=$("eqcard");if(q)q.hidden=PAPEL!=="dono"})["catch"](function(){})}
+function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();papel().then(loadCfg).then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
 
 /* abas */
 $("tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.setAttribute("aria-selected",x===b)});
  document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-"+b.dataset.t)});scrollTo(0,0);
  if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios"){renderCfg();loadEq()}if(b.dataset.t==="resumo")loadRes()};
 
-function loadEq(){if(PAPEL!=="dono")return;sb.rpc("glc_equipe_listar").then(function(r){var L=r.data||[];$("eqcard").hidden=!!r.error;$("eqlist").innerHTML=L.length?L.map(function(x){return '<div class="eqrow"><span><b>'+esc(x.nome||"Atendente")+'</b><br><small style="color:var(--mut)">'+esc(x.email)+'</small></span><button class="btn g sm2 del" data-eqd="'+x.id+'" data-n="'+esc(x.nome||x.email)+'">Remover</button></div>'}).join(""):'<p class="sm" style="margin-bottom:8px">Nenhum atendente cadastrado.</p>'})}
+function loadEq(){if(PAPEL!=="dono")return;var sel=$("eqbar"),pv=sel.value;sel.innerHTML=BB.filter(function(b){return b.ativo}).map(function(b){return '<option value="'+b.id+'">'+esc(b.nome)+'</option>'}).join("");if(pv)sel.value=pv;sb.rpc("glc_equipe_listar").then(function(r){var L=r.data||[];$("eqcard").hidden=!!r.error;$("eqlist").innerHTML=L.length?L.map(function(x){return '<div class="eqrow"><span><b>'+esc(x.nome||"Atendente")+'</b><br><small style="color:var(--mut)">'+esc(x.email)+(x.barbeiro_id?' · agenda do '+esc(bnm(x.barbeiro_id)):' · todas as agendas')+'</small></span><button class="btn g sm2 del" data-eqd="'+x.id+'" data-n="'+esc(x.nome||x.email)+'">Remover</button></div>'}).join(""):'<p class="sm" style="margin-bottom:8px">Nenhum atendente cadastrado.</p>'})}
 $("eqlist").onclick=function(e){var b=e.target.closest("[data-eqd]");if(!b)return;if(!confirm("Remover o acesso de "+b.dataset.n+"? Ele não consegue mais entrar."))return;b.disabled=true;sb.rpc("glc_equipe_remover",{p_id:b.dataset.eqd}).then(function(r){if(r.error||!r.data||!r.data.ok){toast("Erro ao remover",1);b.disabled=false;return}toast("Acesso removido");loadEq()})};
-$("eqb").onclick=function(){var b=this;b.disabled=true;sb.rpc("glc_equipe_add",{p_email:$("eqe").value,p_senha:$("eqs").value,p_nome:$("eqn").value}).then(function(r){b.disabled=false;if(r.error)return msg("eqm","Erro ao salvar. Tente de novo.");if(!r.data.ok)return msg("eqm",r.data.erro||"Erro");msg("eqm","Atendente criado! Passe o e-mail e a senha para ele.",1);$("eqe").value=$("eqs").value=$("eqn").value="";loadEq()})};
+$("eqb").onclick=function(){var b=this;b.disabled=true;sb.rpc("glc_equipe_add",{p_email:$("eqe").value,p_senha:$("eqs").value,p_nome:$("eqn").value,p_barbeiro:+$("eqbar").value}).then(function(r){b.disabled=false;if(r.error)return msg("eqm","Erro ao salvar. Tente de novo.");if(!r.data.ok)return msg("eqm",r.data.erro||"Erro");msg("eqm","Atendente criado! Passe o e-mail e a senha para ele.",1);$("eqe").value=$("eqs").value=$("eqn").value="";loadEq()})};
 function loadCfg(){return Promise.all([sb.from("glc_config").select("*").eq("id",1).single(),sb.from("glc_servicos").select("*").order("ordem").order("id"),sb.from("glc_barbeiros").select("*").order("ordem").order("id")]).then(function(r){
  if(r[0].error||r[1].error||r[2].error){toast("Sem permissão. Entre de novo.",1);return}CFG=r[0].data;SV=r[1].data;BB=r[2].data;
- var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
- if(!BAR||!act.some(function(b){return b.id===BAR}))BAR=(act.filter(function(b){return b.id===keep})[0]||act[0]||BB[0]||{}).id;renderBsel();renderEnc()})}
+ if(PAPEL==="atendente"&&MYB)BAR=MYB;var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
+ if(!(PAPEL==="atendente"&&MYB)&&(!BAR||!act.some(function(b){return b.id===BAR})))BAR=(act.filter(function(b){return b.id===keep})[0]||act[0]||BB[0]||{}).id;renderBsel();renderEnc()})}
 function bnm(id){var b=BB.filter(function(x){return x.id===id})[0];return b?b.nome:""}
 function renderBsel(){$("bsel").innerHTML=BB.filter(function(b){return b.ativo}).map(function(b){return '<button role="tab" data-b="'+b.id+'" aria-selected="'+(b.id===BAR)+'">'+esc(b.nome)+'<small>clientes do '+esc(b.nome)+'</small></button>'}).join("");$("bsel").style.display=BB.filter(function(b){return b.ativo}).length<2?"none":"";
  document.querySelectorAll(".bn").forEach(function(x){x.textContent="· "+bnm(BAR)})}
