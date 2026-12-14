@@ -347,8 +347,12 @@ function agCard(a){var ini=mm(t5(a.hora)),fim=hh(ini+a.duracao_min),sv=(a.servic
  var b='<div class="row">';
  if(a.status==="marcado")b+='<button class="btn ok sm2" data-st="atendido" data-id="'+a.id+'">✓ Atendido</button><button class="btn g sm2" data-st="faltou" data-id="'+a.id+'">Faltou</button><a class="btn wa sm2" target="_blank" rel="noopener" href="https://wa.me/55'+tel.replace(/^55/,"")+'?text='+encodeURIComponent(q)+'" style="text-decoration:none">Lembrar</a><button class="btn g sm2" data-st="cancelado" data-id="'+a.id+'">Cancelar</button>';
  else b+='<button class="btn g sm2" data-st="marcado" data-id="'+a.id+'">Desfazer</button>';
- b+='<button class="btn g sm2 del" data-delag="'+a.id+'" data-nm="'+esc(a.nome)+'" aria-label="Excluir agendamento">🗑 Excluir</button></div>';
+ b+='<button class="btn g sm2 vl" data-val="'+a.id+'" data-nm="'+esc(a.nome)+'" data-tot="'+a.total+'" aria-label="Alterar valor">✏️ Valor</button><button class="btn g sm2 del" data-delag="'+a.id+'" data-nm="'+esc(a.nome)+'" aria-label="Excluir agendamento">🗑 Excluir</button></div>';
  return '<div class="ag '+a.status+'"><div class="t"><b>'+t5(a.hora)+'</b><small>até '+fim+'</small></div><div class="c"><b>'+esc(a.nome)+'</b><span class="tag '+a.status+'">'+a.status+'</span>'+(a.origem==="painel"?'<span class="tag painel">encaixe</span>':"")+(a.brinde?'<span class="tag brinde">🎁 grátis</span>':"")+'<p>'+esc(sv)+'<span class="vl"> · <b style="color:var(--gold)">'+brl(a.total)+'</b></span><br><a href="tel:'+tel+'" style="color:var(--mut)">'+fone(tel)+'</a></p>'+b+'</div></div>'}
+$("lista").addEventListener("click",function(e){var v=e.target.closest("[data-val]");if(!v)return;
+ var r=prompt("Novo valor do corte de "+v.dataset.nm+" (R$).\nAtual: "+brl(v.dataset.tot)+"\nEle vai para o faturamento com esse valor.",String(v.dataset.tot).replace(".",","));if(r===null)return;
+ var n=parseFloat(String(r).replace(/\./g,"").replace(",","."));if(!(n>=0)||n>10000)return toast("Valor inválido",1);v.disabled=true;
+ sb.from("glc_agendamentos").update({total:n}).eq("id",v.dataset.val).select().then(function(x){if(x.error||!x.data||!x.data.length){v.disabled=false;return toast("Não foi possível alterar",1)}toast("Valor alterado para "+brl(n)+" ✓");loadDay()})});
 $("lista").addEventListener("click",function(e){var x=e.target.closest("[data-delag]");if(!x)return;
  if(!confirm("Excluir o agendamento de "+x.dataset.nm+"? Ele some da agenda e do resumo, e o horário fica livre. Não dá para desfazer."))return;x.disabled=true;
  sb.from("glc_agendamentos").delete().eq("id",x.dataset.delag).then(function(r){if(r.error){x.disabled=false;toast("Erro ao excluir",1);return}toast("Agendamento excluído");loadDay()})});
