@@ -1,0 +1,246 @@
+{
+ "name": "companyfinancas",
+ "project": null,
+ "files": [
+  {
+   "file": "img/icon-192.png",
+   "sha": "989e969b03bcf0667376581d42e081e9737efbb6",
+   "size": 4668
+  },
+  {
+   "file": "img/icon-512.png",
+   "sha": "cd1d68ed96a2053a01d2e45b2b58750a6c033ee5",
+   "size": 12949
+  },
+  {
+   "file": "img/l/acai-da-jeanne.jpg",
+   "sha": "ef49f732bbe74a23a2593ddd1ad729ecddbac076",
+   "size": 5309
+  },
+  {
+   "file": "img/l/acaibobagem.jpg",
+   "sha": "cc2f7474dfee9e9424e2138b177105d20defb5e6",
+   "size": 6564
+  },
+  {
+   "file": "img/l/acaidajos.jpg",
+   "sha": "c4e9bb202c3a5923cc6355e6affd37cb06a846fc",
+   "size": 7094
+  },
+  {
+   "file": "img/l/acaidamik.jpg",
+   "sha": "df4ee1ed1480b2e5b1e6e7ef9b566531ae8c6e49",
+   "size": 5574
+  },
+  {
+   "file": "img/l/acaidasmanas.jpg",
+   "sha": "cac63b8ef725ddaa5d0681f6144b328aca581201",
+   "size": 6235
+  },
+  {
+   "file": "img/l/acaidoetonnovo.jpg",
+   "sha": "ac3abb2be6307fe442c5e3eddb41bb195176a62b",
+   "size": 6172
+  },
+  {
+   "file": "img/l/acaidomike.jpg",
+   "sha": "96473a16fb396b1f7c25669f8f46139e0fb11511",
+   "size": 6036
+  },
+  {
+   "file": "img/l/acaidonego.jpg",
+   "sha": "ac91393f3f9f9268e706e32cec9ee90256d3dc44",
+   "size": 5494
+  },
+  {
+   "file": "img/l/acaidope.jpg",
+   "sha": "747cf81ae7659c590285aafae89e96fb5d3d19d5",
+   "size": 6109
+  },
+  {
+   "file": "img/l/acaidotubarao.jpg",
+   "sha": "a6fc364f14747c2f0c51eca901909aa445e5348b",
+   "size": 7035
+  },
+  {
+   "file": "img/l/acaidozezim.jpg",
+   "sha": "a6024056615af5ea2339b3630af6940381fb844b",
+   "size": 5507
+  },
+  {
+   "file": "img/l/acaie.jpg",
+   "sha": "ea0243e5f141d2c62ca78fd9c40b5a97ccc0582f",
+   "size": 6824
+  },
+  {
+   "file": "img/l/acaielaine.jpg",
+   "sha": "b0213ae518179f3729658185d1eda517a51dda9d",
+   "size": 3307
+  },
+  {
+   "file": "img/l/acaieprazer.jpg",
+   "sha": "357ceb7396eb6591bcb7cd7f985eddf261d41d1a",
+   "size": 5256
+  },
+  {
+   "file": "img/l/acaifavorito.jpg",
+   "sha": "75b0e0538030ba41900da5fd3be0115832de01a7",
+   "size": 6956
+  },
+  {
+   "file": "img/l/acaifrost.jpg",
+   "sha": "38e82030f921ae21cbef4dc0e204d5cb4274cf14",
+   "size": 5628
+  },
+  {
+   "file": "img/l/acaigarrafa.jpg",
+   "sha": "c37bf0710e023b4be932174dd93da9d4de758a93",
+   "size": 7181
+  },
+  {
+   "file": "img/l/acaigarrafa017.jpg",
+   "sha": "5cb341ac4940bddf4563b28a9f34de2d79ae0e77",
+   "size": 6148
+  },
+  {
+   "file": "img/l/acaigarrafapvh.jpg",
+   "sha": "87cebf621631d66e346d4ef3af5169b39d8e8c3c",
+   "size": 4696
+  },
+  {
+   "file": "img/l/acaiimperio.jpg",
+   "sha": "3b5ffa605b20d3902dedd1da142ce0bf3ed595d3",
+   "size": 7412
+  },
+  {
+   "file": "img/l/acaimagomix.jpg",
+   "sha": "22acbdc9797489195d76dbdf2c242253723c0643",
+   "size": 5462
+  },
+  {
+   "file": "img/l/acainogole.jpg",
+   "sha": "4c9ba6cfff6d465e6fc15b4b17d69d2447a02c28",
+   "size": 6344
+  },
+  {
+   "file": "img/l/acaipurosabor.jpg",
+   "sha": "b80e2bd87e18220277794820fdf9b91edab6b164",
+   "size": 4838
+  },
+  {
+   "file": "img/l/acaisabordafamilia.jpg",
+   "sha": "5daa7e9d977812de1e2c1680f4ac2f24711f647f",
+   "size": 5777
+  },
+  {
+   "file": "img/l/acaisemlimites.jpg",
+   "sha": "f0c6a1cf081914268ac617d5781fc394232899c3",
+   "size": 6507
+  },
+  {
+   "file": "img/l/adonisbarbearia.jpg",
+   "sha": "77f6772a45bc580403d73782237c81ac2b0ecb69",
+   "size": 3069
+  },
+  {
+   "file": "img/l/barbeariadanielsantos.jpg",
+   "sha": "25acf8aa873451d5f63103752a5720129e52af02",
+   "size": 5179
+  },
+  {
+   "file": "img/l/boecherdesbloqueios.jpg",
+   "sha": "d8a825866b3bfa7c82a4fde0776b8f6e1ec5d461",
+   "size": 5546
+  },
+  {
+   "file": "img/l/cardapiorecantodolanche.jpg",
+   "sha": "2708bba7660870b99523da1660cc58d91ea6efa9",
+   "size": 5947
+  },
+  {
+   "file": "img/l/dalakaacai.jpg",
+   "sha": "50fc082ea78aa2fe1a57b39c663b06696162ec80",
+   "size": 5749
+  },
+  {
+   "file": "img/l/freshacai.jpg",
+   "sha": "9efb96e6c8a88eb07d5dc844aba415d3289ed015",
+   "size": 5429
+  },
+  {
+   "file": "img/l/impactusfitness.jpg",
+   "sha": "4507c3b15432b671654c2a0e6551d8051b96d2cb",
+   "size": 4441
+  },
+  {
+   "file": "img/l/kennygbarber.jpg",
+   "sha": "220a31e3d97c283aea88e7ed4d446babe5069c02",
+   "size": 4075
+  },
+  {
+   "file": "img/l/ladoceria.jpg",
+   "sha": "c66a02663d2de70b9b9827f0267dc6a7bb01ab26",
+   "size": 3811
+  },
+  {
+   "file": "img/l/lapizzas.jpg",
+   "sha": "e7015c6da14d0bf9cb76b56cc24d591e5ddcdf72",
+   "size": 3857
+  },
+  {
+   "file": "img/l/lfacai.jpg",
+   "sha": "6105febf11ce184d0701df543daf0570a007b37c",
+   "size": 6642
+  },
+  {
+   "file": "img/l/madrepizzaria.jpg",
+   "sha": "cd5ff05ffb7930cbe24c1eae87f031dd0bef753b",
+   "size": 5245
+  },
+  {
+   "file": "img/l/oticaesperafeliz.jpg",
+   "sha": "a63d217fbd34c23f81a82d71d73375ded6ce6961",
+   "size": 3323
+  },
+  {
+   "file": "img/l/phducortebarber.jpg",
+   "sha": "3ee85ac65aba33569f0e068bc4de6ca9d67d7d40",
+   "size": 5112
+  },
+  {
+   "file": "img/l/phelpsacai.jpg",
+   "sha": "0acf40d019ad9f6447f74738be2a2de811d9d20f",
+   "size": 5649
+  },
+  {
+   "file": "img/l/phsucessadabarber.jpg",
+   "sha": "3ee85ac65aba33569f0e068bc4de6ca9d67d7d40",
+   "size": 5112
+  },
+  {
+   "file": "img/l/pracadoacai.jpg",
+   "sha": "b58fe677f94707565875e411f7addeb5ba85346b",
+   "size": 3996
+  },
+  {
+   "file": "img/l/saladadefrutasdathay.jpg",
+   "sha": "2adf9f60ec8bc223117a6ac2f4ac18e634cd82bb",
+   "size": 4819
+  },
+  {
+   "file": "img/l/summersacai.jpg",
+   "sha": "aedcc6f2bec290094e6eb279806d64c7b921b904",
+   "size": 5990
+  },
+  {
+   "file": "index.html",
+   "sha": "d3943cbaffa128109f1215f1bc203d0a66c22415",
+   "size": 29314
+  },
+  {
+   "file": "manifest.webmanifest",
+   "sha": "1dd598fdd3f36ebf2f884da96785aca5e6d19353",
+   "size": 353
+  }
+ ]
+}
