@@ -44,17 +44,28 @@ end $$;
 revoke all on function public.glc_equipe_add(text, text, text, bigint) from public, anon;
 grant execute on function public.glc_equipe_add(text, text, text, bigint) to authenticated;
 
--- Agenda: o atendente só vê e mexe nos clientes do barbeiro dele (sem barbeiro ligado = todos, caso antigo).
+-- Agenda: o atendente só vê e mexe nos clientes do barbeiro dele (sem barbeiro ligado = não vê nada até o dono escolher).
 drop policy if exists glc_equipe_all on public.glc_agendamentos;
 drop policy if exists glc_equipe_all on public.glc_bloqueios;
 drop policy if exists glc_equipe_ag on public.glc_agendamentos;
 drop policy if exists glc_equipe_bl_sel on public.glc_bloqueios;
 drop policy if exists glc_equipe_bl_mod on public.glc_bloqueios;
 create policy glc_equipe_ag on public.glc_agendamentos for all to authenticated
-  using (public.glc_na_equipe() and (public.glc_meu_barb() is null or barbeiro_id = public.glc_meu_barb()))
-  with check (public.glc_na_equipe() and (public.glc_meu_barb() is null or barbeiro_id = public.glc_meu_barb()));
+  using (public.glc_na_equipe() and barbeiro_id = public.glc_meu_barb())
+  with check (public.glc_na_equipe() and barbeiro_id = public.glc_meu_barb());
 create policy glc_equipe_bl_sel on public.glc_bloqueios for select to authenticated
-  using (public.glc_na_equipe() and (public.glc_meu_barb() is null or barbeiro_id is null or barbeiro_id = public.glc_meu_barb()));
+  using (public.glc_na_equipe() and (barbeiro_id is null or barbeiro_id = public.glc_meu_barb()));
 create policy glc_equipe_bl_mod on public.glc_bloqueios for all to authenticated
-  using (public.glc_na_equipe() and (public.glc_meu_barb() is null or barbeiro_id = public.glc_meu_barb()))
-  with check (public.glc_na_equipe() and (public.glc_meu_barb() is null or barbeiro_id = public.glc_meu_barb()));
+  using (public.glc_na_equipe() and barbeiro_id = public.glc_meu_barb())
+  with check (public.glc_na_equipe() and barbeiro_id = public.glc_meu_barb());
+
+-- Dono escolhe/troca o barbeiro de um atendente já criado.
+create or replace function public.glc_equipe_set_barbeiro(p_id uuid, p_barbeiro bigint) returns json language plpgsql security definer set search_path to 'public' as $$
+begin
+  if public.glc_papel() <> 'dono' then raise exception 'sem permissão'; end if;
+  if not exists (select 1 from public.glc_barbeiros where id = p_barbeiro) then return json_build_object('ok', false, 'erro', 'Barbeiro inválido'); end if;
+  update public.glc_equipe set barbeiro_id = p_barbeiro where user_id = p_id and papel = 'atendente';
+  return json_build_object('ok', true);
+end $$;
+revoke all on function public.glc_equipe_set_barbeiro(uuid, bigint) from public, anon;
+grant execute on function public.glc_equipe_set_barbeiro(uuid, bigint) to authenticated;
