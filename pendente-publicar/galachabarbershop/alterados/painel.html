@@ -129,7 +129,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .toast.e{background:#8b2a24}
 #login h1,.top h1{font-family:"Rubik Wet Paint","Bebas Neue",sans-serif!important;letter-spacing:.01em}#login h1 span,.top h1 span{color:var(--gold)!important}
-</style>
+.eqp .tabs,.eqp #p-agenda .kpi:nth-child(n+2),.eqp .vl{display:none!important}.eqp #p-agenda .kpis{grid-template-columns:1fr}.eqrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}</style>
 </head>
 <body>
 
@@ -220,6 +220,15 @@ details.card summary:after{content:" ▾";color:var(--mut)}
       <p class="sm">Desligue para tirar um barbeiro do site sem perder o histórico.</p>
     </div>
     <button class="btn" id="csave" style="width:100%">Salvar funcionamento</button><div class="msg" id="cmsg"></div>
+    <div class="card" id="eqcard" hidden>
+      <b>👥 Equipe (só agenda)</b>
+      <p class="sm" style="margin:2px 0 8px">Quem você cadastrar aqui entra com o próprio e-mail e senha e vê <b>só a agenda</b>: marcar, encaixar, cancelar e excluir clientes. Não vê faturamento, preços, comissões nem horários.</p>
+      <div id="eqlist"></div>
+      <label class="f"><span>Nome</span><input id="eqn" maxlength="40" placeholder="Ex.: Maria"></label>
+      <label class="f"><span>E-mail de acesso</span><input id="eqe" type="email" autocomplete="off" inputmode="email"></label>
+      <label class="f"><span>Senha (mínimo 8)</span><input id="eqs" type="text" autocomplete="off"></label>
+      <button class="btn g" id="eqb" type="button" style="width:100%">+ Adicionar atendente</button><div class="msg" id="eqm"></div>
+    </div>
     <details class="card" style="margin-top:16px"><summary>🔒 Trocar senha e e-mail do painel</summary>
       <div style="margin-top:12px"><p class="sm" style="margin:0 0 10px">E-mail atual: <b id="curmail">…</b></p><label class="f"><span>Novo e-mail</span><input type="email" id="ne" autocomplete="email" inputmode="email" placeholder="novo@email.com"></label><label class="f"><span>Senha atual (para confirmar)</span><input type="password" id="nep" autocomplete="current-password"></label><button class="btn g" id="neb" style="width:100%">Trocar e-mail</button><div class="msg" id="nem"></div><hr style="border:0;border-top:1px solid var(--line);margin:16px 0"><label class="f"><span>Nova senha (mínimo 8)</span><input type="password" id="np" autocomplete="new-password"></label><button class="btn g" id="npb" style="width:100%">Trocar senha</button><div class="msg" id="npm"></div></div>
     </details>
@@ -283,13 +292,17 @@ $("lf").onsubmit=function(e){e.preventDefault();var b=$("lb");b.disabled=true;$(
 $("sair").onclick=function(){sb.auth.signOut().then(function(){clearInterval(poll);show(false)})};
 sb.auth.getSession().then(function(r){if(r.data.session)start();else show(false)});
 
-function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
+var PAPEL="dono";function papel(){return sb.rpc("glc_meu_papel").then(function(r){PAPEL=(!r.error&&r.data==="atendente")?"atendente":"dono";document.body.classList.toggle("eqp",PAPEL==="atendente");var q=$("eqcard");if(q)q.hidden=PAPEL!=="dono"})["catch"](function(){})}
+function start(){show(true);papel();sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();loadCfg().then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
 
 /* abas */
 $("tabs").onclick=function(e){var b=e.target.closest("button");if(!b)return;[].forEach.call(this.children,function(x){x.setAttribute("aria-selected",x===b)});
  document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-"+b.dataset.t)});scrollTo(0,0);
- if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios")renderCfg();if(b.dataset.t==="resumo")loadRes()};
+ if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios"){renderCfg();loadEq()}if(b.dataset.t==="resumo")loadRes()};
 
+function loadEq(){if(PAPEL!=="dono")return;sb.rpc("glc_equipe_listar").then(function(r){var L=r.data||[];$("eqcard").hidden=!!r.error;$("eqlist").innerHTML=L.length?L.map(function(x){return '<div class="eqrow"><span><b>'+esc(x.nome||"Atendente")+'</b><br><small style="color:var(--mut)">'+esc(x.email)+'</small></span><button class="btn g sm2 del" data-eqd="'+x.id+'" data-n="'+esc(x.nome||x.email)+'">Remover</button></div>'}).join(""):'<p class="sm" style="margin-bottom:8px">Nenhum atendente cadastrado.</p>'})}
+$("eqlist").onclick=function(e){var b=e.target.closest("[data-eqd]");if(!b)return;if(!confirm("Remover o acesso de "+b.dataset.n+"? Ele não consegue mais entrar."))return;b.disabled=true;sb.rpc("glc_equipe_remover",{p_id:b.dataset.eqd}).then(function(r){if(r.error||!r.data||!r.data.ok){toast("Erro ao remover",1);b.disabled=false;return}toast("Acesso removido");loadEq()})};
+$("eqb").onclick=function(){var b=this;b.disabled=true;sb.rpc("glc_equipe_add",{p_email:$("eqe").value,p_senha:$("eqs").value,p_nome:$("eqn").value}).then(function(r){b.disabled=false;if(r.error)return msg("eqm","Erro ao salvar. Tente de novo.");if(!r.data.ok)return msg("eqm",r.data.erro||"Erro");msg("eqm","Atendente criado! Passe o e-mail e a senha para ele.",1);$("eqe").value=$("eqs").value=$("eqn").value="";loadEq()})};
 function loadCfg(){return Promise.all([sb.from("glc_config").select("*").eq("id",1).single(),sb.from("glc_servicos").select("*").order("ordem").order("id"),sb.from("glc_barbeiros").select("*").order("ordem").order("id")]).then(function(r){
  if(r[0].error||r[1].error||r[2].error){toast("Sem permissão. Entre de novo.",1);return}CFG=r[0].data;SV=r[1].data;BB=r[2].data;
  var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
@@ -333,7 +346,7 @@ function agCard(a){var ini=mm(t5(a.hora)),fim=hh(ini+a.duracao_min),sv=(a.servic
  if(a.status==="marcado")b+='<button class="btn ok sm2" data-st="atendido" data-id="'+a.id+'">✓ Atendido</button><button class="btn g sm2" data-st="faltou" data-id="'+a.id+'">Faltou</button><a class="btn wa sm2" target="_blank" rel="noopener" href="https://wa.me/55'+tel.replace(/^55/,"")+'?text='+encodeURIComponent(q)+'" style="text-decoration:none">Lembrar</a><button class="btn g sm2" data-st="cancelado" data-id="'+a.id+'">Cancelar</button>';
  else b+='<button class="btn g sm2" data-st="marcado" data-id="'+a.id+'">Desfazer</button>';
  b+='<button class="btn g sm2 del" data-delag="'+a.id+'" data-nm="'+esc(a.nome)+'" aria-label="Excluir agendamento">🗑 Excluir</button></div>';
- return '<div class="ag '+a.status+'"><div class="t"><b>'+t5(a.hora)+'</b><small>até '+fim+'</small></div><div class="c"><b>'+esc(a.nome)+'</b><span class="tag '+a.status+'">'+a.status+'</span>'+(a.origem==="painel"?'<span class="tag painel">encaixe</span>':"")+(a.brinde?'<span class="tag brinde">🎁 grátis</span>':"")+'<p>'+esc(sv)+' · <b style="color:var(--gold)">'+brl(a.total)+'</b><br><a href="tel:'+tel+'" style="color:var(--mut)">'+fone(tel)+'</a></p>'+b+'</div></div>'}
+ return '<div class="ag '+a.status+'"><div class="t"><b>'+t5(a.hora)+'</b><small>até '+fim+'</small></div><div class="c"><b>'+esc(a.nome)+'</b><span class="tag '+a.status+'">'+a.status+'</span>'+(a.origem==="painel"?'<span class="tag painel">encaixe</span>':"")+(a.brinde?'<span class="tag brinde">🎁 grátis</span>':"")+'<p>'+esc(sv)+'<span class="vl"> · <b style="color:var(--gold)">'+brl(a.total)+'</b></span><br><a href="tel:'+tel+'" style="color:var(--mut)">'+fone(tel)+'</a></p>'+b+'</div></div>'}
 $("lista").addEventListener("click",function(e){var x=e.target.closest("[data-delag]");if(!x)return;
  if(!confirm("Excluir o agendamento de "+x.dataset.nm+"? Ele some da agenda e do resumo, e o horário fica livre. Não dá para desfazer."))return;x.disabled=true;
  sb.from("glc_agendamentos").delete().eq("id",x.dataset.delag).then(function(r){if(r.error){x.disabled=false;toast("Erro ao excluir",1);return}toast("Agendamento excluído");loadDay()})});
@@ -348,7 +361,7 @@ $("dpick").onchange=function(){if(this.value){cur=this.value;loadDay()}};
 
 /* encaixe */
 var encSel={};
-function renderEnc(){$("encsv").innerHTML=SV.filter(function(s){return s.ativo}).map(function(s){return '<button type="button" data-id="'+s.id+'" aria-pressed="'+(!!encSel[s.id])+'">'+esc(s.nome)+' · '+brl(s.preco).replace(",00","")+'</button>'}).join("")}
+function renderEnc(){$("encsv").innerHTML=SV.filter(function(s){return s.ativo}).map(function(s){return '<button type="button" data-id="'+s.id+'" aria-pressed="'+(!!encSel[s.id])+'">'+esc(s.nome)+'<span class="vl"> · '+brl(s.preco).replace(",00","")+'</span></button>'}).join("")}
 $("encsv").onclick=function(e){var b=e.target.closest("button");if(!b)return;var id=b.dataset.id;encSel[id]?delete encSel[id]:encSel[id]=1;b.setAttribute("aria-pressed",!!encSel[id])};
 $("enct").oninput=$("np").oninput=null;
 $("encb").onclick=function(){var ids=Object.keys(encSel),dd=$("encd").value||cur,h=$("ench").value,n=$("encn").value.trim(),t=$("enct").value.replace(/\D/g,"");
