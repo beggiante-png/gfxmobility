@@ -1,0 +1,51 @@
+{
+ "name": "dualdrone",
+ "project": null,
+ "files": [
+  {
+   "file": "img/apple-touch-icon.png",
+   "sha": "24c2c43348b398ae67b21fb44f48ef554c2c2b7b",
+   "size": 13125
+  },
+  {
+   "file": "img/f1.jpg",
+   "sha": "a4a7736cbf310c8f286f5b6676ad3088d97a9a15",
+   "size": 77123
+  },
+  {
+   "file": "img/f2.jpg",
+   "sha": "f9a2ece55cbca02ed4c79aada86aefe5aa897422",
+   "size": 50303
+  },
+  {
+   "file": "img/hero.jpg",
+   "sha": "5ffd2f897c894f2264e5b1a2a01323a68e6e9b70",
+   "size": 82473
+  },
+  {
+   "file": "img/icon-192.png",
+   "sha": "76c0a418bcd7adf6af6786df3cdf092cd346d14a",
+   "size": 14553
+  },
+  {
+   "file": "img/icon-512.png",
+   "sha": "24f058a1195f30a1f9e5b6d658cfe369da3bf1ee",
+   "size": 67903
+  },
+  {
+   "file": "img/logo.jpg",
+   "sha": "6d2f44ceec4a11dbc486e6855a6b0db36b611d3d",
+   "size": 64014
+  },
+  {
+   "file": "index.html",
+   "sha": "fa54b2e465deda7278504f44bd393b2c205806d3",
+   "size": 10485
+  },
+  {
+   "file": "manifest.webmanifest",
+   "sha": "cff89bf734b3442b7e0877e8474aa0f7ad0bf0cf",
+   "size": 301
+  }
+ ]
+}
