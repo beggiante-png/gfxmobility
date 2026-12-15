@@ -33,6 +33,9 @@ def foto(n,src,box,bg=(30,12,50)):
 foto('p_kit.jpg','kit.png',(0,584,1284,1987))
 SAB=['Tradicional','Açaí + Limão','Açaí + Ninho']
 add('kit','Kit Natal em Família',40,'Kit Natal','p_kit.jpg','3 garrafinhas de 300 ml por R$ 40,00. Escolha o sabor de cada uma. Entrega grátis! Pedidos até 22 de dezembro.',[grp(f'g{i}',f'Garrafinha {i}',1,1,[(x,0) for x in SAB]) for i in (1,2,3)])
+add('gar-trad','Garrafinha Tradicional',15,'Garrafinhas 300 ml','p_gar.jpg','Garrafinha de 300 ml de açaí tradicional.')
+add('gar-limao','Garrafinha Açaí + Limão',15,'Garrafinhas 300 ml','p_gar.jpg','Garrafinha de 300 ml de açaí com limão.')
+add('gar-ninho','Garrafinha Açaí + Ninho',15,'Garrafinhas 300 ml','p_gar.jpg','Garrafinha de 300 ml de açaí com leite Ninho.')
 def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').replace('í','i').replace('é','e').replace('ã','a')).strip('-')
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
