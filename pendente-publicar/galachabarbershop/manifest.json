@@ -193,9 +193,14 @@
       "size": 80739
     },
     {
+      "file": "img/ambiente.jpg",
+      "sha": "f0d0133b2c472fd88f845716a07c5eaf1df390b7",
+      "size": 222724
+    },
+    {
       "file": "index.html",
-      "sha": "05438dce576bb01b8d6a39f4a4bbbee9326f768b",
-      "size": 40367
+      "sha": "2e7db44b435ebb7465a3122618f1967d96a4aa25",
+      "size": 40784
     },
     {
       "file": "painel.html",
