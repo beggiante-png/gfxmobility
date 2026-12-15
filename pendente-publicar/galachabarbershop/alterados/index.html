@@ -293,7 +293,7 @@ function lim(){var h=pd(D.hoje);return new Date(h.getFullYear(),h.getMonth()+D.c
 function loadOcc(){var a=new Date(ym.y,ym.m,1),b=new Date(ym.y,ym.m+1,0),key=iso(a);occKey=key;
  return rpc("glc_ocupados",{p_ini:iso(a),p_fim:iso(b)}).then(function(o){if(occKey===key){occ=o;renderCal();if(dia)renderHrs()}}).catch(function(){})}
 var HD={},HB={};function loadHD(){return Promise.all([rpc("glc_horarios_dia").then(function(h){HD=h||{}}).catch(function(){}),rpc("glc_horarios_barb").then(function(h){HB=h||{}}).catch(function(){})])}
-function bok(id,dw,t,e,fa,ff){var w=HB[id+"_"+dw];if(!w)return true;if(w.folga)return false;if(w.abre&&t<mm(w.abre))return false;if(w.fecha&&e>mm(w.fecha))return false;return true}
+function bok(id,dw,t,e,fa,ff){var w=HB[id+"_"+dw];if(!w)return true;if(w.folga)return false;if(w.abre&&t<mm(w.abre))return false;if(w.fecha&&e>mm(w.fecha))return false;if(w.almoco_ini&&w.almoco_fim&&t<mm(w.almoco_fim)&&e>mm(w.almoco_ini))return false;return true}
 function slots(ds){if(!D||!nSel()||barb===undefined)return[];var c=D.config,d=pd(ds),dur=durSel();if(c.dias.indexOf(d.getDay())<0)return[];
  var H=HD[d.getDay()]||c,a=mm(H.abre),f=mm(H.fecha),li=H.almoco_ini?mm(H.almoco_ini):null,lf=H.almoco_fim?mm(H.almoco_fim):null,out=[];
  var B=barb?[barb]:D.barbeiros.map(function(x){return x.id}),busy={},blk={};B.forEach(function(id){busy[id]=[];blk[id]=[]});
