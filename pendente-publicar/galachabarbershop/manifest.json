@@ -123,9 +123,39 @@
       "size": 96272
     },
     {
+      "file": "img/b01.jpg",
+      "sha": "5c8ce0c48cfba9fc129546d839c086a0390d3e50",
+      "size": 154188
+    },
+    {
+      "file": "img/b02.jpg",
+      "sha": "9b921db3dd84b5e20beda69ec50a418806bd9764",
+      "size": 123040
+    },
+    {
+      "file": "img/b03.jpg",
+      "sha": "f68dce6f25979b39aae9ae0d010919f0ce97da6c",
+      "size": 132322
+    },
+    {
+      "file": "img/b04.jpg",
+      "sha": "c4f285f66bae17edbee85ca451cb42cb39110e64",
+      "size": 122962
+    },
+    {
+      "file": "img/b05.jpg",
+      "sha": "840c0954bd6aad7e20a6c7e3531a416702c9b116",
+      "size": 126707
+    },
+    {
+      "file": "img/b06.jpg",
+      "sha": "99f80cad1a7642f6a0e170813fbc1e07ea91a967",
+      "size": 219874
+    },
+    {
       "file": "index.html",
-      "sha": "a10ed57875e48731c1ceabe58e0a46709b053cd1",
-      "size": 37239
+      "sha": "7c5da5487e980e436e67613b005918dfaeb69a97",
+      "size": 38289
     },
     {
       "file": "painel.html",
