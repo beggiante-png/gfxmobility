@@ -129,6 +129,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
 .toast.on{opacity:1;transform:translateX(-50%)}
 .toast.e{background:#8b2a24}
 #login h1,.top h1{font-family:"Rubik Wet Paint","Bebas Neue",sans-serif!important;letter-spacing:.01em}#login h1 span,.top h1 span{color:var(--gold)!important}
+.gfg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.gft{position:relative}.gft img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;display:block}.gft button{position:absolute;top:4px;right:4px;width:30px;height:30px;border-radius:99px;border:0;background:#000c;color:#fff;font-size:15px}
 .eqp .pane:not(#p-agenda){display:none!important}.eqp #bsel,.eqp .tag.brinde,.eqp .so-dono,.eqp .tabs,.eqp #p-agenda .kpi:nth-child(n+2),.eqp .vl{display:none!important}.eqp #p-agenda .kpis{grid-template-columns:1fr}.eqrow{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:14px}</style>
 </head>
 <body>
@@ -251,6 +252,16 @@ details.card summary:after{content:" ▾";color:var(--mut)}
   </section>
 
   <!-- RESUMO -->
+  <section class="pane wrap" id="p-fotos">
+    <h2 style="font-size:30px;margin-bottom:6px">Fotos do site</h2>
+    <p class="sm" style="margin-bottom:10px">Cada galeria aparece no site com o nome e o Instagram dela. Toque no ✕ para apagar uma foto, ou em "Adicionar fotos" para enviar novas.</p>
+    <div id="galbox"></div>
+    <div class="card"><b>+ Nova galeria</b>
+      <label class="f"><span>Nome (ex.: nome do barbeiro)</span><input id="gnn" maxlength="40"></label>
+      <label class="f"><span>Instagram (opcional, sem @)</span><input id="gni" maxlength="40" autocapitalize="none"></label>
+      <button class="btn g" id="gnb" type="button" style="width:100%">Criar galeria</button><div class="msg" id="gnm"></div></div>
+  </section>
+
   <section class="pane wrap" id="p-resumo">
     <h2 style="font-size:30px;margin-bottom:12px">Faturamento</h2>
     <div class="bsel" id="rbs" aria-label="Barbeiro"></div>
@@ -280,6 +291,7 @@ details.card summary:after{content:" ▾";color:var(--mut)}
   <button role="tab" aria-selected="true" data-t="agenda"><i>📅</i>Agenda</button>
   <button role="tab" aria-selected="false" data-t="precos"><i>💲</i>Preços</button>
   <button role="tab" aria-selected="false" data-t="horarios"><i>🕘</i>Horários</button>
+  <button role="tab" aria-selected="false" data-t="fotos"><i>📸</i>Fotos</button>
   <button role="tab" aria-selected="false" data-t="resumo"><i>💰</i>Faturamento</button>
 </nav>
 <div class="toast" id="toast"></div>
@@ -312,13 +324,13 @@ $("lf").onsubmit=function(e){e.preventDefault();var b=$("lb");b.disabled=true;$(
 $("sair").onclick=function(){sb.auth.signOut().then(function(){clearInterval(poll);show(false)})};
 sb.auth.getSession().then(function(r){if(r.data.session)start();else show(false)});
 
-var PAPEL="dono",MYB=null,MYN="",PODEH=false;function papel(){return Promise.all([sb.rpc("glc_meu_papel"),sb.rpc("glc_meu_barbeiro"),sb.rpc("glc_meu_nome"),sb.rpc("glc_meu_pode_horario")]).then(function(rr){var r=rr[0];MYN=(!rr[2].error&&rr[2].data)?String(rr[2].data).trim():"";PODEH=!rr[3].error&&rr[3].data===true;MYB=(!rr[1].error&&rr[1].data)?+rr[1].data:null;PAPEL=(!r.error&&r.data==="atendente")?"atendente":"dono";document.body.classList.toggle("eqp",PAPEL==="atendente");if(PAPEL==="atendente"){document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-agenda")});["p-precos","p-horarios","p-resumo"].forEach(function(i){var e=$(i);if(e)e.innerHTML=""})}var q=$("eqcard");if(q)q.hidden=PAPEL!=="dono"})["catch"](function(){})}
+var PAPEL="dono",MYB=null,MYN="",PODEH=false;function papel(){return Promise.all([sb.rpc("glc_meu_papel"),sb.rpc("glc_meu_barbeiro"),sb.rpc("glc_meu_nome"),sb.rpc("glc_meu_pode_horario")]).then(function(rr){var r=rr[0];MYN=(!rr[2].error&&rr[2].data)?String(rr[2].data).trim():"";PODEH=!rr[3].error&&rr[3].data===true;MYB=(!rr[1].error&&rr[1].data)?+rr[1].data:null;PAPEL=(!r.error&&r.data==="atendente")?"atendente":"dono";document.body.classList.toggle("eqp",PAPEL==="atendente");if(PAPEL==="atendente"){document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-agenda")});["p-precos","p-horarios","p-resumo","p-fotos"].forEach(function(i){var e=$(i);if(e)e.innerHTML=""})}var q=$("eqcard");if(q)q.hidden=PAPEL!=="dono"})["catch"](function(){})}
 function start(){show(true);sb.auth.getUser().then(function(r){var u=r.data&&r.data.user;if(u&&$("curmail"))$("curmail").textContent=u.email})["catch"](function(){});cur=cur||hoje();papel().then(loadCfg).then(function(){loadDay();clearInterval(poll);poll=setInterval(function(){if(!document.hidden&&$("p-agenda").classList.contains("on"))loadDay(true)},30000)})}
 
 /* abas */
 $("tabs").onclick=function(e){var b=e.target.closest("button");if(!b||PAPEL==="atendente")return;[].forEach.call(this.children,function(x){x.setAttribute("aria-selected",x===b)});
  document.querySelectorAll(".pane").forEach(function(p){p.classList.toggle("on",p.id==="p-"+b.dataset.t)});scrollTo(0,0);
- if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios"){renderCfg();loadEq()}if(b.dataset.t==="resumo")loadRes()};
+ if(b.dataset.t==="agenda")loadDay();if(b.dataset.t==="precos")renderSv();if(b.dataset.t==="horarios"){renderCfg();loadEq()}if(b.dataset.t==="resumo")loadRes();if(b.dataset.t==="fotos")loadFotos()};
 
 function loadEq(){if(PAPEL!=="dono")return;var sel=$("eqbar"),pv=sel.value;sel.innerHTML=BB.filter(function(b){return b.ativo}).map(function(b){return '<option value="'+b.id+'">'+esc(b.nome)+'</option>'}).join("");if(pv)sel.value=pv;sb.rpc("glc_equipe_listar").then(function(r){var L=r.data||[];$("eqcard").hidden=!!r.error;$("eqlist").innerHTML=L.length?L.map(function(x){return '<div class="eqrow"><span><b>'+esc(x.nome||"Atendente")+'</b><br><small style="color:var(--mut)">'+esc(x.email)+'</small><br><select data-eqb="'+x.id+'" style="margin-top:4px;padding:4px 6px;font-size:13px"><option value="">Escolha o barbeiro…</option>'+BB.filter(function(b){return b.ativo}).map(function(b){return '<option value="'+b.id+'"'+(b.id===x.barbeiro_id?" selected":"")+'>Agenda do '+esc(b.nome)+'</option>'}).join("")+'</select><br><label style="display:flex;align-items:center;gap:6px;margin-top:6px;font-size:13px"><input type="checkbox" data-eqh="'+x.id+'" style="width:auto"'+(x.pode_horario?" checked":"")+'> Pode ajustar o próprio horário</label></span><button class="btn g sm2 del" data-eqd="'+x.id+'" data-n="'+esc(x.nome||x.email)+'">Remover</button></div>'}).join(""):'<p class="sm" style="margin-bottom:8px">Nenhum atendente cadastrado.</p>'})}
 $("eqlist").onchange=function(e){var h=e.target.closest("[data-eqh]");if(h){sb.rpc("glc_equipe_set_pode_horario",{p_id:h.dataset.eqh,p_pode:h.checked}).then(function(r){var bad=r.error||!r.data||!r.data.ok;if(bad)h.checked=!h.checked;toast(bad?"Erro ao salvar (rode o SQL banco_equipe5)":h.checked?"Liberado ✓":"Bloqueado",bad)});return}var s=e.target.closest("[data-eqb]");if(!s||!s.value)return;sb.rpc("glc_equipe_set_barbeiro",{p_id:s.dataset.eqb,p_barbeiro:+s.value}).then(function(r){toast(r.error||!r.data||!r.data.ok?"Erro ao salvar":"Barbeiro salvo ✓",r.error||!r.data||!r.data.ok)})};
@@ -501,6 +513,20 @@ $("neb").onclick=function(){var e=$("ne").value.trim().toLowerCase(),p=$("nep").
   msg("nem","E-mail trocado ✓ Entrando com o novo e-mail…",1);
   sb.auth.signOut().then(function(){return sb.auth.signInWithPassword({email:e,password:p})}).then(function(x){if(x&&!x.error){toast("Pronto! Agora o login é "+e);start()}else{show(false);$("le").value=e;$("lm").textContent="Entre com o novo e-mail e a mesma senha."}})})};
 
+/* fotos */
+var GAL=[],GF=[],GMK="/storage/v1/object/public/glc-fotos/";
+function loadFotos(){Promise.all([sb.from("glc_galerias").select("*").order("ordem").order("id"),sb.from("glc_fotos").select("*").order("ordem").order("id")]).then(function(r){if(r[0].error||r[1].error){$("galbox").innerHTML='<div class="card"><p class="sm">Erro ao carregar as fotos. Rode o SQL banco_galeria no Supabase.</p></div>';return}GAL=r[0].data;GF=r[1].data;renderFotos()})}
+function renderFotos(){$("galbox").innerHTML=GAL.map(function(g){var fs=GF.filter(function(x){return x.galeria_id===g.id});return '<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><div><b>'+esc(g.nome)+'</b>'+(g.instagram?'<br><small class="sm">@'+esc(g.instagram)+'</small>':"")+'</div><button class="btn g sm2 del" data-gdel="'+g.id+'" data-n="'+esc(g.nome)+'">Excluir galeria</button></div><div class="gfg">'+fs.map(function(x){return '<div class="gft"><img src="'+esc(x.url)+'" loading="lazy" alt=""><button type="button" data-fdel="'+x.id+'" aria-label="Apagar foto">✕</button></div>'}).join("")+'</div><p class="sm" style="margin-top:6px">'+fs.length+' foto'+(fs.length===1?"":"s")+'</p><label class="btn g" style="display:block;text-align:center;margin-top:6px">+ Adicionar fotos<input type="file" accept="image/*" multiple data-gup="'+g.id+'" hidden></label><div class="msg" id="gm'+g.id+'"></div></div>'}).join("")||'<div class="card"><p class="sm">Nenhuma galeria ainda.</p></div>'}
+function stPath(u){var i=u.indexOf(GMK);return i<0?null:decodeURIComponent(u.slice(i+GMK.length))}
+function resizeImg(file){return new Promise(function(ok,no){var im=new Image(),u=URL.createObjectURL(file);im.onload=function(){var m=1200,s=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(function(b){b?ok(b):no()},"image/jpeg",.85)};im.onerror=no;im.src=u})}
+$("galbox").onchange=function(e){var inp=e.target.closest("[data-gup]");if(!inp||!inp.files.length)return;var gid=+inp.dataset.gup,files=[].slice.call(inp.files),mid="gm"+gid,n=0,bad=0,mx=GF.filter(function(x){return x.galeria_id===gid}).reduce(function(a,x){return Math.max(a,x.ordem||0)},0);
+ function next(){if(!files.length){inp.value="";msg(mid,n?n+" foto"+(n>1?"s":"")+" adicionada"+(n>1?"s":"")+" ✓"+(bad?" ("+bad+" falhou)":""):"Não foi possível enviar.",n>0);loadFotos();return}
+  var f=files.shift();msg(mid,"Enviando "+(n+bad+1)+"…");
+  resizeImg(f).then(function(bl){var path=gid+"/"+Date.now()+"_"+n+bad+".jpg";return sb.storage.from("glc-fotos").upload(path,bl,{contentType:"image/jpeg"}).then(function(r){if(r.error)throw r.error;var url=sb.storage.from("glc-fotos").getPublicUrl(path).data.publicUrl;return sb.from("glc_fotos").insert({galeria_id:gid,url:url,ordem:++mx})}).then(function(r){if(r.error)throw r.error;n++})})["catch"](function(){bad++}).then(next)}
+ next()};
+$("galbox").onclick=function(e){var d=e.target.closest("[data-fdel]");if(d){if(!confirm("Apagar esta foto do site?"))return;var id=+d.dataset.fdel,ft=GF.filter(function(x){return x.id===id})[0];d.disabled=true;sb.from("glc_fotos").delete().eq("id",id).then(function(r){if(r.error){d.disabled=false;return toast("Erro ao apagar",1)}var pth=ft&&stPath(ft.url);if(pth)sb.storage.from("glc-fotos").remove([pth]);toast("Foto apagada");loadFotos()});return}
+ var g=e.target.closest("[data-gdel]");if(g){if(!confirm("Excluir a galeria "+g.dataset.n+" e TODAS as fotos dela?"))return;var gid=+g.dataset.gdel,ps=GF.filter(function(x){return x.galeria_id===gid}).map(function(x){return stPath(x.url)}).filter(Boolean);g.disabled=true;sb.from("glc_galerias").delete().eq("id",gid).then(function(r){if(r.error){g.disabled=false;return toast("Erro ao excluir",1)}if(ps.length)sb.storage.from("glc-fotos").remove(ps);toast("Galeria excluída");loadFotos()})}};
+$("gnb").onclick=function(){var nm=$("gnn").value.trim(),ig=$("gni").value.trim().replace(/^@/,"");if(!nm)return msg("gnm","Escreva o nome da galeria.");var b=this;b.disabled=true;var mx=GAL.reduce(function(a,x){return Math.max(a,x.ordem||0)},0);sb.from("glc_galerias").insert({nome:nm,instagram:ig||null,ordem:mx+1}).then(function(r){b.disabled=false;if(r.error)return msg("gnm","Erro ao criar.");$("gnn").value=$("gni").value="";msg("gnm","Galeria criada ✓ Agora toque em Adicionar fotos.",1);loadFotos()})};
 /* faturamento */
 var per="semana",rB=0;
 function renderRbs(){$("rbs").innerHTML='<button data-b="0" aria-selected="'+(rB===0)+'">Todos<small>barbearia</small></button>'+BB.map(function(b){return '<button data-b="'+b.id+'" aria-selected="'+(rB===b.id)+'">'+esc(b.nome)+'<small>só dele</small></button>'}).join("")}

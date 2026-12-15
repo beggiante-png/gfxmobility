@@ -181,6 +181,8 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
   <div class="next" id="next"></div>
 </header>
 
+<div id="galdyn"></div>
+<div id="galfb">
 <section class="wrap trab" aria-label="Trabalhos">
   <div class="th" style="flex-wrap:wrap;gap:6px 12px"><h2>Trabalhos</h2><span style="display:flex;flex-wrap:wrap;gap:4px 12px"><a href="https://www.instagram.com/galachz_barberin/" target="_blank" rel="noopener">@galachz_barberin</a></span></div>
   <div class="tr" id="tr">
@@ -234,6 +236,7 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
     <button type="button" data-f="c08" data-c=""><img src="img/c08.jpg" alt="Corte feito pelo Biel do Corte" loading="lazy"></button>
   </div>
 </section>
+</div>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">×</button><img alt=""><p></p></div>
 
 <main class="wrap" id="app">
@@ -411,7 +414,9 @@ $("okics").onclick=function(){if(!last)return;var f=function(d,t){return d.repla
 $("okmais").onclick=function(){sel={};barb=undefined;renderBb();$("okfid").hidden=true;dia=null;hora=null;$("ok").style.display="none";$("app").style.display="block";renderSv();loadOcc().then(upd);upd();$("go").disabled=false;$("go").textContent="Confirmar agendamento";scrollTo({top:0,behavior:"smooth"})};
 
 /* galeria */
-var lb=$("lb");document.querySelectorAll(".trab").forEach(function(t){t.addEventListener("click",function(e){var b=e.target.closest("[data-f]");if(!b)return;lb.querySelector("img").src="img/"+b.dataset.f+".jpg";lb.querySelector("p").textContent=b.dataset.c;lb.classList.add("on")})});
+var lb=$("lb");document.addEventListener("click",function(e){var b=e.target.closest(".trab [data-f],.trab [data-u]");if(!b)return;lb.querySelector("img").src=b.dataset.u||"img/"+b.dataset.f+".jpg";lb.querySelector("p").textContent=b.dataset.c;lb.classList.add("on")});
+function loadGal(){rpc("glc_galerias_publico").then(function(g){if(!g||!g.length)return;var h=g.filter(function(x){return x.fotos&&x.fotos.length}).map(function(x){return '<section class="wrap trab" aria-label="'+esc(x.nome)+'"><div class="th" style="flex-wrap:wrap;gap:6px 12px"><h2>'+esc(x.nome)+'</h2>'+(x.instagram?'<a href="https://www.instagram.com/'+encodeURIComponent(x.instagram)+'/" target="_blank" rel="noopener">@'+esc(x.instagram)+' →</a>':"")+'</div><div class="tr">'+x.fotos.map(function(u){return '<button type="button" data-u="'+esc(u)+'"><img src="'+esc(u)+'" alt="Corte - '+esc(x.nome)+'" loading="lazy"></button>'}).join("")+'</div></section>'}).join("");if(!h)return;$("galdyn").innerHTML=h;$("galfb").style.display="none"}).catch(function(){})}
+loadGal();
 lb.addEventListener("click",function(e){if(e.target===lb||e.target.tagName==="BUTTON")lb.classList.remove("on")});
 addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
 
