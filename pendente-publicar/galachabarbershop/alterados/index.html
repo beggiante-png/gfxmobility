@@ -182,7 +182,7 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
 </header>
 
 <section class="wrap trab" aria-label="Trabalhos">
-  <div class="th" style="flex-wrap:wrap;gap:6px 12px"><h2>Trabalhos</h2><span style="display:flex;flex-wrap:wrap;gap:4px 12px"><a href="https://www.instagram.com/galachz_barberin/" target="_blank" rel="noopener">@galachz_barberin</a><a href="https://www.instagram.com/alemaoducortte/" target="_blank" rel="noopener">@alemaoducortte</a><a href="https://www.instagram.com/galacha_barbershop.01/" target="_blank" rel="noopener">@galacha_barbershop.01</a></span></div>
+  <div class="th" style="flex-wrap:wrap;gap:6px 12px"><h2>Trabalhos</h2><span style="display:flex;flex-wrap:wrap;gap:4px 12px"><a href="https://www.instagram.com/galachz_barberin/" target="_blank" rel="noopener">@galachz_barberin</a><a href="https://www.instagram.com/galacha_barbershop.01/" target="_blank" rel="noopener">@galacha_barbershop.01</a></span></div>
   <div class="tr" id="tr">
     <button type="button" data-f="g01" data-c=""><img src="img/g01.jpg" alt="Corte feito na Galacha Barbershop" loading="lazy"></button>
     <button type="button" data-f="g02" data-c=""><img src="img/g02.jpg" alt="Corte feito na Galacha Barbershop" loading="lazy"></button>
@@ -195,6 +195,20 @@ footer{text-align:center;color:#7b7068;font-size:12px;padding:30px 18px 10px}
     <button type="button" data-f="g09" data-c=""><img src="img/g09.jpg" alt="Corte feito na Galacha Barbershop" loading="lazy"></button>
   </div>
   <p class="sw-hint">Arraste para o lado para ver mais →</p>
+</section>
+<section class="wrap trab" aria-label="Trabalhos do Alemão do Corte">
+  <div class="th" style="flex-wrap:wrap;gap:6px 12px"><h2>Alemão do Corte</h2><a href="https://www.instagram.com/alemaoducortte/" target="_blank" rel="noopener">@alemaoducortte →</a></div>
+  <div class="tr">
+    <button type="button" data-f="a01" data-c=""><img src="img/a01.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a02" data-c=""><img src="img/a02.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a03" data-c=""><img src="img/a03.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a04" data-c=""><img src="img/a04.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a05" data-c=""><img src="img/a05.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a06" data-c=""><img src="img/a06.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a07" data-c=""><img src="img/a07.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a08" data-c=""><img src="img/a08.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+    <button type="button" data-f="a09" data-c=""><img src="img/a09.jpg" alt="Corte feito pelo Alemão do Corte" loading="lazy"></button>
+  </div>
 </section>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada"><button type="button" aria-label="Fechar">×</button><img alt=""><p></p></div>
 
@@ -373,7 +387,7 @@ $("okics").onclick=function(){if(!last)return;var f=function(d,t){return d.repla
 $("okmais").onclick=function(){sel={};barb=undefined;renderBb();$("okfid").hidden=true;dia=null;hora=null;$("ok").style.display="none";$("app").style.display="block";renderSv();loadOcc().then(upd);upd();$("go").disabled=false;$("go").textContent="Confirmar agendamento";scrollTo({top:0,behavior:"smooth"})};
 
 /* galeria */
-var lb=$("lb");document.querySelector(".trab").addEventListener("click",function(e){var b=e.target.closest("[data-f]");if(!b)return;lb.querySelector("img").src="img/"+b.dataset.f+".jpg";lb.querySelector("p").textContent=b.dataset.c;lb.classList.add("on")});
+var lb=$("lb");document.querySelectorAll(".trab").forEach(function(t){t.addEventListener("click",function(e){var b=e.target.closest("[data-f]");if(!b)return;lb.querySelector("img").src="img/"+b.dataset.f+".jpg";lb.querySelector("p").textContent=b.dataset.c;lb.classList.add("on")})});
 lb.addEventListener("click",function(e){if(e.target===lb||e.target.tagName==="BUTTON")lb.classList.remove("on")});
 addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
 
