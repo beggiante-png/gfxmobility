@@ -59,8 +59,8 @@
     },
     {
       "file": ".vercel/output/static/index.html",
-      "sha": "050a8fc0f5ce687b8122813ce1e19ab6d797830c",
-      "size": 169697
+      "sha": "1d71f4bfce87e888c46b9e09297739373cd7be25",
+      "size": 169873
     },
     {
       "file": ".vercel/output/static/manifest.webmanifest",
@@ -84,8 +84,13 @@
     },
     {
       "file": ".vercel/output/static/sw.js",
-      "sha": "f855ccdded37b24736ed9bfc02dbab7b8ad74f87",
+      "sha": "c9f20a41a535c4043c9c8b2c1b4e118f171ce09f",
       "size": 1042
+    },
+    {
+      "file": ".vercel/output/static/fotos/t_natal6.jpg",
+      "sha": "53f9732288a007e571f6a7c504e189fae33b78f2",
+      "size": 234542
     }
   ]
 }
