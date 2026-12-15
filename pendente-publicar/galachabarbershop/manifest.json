@@ -153,9 +153,49 @@
       "size": 219874
     },
     {
+      "file": "img/c01.jpg",
+      "sha": "11bb60d1da500797cbbb6769beb9c6716846b95f",
+      "size": 68175
+    },
+    {
+      "file": "img/c02.jpg",
+      "sha": "88d5ea5e798e7581e0cb16a99d440360d0dac17d",
+      "size": 93695
+    },
+    {
+      "file": "img/c03.jpg",
+      "sha": "8dfef210d00d57a50a2beb5705b8f00de0475dd8",
+      "size": 101444
+    },
+    {
+      "file": "img/c04.jpg",
+      "sha": "e248d02fa46bb91bad4abd522eadc9bb24bc7c9e",
+      "size": 98473
+    },
+    {
+      "file": "img/c05.jpg",
+      "sha": "d3604f156eb639c09a19b11a51f49cce852ab57c",
+      "size": 174679
+    },
+    {
+      "file": "img/c06.jpg",
+      "sha": "3e6443470c349d947883ccb335fd44a4bdfa75f3",
+      "size": 104597
+    },
+    {
+      "file": "img/c07.jpg",
+      "sha": "08c1ab11f2288c7c40eade8efdf15a8dd1ed2fc4",
+      "size": 39191
+    },
+    {
+      "file": "img/c08.jpg",
+      "sha": "2bb1208a21d6eae338db9ef4bd13bbe0ac8c3ff4",
+      "size": 80739
+    },
+    {
       "file": "index.html",
-      "sha": "7c5da5487e980e436e67613b005918dfaeb69a97",
-      "size": 38289
+      "sha": "fb58344ef2af91d7ac6630e781757487cd154019",
+      "size": 39555
     },
     {
       "file": "painel.html",
