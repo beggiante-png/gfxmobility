@@ -38,9 +38,14 @@
    "size": 64014
   },
   {
+   "file": "img/milho.jpg",
+   "sha": "ab768d3efa300444d976ba1f4867897630bae9db",
+   "size": 66253
+  },
+  {
    "file": "index.html",
-   "sha": "dcf11343834be9405a84772b039d29058c7f6f12",
-   "size": 11412
+   "sha": "0be21f6496ba20f9720af0a48d55a99fba870c08",
+   "size": 12099
   },
   {
    "file": "manifest.webmanifest",
