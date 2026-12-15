@@ -324,7 +324,7 @@ function loadCfg(){return Promise.all([sb.from("glc_barb_horarios").select("*"),
  if(!BB.length)return sb.rpc("glc_publico").then(function(p){var l=(p&&p.data&&p.data.barbeiros)||[];BB=l.map(function(b,i){return{id:b.id,nome:b.nome,ativo:true,ordem:i+1,comissao:60}});if(!BB.length)toast("Lista de barbeiros vazia. Entre de novo.",1);finishCfg()});
  finishCfg()}).catch(function(){toast("Erro ao carregar. Atualize a página.",1)})}
 function finishCfg(){
- if(PAPEL==="atendente"&&MYB){BAR=MYB;$("hello").textContent="Olá, "+(MYN||bnm(MYB))+" 👋";$("hello").hidden=false}if(PAPEL==="atendente"&&!MYB)toast("Peça ao dono para escolher a sua agenda.",1);var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
+ if(PAPEL==="atendente"&&MYB){BAR=MYB;$("hello").textContent="Olá, "+bnm(MYB)+" 👋";$("hello").hidden=false}if(PAPEL==="atendente"&&!MYB)toast("Peça ao dono para escolher a sua agenda.",1);var keep;try{keep=+localStorage.getItem("glc_pb")}catch(e){}var act=BB.filter(function(b){return b.ativo});
  if(!(PAPEL==="atendente"&&MYB)&&(!BAR||!act.some(function(b){return b.id===BAR})))BAR=(act.filter(function(b){return b.id===keep})[0]||act[0]||BB[0]||{}).id;renderBsel();renderEnc()}
 function bnm(id){var b=BB.filter(function(x){return x.id===id})[0];return b?b.nome:""}
 function renderBsel(){$("bsel").innerHTML=BB.filter(function(b){return b.ativo}).map(function(b){return '<button role="tab" data-b="'+b.id+'" aria-selected="'+(b.id===BAR)+'">'+esc(b.nome)+'<small>clientes do '+esc(b.nome)+'</small></button>'}).join("");$("bsel").style.display=BB.filter(function(b){return b.ativo}).length<2?"none":"";
