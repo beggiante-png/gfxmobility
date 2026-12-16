@@ -18,6 +18,11 @@
    "size": 5309
   },
   {
+   "file": "img/l/acaiblack.jpg",
+   "sha": "96e40ea0160e5e7c9a16dbe44e7a73e8b2d53b16",
+   "size": 6305
+  },
+  {
    "file": "img/l/acaibobagem.jpg",
    "sha": "cc2f7474dfee9e9424e2138b177105d20defb5e6",
    "size": 6564
@@ -163,6 +168,16 @@
    "size": 5749
   },
   {
+   "file": "img/l/demanda.jpg",
+   "sha": "98a4e043bc91ba51376ec6262c2eec57c2d2ea04",
+   "size": 7134
+  },
+  {
+   "file": "img/l/dualdrone.jpg",
+   "sha": "afec360f16a6ff1178be33a55de8dd1d6ba686c7",
+   "size": 4571
+  },
+  {
    "file": "img/l/freshacai.jpg",
    "sha": "9efb96e6c8a88eb07d5dc844aba415d3289ed015",
    "size": 5429
@@ -228,14 +243,19 @@
    "size": 4819
   },
   {
+   "file": "img/l/sheikdapraia.jpg",
+   "sha": "ae158849b3a88eab54aa27b077b5e75e4a769ad4",
+   "size": 6566
+  },
+  {
    "file": "img/l/summersacai.jpg",
    "sha": "aedcc6f2bec290094e6eb279806d64c7b921b904",
    "size": 5990
   },
   {
    "file": "index.html",
-   "sha": "d3943cbaffa128109f1215f1bc203d0a66c22415",
-   "size": 29314
+   "sha": "69cc9152d2d636ee6e81a12b2fd66be5bcecd102",
+   "size": 37719
   },
   {
    "file": "manifest.webmanifest",

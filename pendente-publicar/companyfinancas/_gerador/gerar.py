@@ -37,6 +37,30 @@ sites.sort(key=lambda x:x['n'].lower())
 t=open(H+'/template.html',encoding='utf8').read()
 t=t.replace('/*SITES*/[]/*FIM*/',json.dumps(sites,ensure_ascii=False))
 open(OUT+'index.html','w',encoding='utf8').write(t)
+# SQL dos contatos (Administration)
+CONH={'sheikdapraia':('47 99741-8463','sheik.dapraia'),'demanda':('75 99230-0098','de.manda26'),'acaidotubarao':('69 99390-6216','acaidotubarao01'),'dualdrone':('','dualdrones')}
+def q(x):return "'"+str(x).replace("'","''")+"'"
+rows=[]
+for s in sites:
+    w,i=CONH.get(s['k'],('',''));rows.append("(%s,%s,%s,%s)"%(q(s['k']),q(s['n']),q(w) if w else 'null',q(i) if i else 'null'))
+open(R+'companyfinancas/banco_contatos.sql','w',encoding='utf8').write('''-- Company Transformation · Finanças: aba Administration (contatos dos clientes). Só o dono acessa.
+create table if not exists public.ctf_contatos (
+  id bigserial primary key,
+  site text unique,
+  nome text not null,
+  wa text, ig text, cd text, pn text,
+  status text not null default 'pendente' check (status in ('pendente','contatado','aguardando','fechado')),
+  obs text,
+  upd timestamptz not null default now()
+);
+alter table public.ctf_contatos enable row level security;
+drop policy if exists ctf_all on public.ctf_contatos;
+create policy ctf_all on public.ctf_contatos for all to authenticated using (public.ctf_is_admin()) with check (public.ctf_is_admin());
+revoke all on public.ctf_contatos from anon;
+insert into public.ctf_contatos (site,nome,wa,ig) values
+'''+',\n'.join(rows)+'''
+on conflict (site) do nothing;
+''')
 # ícone
 def icon(s):
     im=Image.new('RGB',(s,s),(10,11,15));d=ImageDraw.Draw(im);d.rounded_rectangle((s*.08,s*.08,s*.92,s*.92),s*.2,outline=(217,189,133),width=max(3,s//40))
