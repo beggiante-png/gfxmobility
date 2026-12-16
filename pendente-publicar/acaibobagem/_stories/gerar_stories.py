@@ -9,7 +9,7 @@ def fnt(n,s):return ImageFont.truetype(FD+n,s)
 BLK='InterDisplay-Black.otf';BLKI='InterDisplay-BlackItalic.otf';XB='Inter-ExtraBold.otf';BD='Inter-Bold.otf';MD='Inter-Medium.otf'
 ROXO=(59,15,107);ROXO2=(106,27,154);ROSA=(236,72,153);LAR=(255,153,0);AM=(255,214,64);BR=(255,255,255);CRE=(255,246,226)
 WA='(28) 99943-8743';IG='@acai.combobagem2026'
-def ld(n,mode='RGB'):return Image.open(F+n).convert(mode)
+def ld(n,mode='RGB'):return Image.open((H+'/fontes/'+n.replace('p_g300','g300').replace('p_g500','g500').replace('p_trufado','trufado')) if n in('p_g300.jpg','p_g500.jpg','p_trufado.jpg') else F+n).convert(mode)
 def grad(c1,c2,w=W,h=Hh):
     g=Image.new('RGB',(1,h));
     for y in range(h):
@@ -52,9 +52,9 @@ def footer(im,y=1700,dark=False):
     txt(d,(W/2,y+62),'Cachoeiro de Itapemirim · '+IG,fnt(MD,34),c,'mm')
 def save(im,n):im.convert('RGB').save(OUT+n,quality=94,optimize=True);print(n)
 def cta(im,y,s='PEÇA PELO LINK DA BIO'):return pill(im,W//2,y,s,fnt(BLK,48),AM,ROXO)
-T=ld('t_topo3.jpg')
+T=ld('p_g500.jpg')
 # 1 CAPA
-bg=cover(T,W,Hh,.52,.5).filter(ImageFilter.GaussianBlur(3)).convert('RGBA')
+bg=cover(T,W,Hh,.5,.55).filter(ImageFilter.GaussianBlur(2)).convert('RGBA')
 ov=grad((40,8,80),(106,27,154));ov.putalpha(0);ov=ov.convert('RGBA');ov.putalpha(Image.new('L',(W,Hh),125));bg.alpha_composite(ov)
 im=bg;conf(im,3,60);d=ImageDraw.Draw(im)
 logo(im,W//2,430,560)
@@ -66,9 +66,9 @@ cta(im,1330);footer(im,1640);save(im,'story-1-capa.jpg')
 im=grad(ROXO2,ROXO).convert('RGBA');conf(im,5);d=ImageDraw.Draw(im)
 logo(im,W//2,190,230)
 txt(d,(W/2,400),'AÇAÍ NA',fnt(BLK,120),BR,'mm',5,ROXO);txt(d,(W/2,520),'GARRAFA',fnt(BLK,150),AM,'mm',6,ROXO)
-for k,(fn,nm,pr) in enumerate([('p_g300.jpg','300 ml','15'),('p_g500.jpg','500 ml','20')]):
+for k,(fn,nm,pr,cr) in enumerate([('p_g300.jpg','300 ml','15',(.62,.5)),('p_g500.jpg','500 ml','20',(.5,.5))]):
     x0=70+k*500;box=(x0,640,x0+440,1480);card(im,box,60,CRE+(255,))
-    b=ld(fn).crop((196,20,507,690)).resize((298,640),Image.LANCZOS);im.alpha_composite(rcrop(b,36),(x0+71,670))
+    b=cover(ld(fn),400,640,cr[0],cr[1]);im.alpha_composite(rcrop(b,36),(x0+20,660))
     d=ImageDraw.Draw(im);txt(d,(x0+220,1342),nm,fnt(XB,50),ROXO,'mm')
     pb=(x0+60,1385,x0+380,1465);d.rounded_rectangle(pb,40,fill=LAR);txt(d,(x0+220,1425),'R$ '+pr+',00',fnt(BLK,56),BR,'mm')
 txt(d,(W/2,1560),'Escolha o seu tamanho',fnt(BD,46),BR,'mm')
@@ -77,14 +77,14 @@ cta(im,1620,'PEÇA PELO LINK DA BIO');save(im,'story-2-garrafas.jpg')
 im=grad((255,196,60),(255,120,30)).convert('RGBA');conf(im,8,60,(ROXO,ROSA,BR,ROXO2));d=ImageDraw.Draw(im)
 txt(d,(W/2,150),'NOVIDADE NO CARDÁPIO',fnt(XB,44),ROXO,'mm')
 txt(d,(W/2,290),'AÇAÍ',fnt(BLK,160),ROXO,'mm');txt(d,(W/2,440),'TRUFADO',fnt(BLK,160),ROXO,'mm',0)
-cp=ld('p_trufado.jpg').resize((620,620),Image.LANCZOS);shadow(im,(230,540,850,1160),310,18,30,120);im.alpha_composite(circ(cp,620),(230,540))
+cp=ld('p_trufado.jpg').crop((100,270,860,1030)).resize((620,620),Image.LANCZOS);shadow(im,(230,540,850,1160),310,18,30,120);im.alpha_composite(circ(cp,620),(230,540))
 sx,sy=870,760;d=ImageDraw.Draw(im);d.ellipse((sx-130,sy-130,sx+130,sy+130),fill=ROXO,outline=AM,width=8);txt(d,(sx,sy-46),'400 ml',fnt(BLK,44),AM,'mm');txt(d,(sx,sy+16),'R$30',fnt(BLK,76),BR,'mm')
 txt(d,(W/2,1230),'Recheio lateral, no meio e em cima',fnt(XB,44),ROXO,'mm')
 for i,(nm,c) in enumerate([('Morango',ROSA),('Maracujá',(240,170,0)),('Nutella',(110,60,30)),('Ninho',(120,120,200))]):
     x=140+(i%2)*420;y=1310+(i//2)*130;box=(x,y,x+360,y+100);shadow(im,box,50,8,14,80);d=ImageDraw.Draw(im);d.rounded_rectangle(box,50,fill=BR);d.ellipse((x+22,y+22,x+78,y+78),fill=c);txt(d,(x+105,y+50),nm,fnt(XB,42),ROXO,'lm')
 cta(im,1610);txt(ImageDraw.Draw(im),(W/2,1790),'Delivery todos os dias · 13h às 23h',fnt(XB,38),ROXO,'mm');save(im,'story-3-trufado.jpg')
 # 4 FOTO
-im=cover(T,W,Hh,.5,.5).convert('RGBA');g=Image.new('L',(W,Hh),0);gd=ImageDraw.Draw(g)
+im=cover(T,W,Hh,.5,.62).filter(ImageFilter.UnsharpMask(2,80,2)).convert('RGBA');g=Image.new('L',(W,Hh),0);gd=ImageDraw.Draw(g)
 for y in range(Hh):
     a=0
     if y<520:a=int(200*(1-y/520))
@@ -97,7 +97,7 @@ txt(d,(W/2,1850),IG,fnt(XB,42),BR,'mm');save(im,'story-4-foto.jpg')
 # 5 CARDAPIO
 im=grad(ROXO,(30,5,60)).convert('RGBA');conf(im,11,50);d=ImageDraw.Draw(im)
 txt(d,(W/2,150),'NOSSO',fnt(XB,56),AM,'mm');txt(d,(W/2,265),'CARDÁPIO',fnt(BLK,150),BR,'mm',5,ROXO2)
-itens=[('p_g300.jpg','Açaí na garrafa','300 ml','R$ 15,00',(196,130,507,441)),('p_g500.jpg','Açaí na garrafa','500 ml','R$ 20,00',(196,130,507,441)),('p_trufado.jpg','Açaí trufado','400 ml · recheado','R$ 30,00',(0,0,700,700))]
+itens=[('p_g300.jpg','Açaí na garrafa','300 ml','R$ 15,00',(405,0,1075,670)),('p_g500.jpg','Açaí na garrafa','500 ml','R$ 20,00',(60,200,860,1000)),('p_trufado.jpg','Açaí trufado','400 ml · recheado','R$ 30,00',(100,270,860,1030))]
 for i,(fn,nm,sub,pr,bx) in enumerate(itens):
     y=420+i*390;box=(60,y,1020,y+350);card(im,box,60,CRE+(255,));ph=ld(fn).crop(bx);ph=ph.resize((300,int(300*ph.height/ph.width)),Image.LANCZOS) if ph.width<ph.height else ph.resize((300,300),Image.LANCZOS)
     ph=cover(ld(fn).crop(bx),290,290);im.alpha_composite(rcrop(ph,40),(90,y+30));d=ImageDraw.Draw(im)
