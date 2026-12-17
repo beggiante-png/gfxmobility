@@ -1,101 +1,101 @@
 {
-"name": "acaifrost",
-"project": null,
-"files": [
-{
-"file": ".vercel/output/config.json",
-"sha": "1081c780b93024b83f5e3eb11801b646af116181",
-"size": 326
-},
-{
-"file": ".vercel/output/static/adm/index.html",
-"sha": "1c37fdb163b947e6436eb82c030415fdadd76cf5",
-"size": 346
-},
-{
-"file": ".vercel/output/static/admin/index.html",
-"sha": "1c37fdb163b947e6436eb82c030415fdadd76cf5",
-"size": 346
-},
-{
-"file": ".vercel/output/static/fotos/acai.jpg",
-"sha": "2f956c895d363423a0c62f549e780747a81353ed",
-"size": 102605
-},
-{
-"file": ".vercel/output/static/fotos/acai_berries.jpg",
-"sha": "bb3ca723ee62557db83151e9e4c0317efb2e3806",
-"size": 95387
-},
-{
-"file": ".vercel/output/static/fotos/atend.jpg",
-"sha": "d1de78de00ab7ee377ffd599dd783a17f52a518a",
-"size": 134051
-},
-{
-"file": ".vercel/output/static/fotos/hero.jpg",
-"sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
-"size": 267317
-},
-{
-"file": ".vercel/output/static/fotos/logo.png",
-"sha": "2c32b653234aa8fabe4d768620e480ac75b4162a",
-"size": 307443
-},
-{
-"file": ".vercel/output/static/fotos/p_n300.jpg",
-"sha": "5806369ebcf0da218ceac9a91714ea7a7142b504",
-"size": 62994
-},
-{
-"file": ".vercel/output/static/fotos/p_n500.jpg",
-"sha": "740ed3c6c733ba7141ba0a2754278f17e1d70aad",
-"size": 64959
-},
-{
-"file": ".vercel/output/static/fotos/p_nut300.jpg",
-"sha": "77491916aad115266f4e2aa8f4f03f0ea26f5eed",
-"size": 63457
-},
-{
-"file": ".vercel/output/static/fotos/p_nut500.jpg",
-"sha": "b3c1a58175429edfa758aa48d82e1971c9bc6d0b",
-"size": 66139
-},
-{
-"file": ".vercel/output/static/fotos/t_about.jpg",
-"sha": "3aa095aa302d8484623a90f625dbc91e0f422671",
-"size": 126147
-},
-{
-"file": ".vercel/output/static/icone-192.png",
-"sha": "ee0112c00e1a26a9cc6a6d00d377cfd7a6e2dac1",
-"size": 63527
-},
-{
-"file": ".vercel/output/static/icone-512.png",
-"sha": "2c32b653234aa8fabe4d768620e480ac75b4162a",
-"size": 307443
-},
-{
-"file": ".vercel/output/static/index.html",
-"sha": "4dbd84eaf41854efa63e353c04a6c44b7a7d2b01",
-"size": 166205
-},
-{
-"file": ".vercel/output/static/manifest.webmanifest",
-"sha": "3ad1bd71194adc1f6f0f88152d74d5238c1457f5",
-"size": 642
-},
-{
-"file": ".vercel/output/static/painel.html",
-"sha": "a2c96031f3fe92483c562b0c6e8d5218d6efc610",
-"size": 145051
-},
-{
-"file": ".vercel/output/static/sw.js",
-"sha": "957e766d17a584748ff6796998d6b1f50a2e145c",
-"size": 1041
-}
-]
+ "name": "acaifrost",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "1c37fdb163b947e6436eb82c030415fdadd76cf5",
+   "size": 346
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "1c37fdb163b947e6436eb82c030415fdadd76cf5",
+   "size": 346
+  },
+  {
+   "file": ".vercel/output/static/fotos/acai.jpg",
+   "sha": "2f956c895d363423a0c62f549e780747a81353ed",
+   "size": 102605
+  },
+  {
+   "file": ".vercel/output/static/fotos/acai_berries.jpg",
+   "sha": "bb3ca723ee62557db83151e9e4c0317efb2e3806",
+   "size": 95387
+  },
+  {
+   "file": ".vercel/output/static/fotos/atend.jpg",
+   "sha": "d1de78de00ab7ee377ffd599dd783a17f52a518a",
+   "size": 134051
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "2c32b653234aa8fabe4d768620e480ac75b4162a",
+   "size": 307443
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_n300.jpg",
+   "sha": "5806369ebcf0da218ceac9a91714ea7a7142b504",
+   "size": 62994
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_n500.jpg",
+   "sha": "740ed3c6c733ba7141ba0a2754278f17e1d70aad",
+   "size": 64959
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nut300.jpg",
+   "sha": "77491916aad115266f4e2aa8f4f03f0ea26f5eed",
+   "size": 63457
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nut500.jpg",
+   "sha": "b3c1a58175429edfa758aa48d82e1971c9bc6d0b",
+   "size": 66139
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "3aa095aa302d8484623a90f625dbc91e0f422671",
+   "size": 126147
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "ee0112c00e1a26a9cc6a6d00d377cfd7a6e2dac1",
+   "size": 63527
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "2c32b653234aa8fabe4d768620e480ac75b4162a",
+   "size": 307443
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "4dbd84eaf41854efa63e353c04a6c44b7a7d2b01",
+   "size": 166205
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "3ad1bd71194adc1f6f0f88152d74d5238c1457f5",
+   "size": 642
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "6e9f51a8c4231bd546431247097339eebcf47140",
+   "size": 154016
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "957e766d17a584748ff6796998d6b1f50a2e145c",
+   "size": 1041
+  }
+ ]
 }

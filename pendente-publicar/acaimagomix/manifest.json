@@ -1,116 +1,116 @@
 {
-  "name": "acaimagomix",
-  "project": null,
-  "files": [
-    {
-      "file": ".vercel/output/config.json",
-      "sha": "1081c780b93024b83f5e3eb11801b646af116181",
-      "size": 326
-    },
-    {
-      "file": ".vercel/output/static/adm/index.html",
-      "sha": "4cfd9b1aaba3aa8c66759f8f40fc80d79268b4cb",
-      "size": 348
-    },
-    {
-      "file": ".vercel/output/static/admin/index.html",
-      "sha": "4cfd9b1aaba3aa8c66759f8f40fc80d79268b4cb",
-      "size": 348
-    },
-    {
-      "file": ".vercel/output/static/fotos/hero.jpg",
-      "sha": "c08ad5c8477aaf76b85a52faf430557253c5f549",
-      "size": 136254
-    },
-    {
-      "file": ".vercel/output/static/fotos/logo.png",
-      "sha": "7f382402a500618ace3bb6db01acafd8671c435c",
-      "size": 387365
-    },
-    {
-      "file": ".vercel/output/static/fotos/p0.jpg",
-      "sha": "7091c8b99a6c848a3b337ec4be1ba467b6276a2b",
-      "size": 58173
-    },
-    {
-      "file": ".vercel/output/static/fotos/p1.jpg",
-      "sha": "ad86c5545e72775ae82429be9579fe8fe3f6ac13",
-      "size": 56297
-    },
-    {
-      "file": ".vercel/output/static/fotos/p2.jpg",
-      "sha": "804c7be0ea4d9d3fb8ba7d21de237cad4e55fc88",
-      "size": 54280
-    },
-    {
-      "file": ".vercel/output/static/fotos/p3.jpg",
-      "sha": "75a0629e8122a8b0f74bda4d91d9fa74e586dc66",
-      "size": 57396
-    },
-    {
-      "file": ".vercel/output/static/fotos/p4.jpg",
-      "sha": "11ec372fb80541f9570af5183c9b4d87fa2c124f",
-      "size": 59695
-    },
-    {
-      "file": ".vercel/output/static/fotos/p_gar.jpg",
-      "sha": "970f019b7b2d152310186fe67b7ff3385cab9bd5",
-      "size": 80677
-    },
-    {
-      "file": ".vercel/output/static/fotos/sobre.jpg",
-      "sha": "4f65dfda337c6dfc62debb4a0c58a47719e1a133",
-      "size": 116547
-    },
-    {
-      "file": ".vercel/output/static/icone-192.png",
-      "sha": "4f130a4a254cf50fe9d814f3d9c9fa2d8565c902",
-      "size": 54248
-    },
-    {
-      "file": ".vercel/output/static/icone-512.png",
-      "sha": "d8712335b26ae52bcccf58cdf79abcea4af22973",
-      "size": 299549
-    },
-    {
-      "file": ".vercel/output/static/icone-maskable-512.png",
-      "sha": "f055b32ac2529261770ab176d9245a817fa18241",
-      "size": 184619
-    },
-    {
-      "file": ".vercel/output/static/index.html",
-      "sha": "55e66d8ab2c1930836a5c695217bcac005124352",
-      "size": 170588
-    },
-    {
-      "file": ".vercel/output/static/manifest.webmanifest",
-      "sha": "1aea7ff3a7f940799235e90423bbea4139e0e68c",
-      "size": 683
-    },
-    {
-      "file": ".vercel/output/static/painel-sw.js",
-      "sha": "fc93cf5c101235b8a25f82bfb2019b3ea43ef677",
-      "size": 1201
-    },
-    {
-      "file": ".vercel/output/static/painel.html",
-      "sha": "5218616be3719c9225f29c43b955f6df403c74b7",
-      "size": 185686
-    },
-    {
-      "file": ".vercel/output/static/painel.webmanifest",
-      "sha": "ec0dc250afdc627a06df77f051d0b143e28eab74",
-      "size": 736
-    },
-    {
-      "file": ".vercel/output/static/sw.js",
-      "sha": "7600c86ba9a0b146ec8d771b14e10ad58afa07ec",
-      "size": 1042
-    },
-    {
-      "file": ".vercel/output/static/fotos/t_natal5.jpg",
-      "sha": "a4cc1017cdaf1e23bc3c6079871941d8d1bc0579",
-      "size": 261893
-    }
-  ]
+ "name": "acaimagomix",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "4cfd9b1aaba3aa8c66759f8f40fc80d79268b4cb",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "4cfd9b1aaba3aa8c66759f8f40fc80d79268b4cb",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "c08ad5c8477aaf76b85a52faf430557253c5f549",
+   "size": 136254
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "7f382402a500618ace3bb6db01acafd8671c435c",
+   "size": 387365
+  },
+  {
+   "file": ".vercel/output/static/fotos/p0.jpg",
+   "sha": "7091c8b99a6c848a3b337ec4be1ba467b6276a2b",
+   "size": 58173
+  },
+  {
+   "file": ".vercel/output/static/fotos/p1.jpg",
+   "sha": "ad86c5545e72775ae82429be9579fe8fe3f6ac13",
+   "size": 56297
+  },
+  {
+   "file": ".vercel/output/static/fotos/p2.jpg",
+   "sha": "804c7be0ea4d9d3fb8ba7d21de237cad4e55fc88",
+   "size": 54280
+  },
+  {
+   "file": ".vercel/output/static/fotos/p3.jpg",
+   "sha": "75a0629e8122a8b0f74bda4d91d9fa74e586dc66",
+   "size": 57396
+  },
+  {
+   "file": ".vercel/output/static/fotos/p4.jpg",
+   "sha": "11ec372fb80541f9570af5183c9b4d87fa2c124f",
+   "size": 59695
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar.jpg",
+   "sha": "970f019b7b2d152310186fe67b7ff3385cab9bd5",
+   "size": 80677
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "4f65dfda337c6dfc62debb4a0c58a47719e1a133",
+   "size": 116547
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "4f130a4a254cf50fe9d814f3d9c9fa2d8565c902",
+   "size": 54248
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "d8712335b26ae52bcccf58cdf79abcea4af22973",
+   "size": 299549
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "f055b32ac2529261770ab176d9245a817fa18241",
+   "size": 184619
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "55e66d8ab2c1930836a5c695217bcac005124352",
+   "size": 170588
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "1aea7ff3a7f940799235e90423bbea4139e0e68c",
+   "size": 683
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "fc93cf5c101235b8a25f82bfb2019b3ea43ef677",
+   "size": 1201
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "4cabb9fb865b3e9f674947e93ec03a09180b38e8",
+   "size": 194651
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "ec0dc250afdc627a06df77f051d0b143e28eab74",
+   "size": 736
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "7600c86ba9a0b146ec8d771b14e10ad58afa07ec",
+   "size": 1042
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_natal5.jpg",
+   "sha": "a4cc1017cdaf1e23bc3c6079871941d8d1bc0579",
+   "size": 261893
+  }
+ ]
 }
