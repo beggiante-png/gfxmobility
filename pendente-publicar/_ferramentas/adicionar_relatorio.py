@@ -14,6 +14,7 @@ MOD=mad[a:b]
 old="""h+='<div class="rl-g"><section class="rl-c"><h3>🍕 Sabores mais pedidos</h3><p class="rl-s">Conta cada sabor, inclusive nas pizzas divididas</p>'+bars(R.sab,null,10)+'</section>';"""
 new="""h+='<div class="rl-g">'+(Object.keys(R.sab).length?'<section class="rl-c"><h3>🍕 Sabores mais pedidos</h3><p class="rl-s">Conta cada sabor, inclusive nas pizzas divididas</p>'+bars(R.sab,null,10)+'</section>':'');"""
 assert old in MOD;MOD=MOD.replace(old,new)
+MOD=MOD.replace('.rl-b{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}.rl-l{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}','.rl-b{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) auto;gap:8px;align-items:center;font-size:13px}.rl-l{white-space:normal;overflow-wrap:anywhere;line-height:1.25}')
 def jeanne_live():
     def api(u):return json.loads(subprocess.run(['curl','-sS','https://api.vercel.com'+u],capture_output=True,text=True).stdout)
     p=api('/v9/projects/acai-da-jeanne');dpl=p['targets']['production']['id'];t=api('/v6/deployments/%s/files'%dpl)
