@@ -88,6 +88,11 @@
    "size": 207581
   },
   {
+   "file": ".vercel/output/static/fotos/p_cz_amora.jpg",
+   "sha": "f673da062db8009f09fccfedfcb2576a433db206",
+   "size": 151492
+  },
+  {
    "file": ".vercel/output/static/fotos/p_cz_avela.jpg",
    "sha": "cbffb182570e299e1b4e9df395e9fc2716203d8d",
    "size": 200870
@@ -264,8 +269,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "c31b3c780b73d3735260ae8c3a58c18b62210874",
-   "size": 250319
+   "sha": "f4fa7f5f4bf770cb32a659566bc9b9b375e8291d",
+   "size": 251697
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -289,7 +294,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "b9f34aacd39efaf71ee7c553e4f8fe6e4330de4b",
+   "sha": "cd4e08641d34a20c524f0e8a0c0fbda9ac152165",
    "size": 1042
   }
  ]
