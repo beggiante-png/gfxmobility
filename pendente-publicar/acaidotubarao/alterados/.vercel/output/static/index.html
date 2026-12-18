@@ -208,6 +208,8 @@ function chips(prods){var bar=document.querySelector(".bt-chips");if(!bar)return
   if(!has){var all=bar.querySelector('[data-filter="all"]');if(!all)return;var b=all.cloneNode(false);b.setAttribute("data-filter",slug);b.setAttribute("aria-pressed","false");b.textContent=c;
    b.addEventListener("click",function(){[].forEach.call(bar.querySelectorAll("[data-filter]"),function(x){x.setAttribute("aria-pressed",String(x===b))});[].forEach.call(document.querySelectorAll("[data-item]"),function(it){it.hidden=it.dataset.cat!==slug});[].forEach.call(document.querySelectorAll("[data-group]"),function(g){g.hidden=![].some.call(g.querySelectorAll("[data-item]"),function(it){return !it.hidden})})});bar.appendChild(b)}
   if(!has||bar.querySelector('[data-filter="'+slug+'"]')){prods.forEach(function(p){if(!p||p.category!==c)return;var btn=document.querySelector('[data-add="'+p.id+'"]'),art=btn&&btn.closest("[data-item]");if(art)art.dataset.cat=slug})}})}
+function order(prods){var first=document.querySelector("article[data-item]");if(!first)return;var grid=first.parentNode,arts=[];prods.forEach(function(p){var b=p&&document.querySelector('[data-add="'+p.id+'"]'),a=b&&b.closest("[data-item]");if(a&&a.parentNode===grid&&arts.indexOf(a)<0)arts.push(a)});
+ var cur=grid.firstElementChild;arts.forEach(function(a){if(a===cur)cur=cur.nextElementSibling;else grid.insertBefore(a,cur)})}
 window.__tubPost=function(w){try{var M=window.__mvpMenu,prods=w.products||[];if(!M||!M.products)return;var opts=(w.cfg&&w.cfg.opts)||{};
  var off=prods.filter(function(p){return p&&p.available===false});
  Object.keys(M.products).forEach(function(id){var P=M.products[id],base;
@@ -216,5 +218,5 @@ window.__tubPost=function(w){try{var M=window.__mvpMenu,prods=w.products||[];if(
   var sz=size(P.n);
   base.forEach(function(g){g.choices=(g.choices||[]).filter(function(c){if(/Nutella com mousse de maracuj/i.test(c.name||""))return false;var cn=nz(c.name);return !off.some(function(p){return size(p.name)===sz&&flav(p.name)===cn})})});
   P.o=P.__f=base});
- chips(prods)}catch(e){}};
+ chips(prods);order(prods)}catch(e){}};
 })();</script></body></html>
