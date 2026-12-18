@@ -1,116 +1,116 @@
 {
-"name": "acaipurosabor",
-"project": null,
-"files": [
-{
-"file": ".vercel/output/config.json",
-"sha": "1081c780b93024b83f5e3eb11801b646af116181",
-"size": 326
-},
-{
-"file": ".vercel/output/static/adm/index.html",
-"sha": "2e209b45edd9e5668e7f6b324b1c3cd80611cbfb",
-"size": 351
-},
-{
-"file": ".vercel/output/static/admin/index.html",
-"sha": "2e209b45edd9e5668e7f6b324b1c3cd80611cbfb",
-"size": 351
-},
-{
-"file": ".vercel/output/static/fotos/acai.jpg",
-"sha": "2f956c895d363423a0c62f549e780747a81353ed",
-"size": 102605
-},
-{
-"file": ".vercel/output/static/fotos/atend.jpg",
-"sha": "d1de78de00ab7ee377ffd599dd783a17f52a518a",
-"size": 134051
-},
-{
-"file": ".vercel/output/static/fotos/banner.jpg",
-"sha": "81c8e80024608b7edabf9d2bf04efcb88a4b4bff",
-"size": 104766
-},
-{
-"file": ".vercel/output/static/fotos/garrafa1.jpg",
-"sha": "895fbd8980106207b9793715dd37b0968461807f",
-"size": 47437
-},
-{
-"file": ".vercel/output/static/fotos/garrafa2.jpg",
-"sha": "98f60f745e8277ccc26a0a1ae6474e5448517ec1",
-"size": 53362
-},
-{
-"file": ".vercel/output/static/fotos/garrafa3.jpg",
-"sha": "6a190a45c947acc0cf220ba28f4af7666964018f",
-"size": 37179
-},
-{
-"file": ".vercel/output/static/fotos/garrafa4.jpg",
-"sha": "9c0301ecfd0ffb3a4b6668250fbcfb293ab74823",
-"size": 24364
-},
-{
-"file": ".vercel/output/static/fotos/garrafa5.jpg",
-"sha": "e521e90299a57aaf04e59ced18ce1a7c00fe0d7f",
-"size": 29537
-},
-{
-"file": ".vercel/output/static/fotos/hero.jpg",
-"sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
-"size": 267317
-},
-{
-"file": ".vercel/output/static/fotos/logo.png",
-"sha": "8381e0366976d0bbd4bfc88cf61963d19305f17c",
-"size": 308094
-},
-{
-"file": ".vercel/output/static/fotos/p_n300.jpg",
-"sha": "5806369ebcf0da218ceac9a91714ea7a7142b504",
-"size": 62994
-},
-{
-"file": ".vercel/output/static/fotos/p_nut500.jpg",
-"sha": "b3c1a58175429edfa758aa48d82e1971c9bc6d0b",
-"size": 66139
-},
-{
-"file": ".vercel/output/static/fotos/t_about.jpg",
-"sha": "17c6a845e49bef439d855ff261c0de19581eb4f2",
-"size": 146654
-},
-{
-"file": ".vercel/output/static/icone-192.png",
-"sha": "73eb05b01f0cc55393d89c38f2729e69698cb014",
-"size": 55690
-},
-{
-"file": ".vercel/output/static/icone-512.png",
-"sha": "8381e0366976d0bbd4bfc88cf61963d19305f17c",
-"size": 308094
-},
-{
-"file": ".vercel/output/static/index.html",
-"sha": "07a1032c244f20854428d051f99fdee84b74bda0",
-"size": 165754
-},
-{
-"file": ".vercel/output/static/manifest.webmanifest",
-"sha": "39e38f2c4eebc47c686c01908c474666ff9b0726",
-"size": 644
-},
-{
-"file": ".vercel/output/static/painel.html",
-"sha": "74a83e8f9dd0699eacac8b50b970c899ec28c8c6",
-"size": 168357
-},
-{
-"file": ".vercel/output/static/sw.js",
-"sha": "0b941a637d7168bcaf5af0e522c76534eb019631",
-"size": 1041
-}
-]
+ "name": "acaipurosabor",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "2e209b45edd9e5668e7f6b324b1c3cd80611cbfb",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "2e209b45edd9e5668e7f6b324b1c3cd80611cbfb",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/fotos/acai.jpg",
+   "sha": "2f956c895d363423a0c62f549e780747a81353ed",
+   "size": 102605
+  },
+  {
+   "file": ".vercel/output/static/fotos/atend.jpg",
+   "sha": "d1de78de00ab7ee377ffd599dd783a17f52a518a",
+   "size": 134051
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "81c8e80024608b7edabf9d2bf04efcb88a4b4bff",
+   "size": 104766
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa1.jpg",
+   "sha": "895fbd8980106207b9793715dd37b0968461807f",
+   "size": 47437
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa2.jpg",
+   "sha": "98f60f745e8277ccc26a0a1ae6474e5448517ec1",
+   "size": 53362
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa3.jpg",
+   "sha": "6a190a45c947acc0cf220ba28f4af7666964018f",
+   "size": 37179
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa4.jpg",
+   "sha": "9c0301ecfd0ffb3a4b6668250fbcfb293ab74823",
+   "size": 24364
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa5.jpg",
+   "sha": "e521e90299a57aaf04e59ced18ce1a7c00fe0d7f",
+   "size": 29537
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "f041cbb4de0f948d7f8908de288317c44eb344c1",
+   "size": 267317
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "8381e0366976d0bbd4bfc88cf61963d19305f17c",
+   "size": 308094
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_n300.jpg",
+   "sha": "5806369ebcf0da218ceac9a91714ea7a7142b504",
+   "size": 62994
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nut500.jpg",
+   "sha": "b3c1a58175429edfa758aa48d82e1971c9bc6d0b",
+   "size": 66139
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "17c6a845e49bef439d855ff261c0de19581eb4f2",
+   "size": 146654
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "73eb05b01f0cc55393d89c38f2729e69698cb014",
+   "size": 55690
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "8381e0366976d0bbd4bfc88cf61963d19305f17c",
+   "size": 308094
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "07a1032c244f20854428d051f99fdee84b74bda0",
+   "size": 165754
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "39e38f2c4eebc47c686c01908c474666ff9b0726",
+   "size": 644
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "c0a091fd6e5a059a124208d32cf22ee4c80924cf",
+   "size": 177321
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "0b941a637d7168bcaf5af0e522c76534eb019631",
+   "size": 1041
+  }
+ ]
 }

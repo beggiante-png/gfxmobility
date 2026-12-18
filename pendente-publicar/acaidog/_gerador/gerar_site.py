@@ -33,7 +33,7 @@ def foto(n,src,box,bg=(30,12,50)):
 foto('p_g500.jpg','poster.jpg',(375,70,605,480))
 SAB=['Maracujá','Oreo','Ninho','Nutella']
 PRECO=20  # PREÇO NÃO ESTÁ NO MATERIAL: valor assumido, ajustar no painel
-add('g500','Açaí de garrafa 500 ml',PRECO,'Açaí de garrafa','p_g500.jpg','Açaí de garrafa cremoso e delicioso, 500 ml de pura felicidade. Escolha o sabor.',[grp('sab','Sabor',1,1,[(x,0) for x in SAB])])
+for _s in SAB:add('g500-'+_s.lower(),'Açaí de garrafa 500 ml · '+_s,PRECO,'Açaí de garrafa','p_g500.jpg','Açaí de garrafa cremoso e delicioso, 500 ml de pura felicidade. Sabor '+_s+'.')
 def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').replace('í','i').replace('é','e').replace('ã','a')).strip('-')
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]

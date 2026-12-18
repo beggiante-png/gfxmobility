@@ -1,186 +1,186 @@
 {
-"name": "pracadoacai",
-"project": null,
-"files": [
-{
-"file": ".vercel/output/config.json",
-"sha": "1081c780b93024b83f5e3eb11801b646af116181",
-"size": 326
-},
-{
-"file": ".vercel/output/static/adm/index.html",
-"sha": "a722802801df8e6aff2beb24a51bb03f94f4515f",
-"size": 350
-},
-{
-"file": ".vercel/output/static/admin/index.html",
-"sha": "a722802801df8e6aff2beb24a51bb03f94f4515f",
-"size": 350
-},
-{
-"file": ".vercel/output/static/fotos/arca.jpg",
-"sha": "d34151a2f00c5bc2bbfa3d4070f14669d13811b2",
-"size": 19141
-},
-{
-"file": ".vercel/output/static/fotos/b1.jpg",
-"sha": "cf179136327932614a81cadfa90503c8f006eb4f",
-"size": 11625
-},
-{
-"file": ".vercel/output/static/fotos/b2.jpg",
-"sha": "d029e88317cea86e654f75f7a08b416791aee36b",
-"size": 13136
-},
-{
-"file": ".vercel/output/static/fotos/b3.jpg",
-"sha": "2b4086d28623cdb1f73ba8b1525d8a0680e0aecc",
-"size": 17667
-},
-{
-"file": ".vercel/output/static/fotos/b4.jpg",
-"sha": "c172a786a53afda6411471ea1b0f1e685676a436",
-"size": 19300
-},
-{
-"file": ".vercel/output/static/fotos/barca.jpg",
-"sha": "b8bc736a3a1410514d261cd493d935c2d31212c0",
-"size": 15887
-},
-{
-"file": ".vercel/output/static/fotos/bsorv.jpg",
-"sha": "8c4badc7c73cf43d6dd5b25722b7b05f873f2ede",
-"size": 9002
-},
-{
-"file": ".vercel/output/static/fotos/casa.jpg",
-"sha": "5f449180722116c6c40cfab57ac5e73f906f6b54",
-"size": 19479
-},
-{
-"file": ".vercel/output/static/fotos/copo.jpg",
-"sha": "165242de56be18b281d547322eee35ad35f68e6c",
-"size": 173126
-},
-{
-"file": ".vercel/output/static/fotos/copos.jpg",
-"sha": "2761316eeb639a4d6e7906ceb0dbbabf7451c019",
-"size": 7239
-},
-{
-"file": ".vercel/output/static/fotos/garrafa.jpg",
-"sha": "c3f56f9e6880f61c013c41beacbf7439f97b0625",
-"size": 114900
-},
-{
-"file": ".vercel/output/static/fotos/garrafa_t.jpg",
-"sha": "4d8e8b8bac2b43a7d6d434045bd6458b2d65d5ac",
-"size": 105081
-},
-{
-"file": ".vercel/output/static/fotos/logo.png",
-"sha": "e098cfe75210c40552e4d937420e7f3e3a414ce0",
-"size": 231739
-},
-{
-"file": ".vercel/output/static/fotos/p_arca.jpg",
-"sha": "4b8209e9053e154586bfbaaca347b64903d8dcb3",
-"size": 198903
-},
-{
-"file": ".vercel/output/static/fotos/p_b1.jpg",
-"sha": "6e75d01719d9baba9bf1250b15d42d2f9fe98bee",
-"size": 113281
-},
-{
-"file": ".vercel/output/static/fotos/p_b2.jpg",
-"sha": "a1308d96aebfc039d8a72aa39936b7c0c177bcb6",
-"size": 125442
-},
-{
-"file": ".vercel/output/static/fotos/p_b3.jpg",
-"sha": "056b1f718100a500e98a898935617ac37077bf49",
-"size": 144685
-},
-{
-"file": ".vercel/output/static/fotos/p_b4.jpg",
-"sha": "e5fdddda7878a18687d02da876ece60273d3a20f",
-"size": 155187
-},
-{
-"file": ".vercel/output/static/fotos/p_barca.jpg",
-"sha": "9d61cb7a00c937db547e5b6993ac3f61ef4658d0",
-"size": 156970
-},
-{
-"file": ".vercel/output/static/fotos/p_bsorv.jpg",
-"sha": "fc95796c23fa91f2bf712a289b2878a9ebf08cf4",
-"size": 118666
-},
-{
-"file": ".vercel/output/static/fotos/p_casa.jpg",
-"sha": "10cd717414866375de3623ef183dcf942cb8c39f",
-"size": 171823
-},
-{
-"file": ".vercel/output/static/fotos/p_copo.jpg",
-"sha": "a645ffaddcb4cdba63947bfca027225a2637d55f",
-"size": 163639
-},
-{
-"file": ".vercel/output/static/fotos/p_copos.jpg",
-"sha": "cf6aa5398b1108f6d85551fbbeb2228e1c697623",
-"size": 100194
-},
-{
-"file": ".vercel/output/static/fotos/t_about.jpg",
-"sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
-"size": 221053
-},
-{
-"file": ".vercel/output/static/fotos/t_atend.jpg",
-"sha": "17a4cbfd582d6a33f48e89700a4ad4d00866c632",
-"size": 47619
-},
-{
-"file": ".vercel/output/static/fotos/t_big.jpg",
-"sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
-"size": 241970
-},
-{
-"file": ".vercel/output/static/fotos/t_hor.jpg",
-"sha": "aee8e460966e5f9543f3add488b356b6b538efb6",
-"size": 78022
-},
-{
-"file": ".vercel/output/static/icone-192.png",
-"sha": "edadd6f56c0b93f029e772d0ff006a176781c228",
-"size": 50633
-},
-{
-"file": ".vercel/output/static/icone-512.png",
-"sha": "e098cfe75210c40552e4d937420e7f3e3a414ce0",
-"size": 231739
-},
-{
-"file": ".vercel/output/static/index.html",
-"sha": "b9b5221877755bc90dd036df77b90bb10b61fe8b",
-"size": 184651
-},
-{
-"file": ".vercel/output/static/manifest.webmanifest",
-"sha": "36e53f3c989cb07fa68842c108c25f62cfb7c8a4",
-"size": 652
-},
-{
-"file": ".vercel/output/static/painel.html",
-"sha": "007faa39791a5437e2059a663eaa45fecbd61a13",
-"size": 189682
-},
-{
-"file": ".vercel/output/static/sw.js",
-"sha": "0a77a199547fa88c528808d72d6ce401b1a80417",
-"size": 1041
-}
-]
+ "name": "pracadoacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "a722802801df8e6aff2beb24a51bb03f94f4515f",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "a722802801df8e6aff2beb24a51bb03f94f4515f",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/fotos/arca.jpg",
+   "sha": "d34151a2f00c5bc2bbfa3d4070f14669d13811b2",
+   "size": 19141
+  },
+  {
+   "file": ".vercel/output/static/fotos/b1.jpg",
+   "sha": "cf179136327932614a81cadfa90503c8f006eb4f",
+   "size": 11625
+  },
+  {
+   "file": ".vercel/output/static/fotos/b2.jpg",
+   "sha": "d029e88317cea86e654f75f7a08b416791aee36b",
+   "size": 13136
+  },
+  {
+   "file": ".vercel/output/static/fotos/b3.jpg",
+   "sha": "2b4086d28623cdb1f73ba8b1525d8a0680e0aecc",
+   "size": 17667
+  },
+  {
+   "file": ".vercel/output/static/fotos/b4.jpg",
+   "sha": "c172a786a53afda6411471ea1b0f1e685676a436",
+   "size": 19300
+  },
+  {
+   "file": ".vercel/output/static/fotos/barca.jpg",
+   "sha": "b8bc736a3a1410514d261cd493d935c2d31212c0",
+   "size": 15887
+  },
+  {
+   "file": ".vercel/output/static/fotos/bsorv.jpg",
+   "sha": "8c4badc7c73cf43d6dd5b25722b7b05f873f2ede",
+   "size": 9002
+  },
+  {
+   "file": ".vercel/output/static/fotos/casa.jpg",
+   "sha": "5f449180722116c6c40cfab57ac5e73f906f6b54",
+   "size": 19479
+  },
+  {
+   "file": ".vercel/output/static/fotos/copo.jpg",
+   "sha": "165242de56be18b281d547322eee35ad35f68e6c",
+   "size": 173126
+  },
+  {
+   "file": ".vercel/output/static/fotos/copos.jpg",
+   "sha": "2761316eeb639a4d6e7906ceb0dbbabf7451c019",
+   "size": 7239
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa.jpg",
+   "sha": "c3f56f9e6880f61c013c41beacbf7439f97b0625",
+   "size": 114900
+  },
+  {
+   "file": ".vercel/output/static/fotos/garrafa_t.jpg",
+   "sha": "4d8e8b8bac2b43a7d6d434045bd6458b2d65d5ac",
+   "size": 105081
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "e098cfe75210c40552e4d937420e7f3e3a414ce0",
+   "size": 231739
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_arca.jpg",
+   "sha": "4b8209e9053e154586bfbaaca347b64903d8dcb3",
+   "size": 198903
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_b1.jpg",
+   "sha": "6e75d01719d9baba9bf1250b15d42d2f9fe98bee",
+   "size": 113281
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_b2.jpg",
+   "sha": "a1308d96aebfc039d8a72aa39936b7c0c177bcb6",
+   "size": 125442
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_b3.jpg",
+   "sha": "056b1f718100a500e98a898935617ac37077bf49",
+   "size": 144685
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_b4.jpg",
+   "sha": "e5fdddda7878a18687d02da876ece60273d3a20f",
+   "size": 155187
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_barca.jpg",
+   "sha": "9d61cb7a00c937db547e5b6993ac3f61ef4658d0",
+   "size": 156970
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bsorv.jpg",
+   "sha": "fc95796c23fa91f2bf712a289b2878a9ebf08cf4",
+   "size": 118666
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_casa.jpg",
+   "sha": "10cd717414866375de3623ef183dcf942cb8c39f",
+   "size": 171823
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "a645ffaddcb4cdba63947bfca027225a2637d55f",
+   "size": 163639
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copos.jpg",
+   "sha": "cf6aa5398b1108f6d85551fbbeb2228e1c697623",
+   "size": 100194
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_about.jpg",
+   "sha": "f5978cc2ce292acde25040d17ac871dc15c74ee2",
+   "size": 221053
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_atend.jpg",
+   "sha": "17a4cbfd582d6a33f48e89700a4ad4d00866c632",
+   "size": 47619
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_big.jpg",
+   "sha": "fea8337b621bba36b4d4ee5924be11baa5173511",
+   "size": 241970
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_hor.jpg",
+   "sha": "aee8e460966e5f9543f3add488b356b6b538efb6",
+   "size": 78022
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "edadd6f56c0b93f029e772d0ff006a176781c228",
+   "size": 50633
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "e098cfe75210c40552e4d937420e7f3e3a414ce0",
+   "size": 231739
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "b9b5221877755bc90dd036df77b90bb10b61fe8b",
+   "size": 184651
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "36e53f3c989cb07fa68842c108c25f62cfb7c8a4",
+   "size": 652
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "2168b322f87b3fb807cef96b2fc265431edb63c9",
+   "size": 198646
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "0a77a199547fa88c528808d72d6ce401b1a80417",
+   "size": 1041
+  }
+ ]
 }

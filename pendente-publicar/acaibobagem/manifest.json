@@ -1,101 +1,101 @@
 {
-  "name": "acaibobagem",
-  "project": null,
-  "files": [
-    {
-      "file": ".vercel/output/config.json",
-      "sha": "1081c780b93024b83f5e3eb11801b646af116181",
-      "size": 326
-    },
-    {
-      "file": ".vercel/output/static/adm/index.html",
-      "sha": "73bca58484b1d14c2b3fd6c420de3d543101a76f",
-      "size": 352
-    },
-    {
-      "file": ".vercel/output/static/admin/index.html",
-      "sha": "73bca58484b1d14c2b3fd6c420de3d543101a76f",
-      "size": 352
-    },
-    {
-      "file": ".vercel/output/static/fotos/hero.jpg",
-      "sha": "795221a138bdabcf51f90561c421868210d306fd",
-      "size": 172604
-    },
-    {
-      "file": ".vercel/output/static/fotos/logo.png",
-      "sha": "5a702da88a0b276c22322eb3d9973665c2349b6b",
-      "size": 449780
-    },
-    {
-      "file": ".vercel/output/static/fotos/p_g300.jpg",
-      "sha": "c147ed9aea69a89aa3db04a72f60efe0b10db5c0",
-      "size": 40323
-    },
-    {
-      "file": ".vercel/output/static/fotos/p_g500.jpg",
-      "sha": "231d9660bea82a602e16acdb53f7288d31a1571e",
-      "size": 41424
-    },
-    {
-      "file": ".vercel/output/static/fotos/p_trufado.jpg",
-      "sha": "c5f250df615f1968eaa2fd93bd5194cb0eab736d",
-      "size": 76676
-    },
-    {
-      "file": ".vercel/output/static/fotos/sobre.jpg",
-      "sha": "7906f822c81c45d6042268296e0328f64d776fde",
-      "size": 376829
-    },
-    {
-      "file": ".vercel/output/static/icone-192.png",
-      "sha": "ba50aac94e7450917003a582bc485c1d88af7f90",
-      "size": 61364
-    },
-    {
-      "file": ".vercel/output/static/icone-512.png",
-      "sha": "0756131e144b004fbeefb254b9daab919cb12871",
-      "size": 340533
-    },
-    {
-      "file": ".vercel/output/static/icone-maskable-512.png",
-      "sha": "2d102dda84790bdab18bbde297e3c43ff3aaab7a",
-      "size": 207774
-    },
-    {
-      "file": ".vercel/output/static/index.html",
-      "sha": "102d8870f82179de4d8b16937afd8a6684e8743b",
-      "size": 168990
-    },
-    {
-      "file": ".vercel/output/static/manifest.webmanifest",
-      "sha": "cbd61b9777ba126b6c1149a9fc48248fde62c917",
-      "size": 691
-    },
-    {
-      "file": ".vercel/output/static/painel-sw.js",
-      "sha": "5f323d412c8c7e40c92818a39f482b099c32d1a8",
-      "size": 1205
-    },
-    {
-      "file": ".vercel/output/static/painel.html",
-      "sha": "ad8d07046ae7304cf62a9c17ddf215d921b19250",
-      "size": 185628
-    },
-    {
-      "file": ".vercel/output/static/painel.webmanifest",
-      "sha": "17fc6a6fdb04ecdc4caff8cde0895925cf5b7189",
-      "size": 748
-    },
-    {
-      "file": ".vercel/output/static/sw.js",
-      "sha": "5ef7d15da71936f1ad58d6daca099b3c043b8120",
-      "size": 1042
-    },
-    {
-      "file": ".vercel/output/static/fotos/t_topo3.jpg",
-      "sha": "c4fbef63db87349b6ae576839f042c3b4fde23f5",
-      "size": 238410
-    }
-  ]
+ "name": "acaibobagem",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "73bca58484b1d14c2b3fd6c420de3d543101a76f",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "73bca58484b1d14c2b3fd6c420de3d543101a76f",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "795221a138bdabcf51f90561c421868210d306fd",
+   "size": 172604
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "5a702da88a0b276c22322eb3d9973665c2349b6b",
+   "size": 449780
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g300.jpg",
+   "sha": "c147ed9aea69a89aa3db04a72f60efe0b10db5c0",
+   "size": 40323
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g500.jpg",
+   "sha": "231d9660bea82a602e16acdb53f7288d31a1571e",
+   "size": 41424
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado.jpg",
+   "sha": "c5f250df615f1968eaa2fd93bd5194cb0eab736d",
+   "size": 76676
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "7906f822c81c45d6042268296e0328f64d776fde",
+   "size": 376829
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "ba50aac94e7450917003a582bc485c1d88af7f90",
+   "size": 61364
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "0756131e144b004fbeefb254b9daab919cb12871",
+   "size": 340533
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "2d102dda84790bdab18bbde297e3c43ff3aaab7a",
+   "size": 207774
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "102d8870f82179de4d8b16937afd8a6684e8743b",
+   "size": 168990
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "cbd61b9777ba126b6c1149a9fc48248fde62c917",
+   "size": 691
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "5f323d412c8c7e40c92818a39f482b099c32d1a8",
+   "size": 1205
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "20e0d3337d6a88807a3bd5bb832380f8fc048c2c",
+   "size": 194592
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "17fc6a6fdb04ecdc4caff8cde0895925cf5b7189",
+   "size": 748
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "5ef7d15da71936f1ad58d6daca099b3c043b8120",
+   "size": 1042
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_topo3.jpg",
+   "sha": "c4fbef63db87349b6ae576839f042c3b4fde23f5",
+   "size": 238410
+  }
+ ]
 }
