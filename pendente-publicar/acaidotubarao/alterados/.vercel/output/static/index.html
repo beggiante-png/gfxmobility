@@ -219,4 +219,13 @@ window.__tubPost=function(w){try{var M=window.__mvpMenu,prods=w.products||[];if(
   base.forEach(function(g){g.choices=(g.choices||[]).filter(function(c){if(/Nutella com mousse de maracuj/i.test(c.name||""))return false;var cn=nz(c.name);return !off.some(function(p){return size(p.name)===sz&&flav(p.name)===cn})})});
   P.o=P.__f=base});
  chips(prods);order(prods)}catch(e){}};
+})();</script><style>.tub-more{display:flex;align-items:center;justify-content:center;gap:8px;width:calc(100% - 44px);margin:6px 22px 14px;padding:13px 14px;border:2px dashed rgba(255,255,255,.4);border-radius:14px;background:rgba(255,255,255,.06);color:#fff;font:inherit;font-weight:800;font-size:15.5px;cursor:pointer}.tub-more:active{transform:scale(.98)}.tub-more b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#ffd600;color:#16101a;font-size:18px;line-height:1}</style>
+<script>/*tub-more*/(function(){
+function ensure(){var d=document.querySelector(".cart-drawer"),ul=d&&d.querySelector("[data-cart-items]");if(!ul)return;var b=d.querySelector(".tub-more");
+ if(!b){b=document.createElement("button");b.type="button";b.className="tub-more";b.innerHTML="<b>+</b> Adicionar mais itens";
+  b.addEventListener("click",function(){var c=d.querySelector("[data-cart-close]");if(c)c.click();setTimeout(function(){var t=document.getElementById("catalog");if(t&&t.scrollIntoView)t.scrollIntoView({behavior:"smooth",block:"start"})},250)});
+  ul.insertAdjacentElement("afterend",b)}
+ b.hidden=!ul.children.length}
+new MutationObserver(ensure).observe(document.documentElement,{childList:true,subtree:true});
+document.addEventListener("DOMContentLoaded",ensure);ensure();
 })();</script></body></html>
