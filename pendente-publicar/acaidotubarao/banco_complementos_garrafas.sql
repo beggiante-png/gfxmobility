@@ -1,3 +1,4 @@
+-- DESATIVADO: os complementos foram removidos (veja banco_remove_complementos.sql). Rodar este arquivo faz eles voltarem.
 -- Açaí do Tubarão: complementos opcionais (pagos) em todas as garrafas de 300 ml.
 -- Pode rodar mais de uma vez: troca o grupo "cmp" se já existir e não mexe nos outros grupos.
 update public.tub_store s
