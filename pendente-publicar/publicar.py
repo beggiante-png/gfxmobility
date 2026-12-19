@@ -44,6 +44,8 @@ sites = [d for d in sorted(os.listdir(B)) if os.path.isfile(os.path.join(B, d, '
 # Só alguns sites: python3 pendente-publicar/publicar.py madrepizzaria
 SO = [x for x in sys.argv[1:] if not x.startswith('--')]
 if SO: sites = [d for d in sites if d in SO]
+# Sites em manutenção (arquivo _manutencao/<site>.ligada) só voltam quando o site é nomeado de propósito.
+if not SO: sites = [d for d in sites if not os.path.exists(os.path.join(B, '_manutencao', d + '.ligada'))]
 for site in sites:
     d = os.path.join(B, site); m = json.load(open(os.path.join(d, 'manifest.json')))
     ex = api('GET', '/v9/projects/' + (m.get('project') or m['name']))
