@@ -1,0 +1,226 @@
+{
+ "name": "acaidodan",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "67acc5d0ac4d4b79999a078e38df9604758e05b4",
+   "size": 347
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "67acc5d0ac4d4b79999a078e38df9604758e05b4",
+   "size": 347
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "372cb19e0f73e821029447b4c86205ad5e888064",
+   "size": 193032
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "42bbe0311be78d32c91531b5022f3e47b2dd1c78",
+   "size": 202452
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "b724bc041a621a2dd7456fdc6b5cc0083119b39c",
+   "size": 522503
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_avela-morango.jpg",
+   "sha": "9b18d1ad4b47399ae46a75ab042c9d6f4e2724ac",
+   "size": 82316
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_banana.jpg",
+   "sha": "81b0793b967510c09dae471ba1d78750b0bfecf4",
+   "size": 90864
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bis.jpg",
+   "sha": "f93e4b91ebf4e29cfa3b09a0c158682e2780e60c",
+   "size": 86791
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bombom-acai.jpg",
+   "sha": "af87b0e42802c8e2d06b63eb6d69c9b40174fdcd",
+   "size": 119293
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bombom-cravejado.jpg",
+   "sha": "7b3766d4ddb9e9464f98c3f35ba569ed9d05c457",
+   "size": 107303
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_chocoball.jpg",
+   "sha": "7ca26f99d7438ed21c1109c620dceb0bb14af37e",
+   "size": 82028
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cravejado.jpg",
+   "sha": "2a8171aea48da889ac5d93de7f01f760bf8726b2",
+   "size": 90705
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-amendoim.jpg",
+   "sha": "5bd73448f64f3986543b1e0bfce9b9c47cb350f4",
+   "size": 92807
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-avela.jpg",
+   "sha": "4b639422573b7b5464a809234d9cc11f15ca9cd4",
+   "size": 91896
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-morango.jpg",
+   "sha": "1f95e70bd46ac6700f96b996c5345c7ef5c4e3e9",
+   "size": 87187
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-ninho.jpg",
+   "sha": "698d325693a3dcc8159dc6f8bc348f61dc88b28b",
+   "size": 77131
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_disquete.jpg",
+   "sha": "3c77c5ea0940a3fd0f4918a2897f143410ebab0a",
+   "size": 85736
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_dois-amores.jpg",
+   "sha": "fd1bda7aeac98edd11641e149e729776a5f7eedd",
+   "size": 86729
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_domingo-1l.jpg",
+   "sha": "e6272856db9e4e95b8987e3df89c3f63ca7fe697",
+   "size": 136927
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ferrero.jpg",
+   "sha": "47b90c5c9552834eec936df5651bb7a941d3d037",
+   "size": 90004
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_kitkat.jpg",
+   "sha": "e0bac066a5ce19144d02988fabe38edccd1d8f24",
+   "size": 80578
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_limoninho.jpg",
+   "sha": "a96d051a30653c2d1cac55c9c2812ef2625e1f5a",
+   "size": 137552
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "ad7bbb339e89866ebefc54738caa17c00cb5c05c",
+   "size": 121169
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango.jpg",
+   "sha": "cd3540034fc7ef0f3ee8f9535baf33330806652a",
+   "size": 96439
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_napolitano.jpg",
+   "sha": "99f9ea72f4ee2739f2c2e177e5a8f7fa32421e2b",
+   "size": 85302
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ouro-branco.jpg",
+   "sha": "9400f52d63ef82e75303fb2941784752469e070c",
+   "size": 86649
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca.jpg",
+   "sha": "1685dd215029e9723430e29a1b207781c8621f3c",
+   "size": 86938
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_puro.jpg",
+   "sha": "1130be679b1d16b67cc45a58116624d7de988aa8",
+   "size": 86106
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_roleta.jpg",
+   "sha": "81e006a86f5f24753d4094eedfbc6a8496d89bd7",
+   "size": 120799
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_simples-promo.jpg",
+   "sha": "35b6feec63085f56256c6dc3c22ecce764085ddf",
+   "size": 180472
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_simples.jpg",
+   "sha": "c0004c67f0f5b15afa12aacdf96a9a0df430d243",
+   "size": 86648
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_sonho-valsa.jpg",
+   "sha": "752fcb352b1a0e405fb71d7a2cbad85f74cf8787",
+   "size": 92236
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional.jpg",
+   "sha": "df4f2ee3deb33515875c856a4e1b6ed0e51698b9",
+   "size": 95674
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "7ef0050e9fe7be82fac5ed9c9308d991a03d7cbd",
+   "size": 177541
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "0d961958098cb868de819ea2f4b65630849a20f5",
+   "size": 66103
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "c232bff2562b71810050a3d1c0aeb678365f17db",
+   "size": 394264
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "d56740bdc7acb418574ea177698607d2ec939b9f",
+   "size": 235942
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "1963902dcdfbdedc08cc36f0b6d0bbb9a202c2e8",
+   "size": 205596
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "6370099ce93ed01f442da7c79857c1baeb72e861",
+   "size": 703
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "57a6edded2995151589fff68aca9e407cecf6e79",
+   "size": 1200
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "73a1646da6fb57ee025d7bccd3a9df08b0002414",
+   "size": 209788
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "670e85f3ae40f8973495e909d59504a77996f1b7",
+   "size": 733
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "b69557153359b992a51cb2e16767c82d53349d4c",
+   "size": 1041
+  }
+ ]
+}

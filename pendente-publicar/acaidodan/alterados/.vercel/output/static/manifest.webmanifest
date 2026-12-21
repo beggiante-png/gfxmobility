@@ -1,0 +1,31 @@
+{
+ "name": "Açaí do Dan",
+ "short_name": "Açaí do Dan",
+ "description": "Açaí do Dan: açaí em copos de 300 ml a 1 L, com cremes, doces e bombons, roleta de açaí e bombons de açaí. Delivery pelo WhatsApp. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
