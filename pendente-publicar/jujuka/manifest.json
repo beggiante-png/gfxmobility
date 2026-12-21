@@ -1,0 +1,141 @@
+{
+ "name": "jujuka",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "30c6afc6b0ee40f3e5736d9d14b8ccf3af201efd",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "30c6afc6b0ee40f3e5736d9d14b8ccf3af201efd",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "d9955e6c0da9f536a2a3152ed9f528a3860a1dc7",
+   "size": 158740
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "a6403392e1ac6a438d4a2aa5072779980b768e56",
+   "size": 163483
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "db74c6da96e4ada47bd487cd7a6b345446742c7c",
+   "size": 388267
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bebida-morango-choc.jpg",
+   "sha": "a9fa81d6deaaf1fbc59893d86c3435f1ee1f7b4a",
+   "size": 95248
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "8c4fc1bbf65c3600f15bf0f1ddadd511fbd8cfe8",
+   "size": 97053
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-limao.jpg",
+   "sha": "4ef517417e2e5b279f75b3c3e4f6ec48b6fac08d",
+   "size": 56205
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja300.jpg",
+   "sha": "7d1763e2a10ef0a5918542a209707d960769d5e2",
+   "size": 62367
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-morango.jpg",
+   "sha": "a3b36d29c8bc5d57cc61dd2d63b142511632617f",
+   "size": 61874
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-morango300.jpg",
+   "sha": "b82ffbff9682b1c760ff0e6f713552b0660657df",
+   "size": 60878
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella500.jpg",
+   "sha": "fe0ab6708748beb628882162afe1b32d6e2484f2",
+   "size": 69328
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella500.jpg",
+   "sha": "ea415f76f9a774653e98b972629bb3b21e8918d0",
+   "size": 63499
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca300.jpg",
+   "sha": "f8b77ff335acd90f98ad56d55012649419eb8e47",
+   "size": 60307
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_surpresa-morango.jpg",
+   "sha": "be964df8a1445592f9b76356bd062305f779be58",
+   "size": 63737
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional500.jpg",
+   "sha": "31e9d521d475a027845bb2cd783f1c8342c98103",
+   "size": 68093
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "d246a713743596fdb3b42dde6476d0681dc1d61a",
+   "size": 140634
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "cd47ebe879a4720e3e47934a15f8570476c17265",
+   "size": 54394
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "8986be996e78ac1ec15442af48283a017c1cdeae",
+   "size": 297541
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "6795b1bdc668094bc8f4a4bc071e96492e640cdc",
+   "size": 181965
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "a85704f11d2278018c40242e6f1272dd9a13ea02",
+   "size": 177778
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "6ec151a0e166f783653c651b6a161b87c7992d7e",
+   "size": 744
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "1b6b48537b77b97c81d2c886b8e6f9aef641b3be",
+   "size": 1211
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "2d96938347a3549af0d49ad3dca4b0ac920851a8",
+   "size": 197039
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "d24df8f2efd76a2fce2e30d0003dd84347576375",
+   "size": 766
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "f1fef4f0935d91f49881cf3e07f37a0f4648fc98",
+   "size": 1041
+  }
+ ]
+}

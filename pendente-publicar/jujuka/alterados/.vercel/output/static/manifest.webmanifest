@@ -1,0 +1,31 @@
+{
+ "name": "Jujuka Doces e Refrescos",
+ "short_name": "Jujuka Doces e Refrescos",
+ "description": "Jujuka Doces e Refrescos: doces e refrescos com muito carinho e sabor: açaí de garrafa, mousses, doces e bebidas gourmet. Delivery em Itaquaquecetuba - SP. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
