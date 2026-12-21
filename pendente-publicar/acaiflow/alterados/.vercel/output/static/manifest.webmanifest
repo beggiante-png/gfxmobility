@@ -1,0 +1,31 @@
+{
+ "name": "Açaí Flow",
+ "short_name": "Açaí Flow",
+ "description": "Açaí Flow: açaí na garrafinha cremoso, feito com muito carinho. 300 ml e 500 ml, com fruta e complementos. Entrega e retirada em Antonina - PR. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

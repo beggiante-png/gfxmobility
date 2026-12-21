@@ -1,0 +1,101 @@
+{
+ "name": "acaiflow",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "e91c6bedb36d2ba3155857eb4082118efbd5bdfc",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "e91c6bedb36d2ba3155857eb4082118efbd5bdfc",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "141b3740c4d05cab5eaf07b9c0d37626ca4e0598",
+   "size": 209228
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "7d5134b1a89e40cc03ead7f49a296a7f63031f71",
+   "size": 67407
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "deeb1860aff4cec4d995d9dbf616335762d9804f",
+   "size": 177496
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g300.jpg",
+   "sha": "aff24a83e6df000026759981cd347bd80a2a30dd",
+   "size": 134595
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g500.jpg",
+   "sha": "aff24a83e6df000026759981cd347bd80a2a30dd",
+   "size": 134595
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "d96d4e7efafee942345fb63507e0575667fd2a25",
+   "size": 42690
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "df10c465501940d6c9c10cb3ff8a0a8d28ee07ce",
+   "size": 60625
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "0c6318077530b66464ceb5c742e7858e52743d38",
+   "size": 30607
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "109c0fa05269d1c66e98ac08ded2aa94a5b31154",
+   "size": 135650
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "1c097c5e5053d67fac649d6cdd799ed7e1d31e59",
+   "size": 87624
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "410760bd03e8a352cd50d61ad1c327c3f3c3d34f",
+   "size": 167922
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "0e9062172e8b0dc41e3ad1e973743871b42fc5a2",
+   "size": 708
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "7154b6c2c91c7484860544394bda287810c3233a",
+   "size": 1198
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "d65da134252242f7a5ceb1a0c1ee275522d3028b",
+   "size": 194183
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "a0ae59f02cc23f08b5b791e84e78931c96560b83",
+   "size": 727
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "0bd190a5b800f144ad533d3c3b043f57abfa86e8",
+   "size": 1041
+  }
+ ]
+}
