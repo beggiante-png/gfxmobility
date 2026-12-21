@@ -53,24 +53,24 @@
    "size": 119841
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-maracuja.jpg",
-   "sha": "5d10f1b5b81365d6445b52c0647ce5d6bc0021f3",
-   "size": 106620
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja-2.jpg",
+   "sha": "8d1fdcac62e6562b794ad49d96295aa5bef8add6",
+   "size": 123495
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-morango.jpg",
-   "sha": "323eca8d00156bce2769ecae46e0610b6c3bd5cb",
-   "size": 104243
+   "file": ".vercel/output/static/fotos/p_mousse-morango-2.jpg",
+   "sha": "af2ad0bb25ef2041113931e74034e2515783eb3c",
+   "size": 119287
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-nutella.jpg",
-   "sha": "33f9eb49028b631a7bbcf48cfa0979f8232e6329",
-   "size": 111658
+   "file": ".vercel/output/static/fotos/p_ninho-2.jpg",
+   "sha": "95d540799fbf1622410059fc5d9269ea691ada48",
+   "size": 131681
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho.jpg",
-   "sha": "2250973501fe698c2689e8844d8bc5acc11c9b9b",
-   "size": 116945
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-2.jpg",
+   "sha": "ed74332cf955dc6305221c9ea1e9bbc3fbf98970",
+   "size": 119231
   },
   {
    "file": ".vercel/output/static/fotos/p_ovomaltine-2.jpg",
@@ -104,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4eb12045f20c527dcc8db354768473853053796b",
-   "size": 177311
+   "sha": "bf514ba77bb013ca3784845e088b8bb6133d6b2f",
+   "size": 177327
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -119,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "1c225c8ba5e4267a599163d74527def81e3fac3a",
-   "size": 196799
+   "sha": "48a213c5d4539723fbc5d06bd66bab378c604f9e",
+   "size": 196807
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

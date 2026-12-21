@@ -41,7 +41,7 @@ PROD=[('ninho','Vitamina de ninho',20,B5,'Uma combinação deliciosa de açaí c
 ('ovomaltine','Vitamina de Ovomaltine',25,B5,'Açaí cremoso com leite e o sabor inconfundível do Ovomaltine. Uma combinação chocolatuda, cremosa e com aquele toque crocante que faz toda a diferença!',('ovomaltine',110)),
 ('mousse-morango','Mousse de morango',15,M3,'Uma sobremesa cremosa com sabor de morango, textura leve e aquele toque docinho que conquista na primeira colherada! Sem açaí.',('mousse_morango',160)),
 ('mousse-maracuja','Mousse de maracujá',15,M3,'Cremosidade e sabor tropical em uma só sobremesa! Aquele equilíbrio delicioso entre o docinho e o azedinho do maracujá! Sem açaí.',('mousse_maracuja',160))]
-NOVAS={'maracuja':'maracuja','morango':'morango','maracuja-nutella':'maracuja_nutella','ovomaltine':'ovomaltine'}  # fotos novas (quadradas, enviadas pelo dono)
+NOVAS={'maracuja':'maracuja','morango':'morango','maracuja-nutella':'maracuja_nutella','ovomaltine':'ovomaltine','ninho':'ninho','ninho-nutella':'ninho_nutella','mousse-morango':'mousse_morango','mousse-maracuja':'mousse_maracuja'}  # fotos novas (quadradas, enviadas pelo dono)
 def foto(chave,ref):
     if chave in NOVAS:
         t=Image.open(H+'/fontes/%s.jpg'%NOVAS[chave]).convert('RGB').resize((800,800),Image.LANCZOS);n='p_%s-2.jpg'%chave;save(n,t,86);return 'fotos/'+n
