@@ -1,0 +1,31 @@
+{
+ "name": "Meu Açaí na Garrafa",
+ "short_name": "Meu Açaí na Garrafa",
+ "description": "O açaí na garrafa mais cremoso de Cacoal, sem xarope de guaraná. Garrafas de 300 ml e açaí no pote de 1 kg. Peça pelo site, com delivery.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
