@@ -30,6 +30,7 @@ ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
 _bn=Image.open(H+'/fontes/banner_cardapio.jpg').convert('RGB');_bn.resize((1600,int(1600*_bn.height/_bn.width)),Image.LANCZOS).save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
+Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1600,900),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # (chave, nome, preço, categoria, descrição, foto)
 FR={'id':'fr','name':'Fruta (opcional)','min':0,'max':2,'choices':[{'id':'fr0','name':'Banana','price':0},{'id':'fr1','name':'Morango','price':0}]}
@@ -60,7 +61,7 @@ def textos(s):
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Cremoso e feito com muito carinho</h2>'),
       ('<strong>Delivery</strong>','<strong>Entrega e retirada</strong>'),
       ('<span>Loja delivery</span>','<span>'+ENDER+'</span>'),('Loja delivery',ENDER),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafinha de 300 ml grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí Flow é o açaí na garrafinha cremoso, feito com muito carinho em Antonina - PR. Escolha o tamanho (300 ml ou 500 ml), turbine com banana ou morango e adicione ovomaltine, leite Ninho ou paçoca. Entrega e retirada, aberto 24 horas. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
