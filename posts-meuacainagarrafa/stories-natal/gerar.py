@@ -138,7 +138,7 @@ b=[bottle(i) for i in (9,13,14)]
 xs=[70,380,690];ys=[800,760,800]
 for (n,c),x,yy in zip(b,xs,ys):card(im,x,yy,320,640,n,c,40,GOLD,8)
 for t,x,yy in zip(['Tentação','Três leite','Nutella + Ovomaltine'],xs,ys):
-    pill(im,x+160,yy+668,t if len(t)<12 else 'Nutella+Ovo',34,RED,px=26,py=14)
+    pill(im,x+160,yy+668,t if len(t)<12 else 'Nutella + Ovomaltine',28,RED,px=22,py=14)
 y=pill(im,W/2,1560,'Peça já pelo cardápio digital',50,GRN)
 sticker_slot(im,1750,'COLE O LINK AQUI',120,700)
 save(im,'story-3-natal-especiais.jpg')
