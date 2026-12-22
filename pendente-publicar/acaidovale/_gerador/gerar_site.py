@@ -43,29 +43,39 @@ for i,tam in enumerate(['200 ml','300 ml','500 ml']):
     for k,n,d,sz in SAB:
         pr=dict(sz)[tam]
         PROD.append(dict(k=k+'-'+tam[:3],n=n+' · '+tam,p=float(pr),c='Açaí '+tam,d=d,o=[],av=True))
-# fotos enviadas pelo dono (altas, 1040x2256): a garrafa inteira cabe num quadrado. Os lados são completados com o próprio fundo
-# da foto (faixa do fundo espelhada, sem desfoque). (topo, base, esquerda, direita) = onde está a garrafa, em pixels da foto.
-EXT={'tradicional-300':(733,1844,297,673),'mousse-maracuja-300':(333,1980,252,797),'avela-mousse-300':(327,1975,252,797),
- 'tradicional-500':(271,2076,232,808),'mousse-maracuja-500':(321,2030,249,786),'avela-mousse-500':(276,2087,229,808)}
-CROP={'mousse-maracuja-200':241,'avela-mousse-200':261,'tradicional-200':256}  # início (y) do quadrado recortado
+# fotos enviadas pelo dono. Cada foto vira um quadrado em que a garrafa ocupa uma fração da altura que depende do tamanho
+# (500 ml maior que 300 ml, maior que 200 ml), para dar para ver que a de 500 ml é a maior. Os lados e as sobras são completados
+# com o próprio fundo da foto (faixa do fundo espelhada, sem desfoque).
+# k -> (topo, base, esquerda, direita da garrafa na foto, em pixels)
+BOX={'tradicional-200':(420,1500,515,895),'mousse-maracuja-200':(400,1490,523,885),'avela-mousse-200':(418,1510,528,884),
+ 'tradicional-300':(733,1844,297,673),'mousse-maracuja-300':(333,1980,252,797),'avela-mousse-300':(327,1975,252,797),
+ 'tradicional-500':(50,1710,455,935),'avela-mousse-500':(85,1695,455,945),'mousse-maracuja-500':(85,1700,455,935)}
+FILL={'200':0.70,'300':0.84,'500':0.97}   # altura da garrafa / altura do quadrado
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
+def _edge(a,pad,pr,l,r,W_):
+    import numpy as np
+    Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1) if pad>0 else a[:,:0]
+    Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1) if pr>0 else a[:,:0]
+    return np.concatenate([Lp,a,Rp],1)
 def foto(chave,f):
     import os
     import numpy as np
     src=H+'/fontes/foto_%s.jpg'%chave
-    if chave in CROP and os.path.exists(src):   # foto já quase quadrada (4:5): só recorta um quadrado, sem completar nada
-        im=Image.open(src).convert('RGB');W_=im.width;y0=CROP[chave];out=im.crop((0,y0,W_,y0+W_)).resize((1000,1000),Image.LANCZOS)
-        n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
-    if chave not in EXT or not os.path.exists(src):return 'fotos/p_logo.jpg'
-    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=EXT[chave];h=b-t;S=min(int(h*1.08),H_);y0=max(0,min(H_-S,t-(S-h)//2))
-    a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
-    if pad>0 or pr>0:
-        Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1) if pad>0 else a[:,:0]
-        Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1) if pr>0 else a[:,:0]
-        a=np.concatenate([Lp,a,Rp],1)
+    if chave not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];h=b-t;fill=FILL[chave[-3:]]
+    S=int(h/fill);cy=(t+b)//2
+    # altura: usa a foto toda se o quadrado for maior que ela (completa em cima/embaixo com o próprio fundo espelhado)
+    a=np.array(im);top=cy-S//2
+    if top<0 or top+S>H_:
+        padt=max(0,-top);padb=max(0,top+S-H_);a=np.pad(a,((padt,padb),(0,0),(0,0)),mode='reflect');top+=padt
+    a=a[top:top+S]
+    pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
+    if pad>0 or pr>0:a=_edge(a,pad,pr,l-25,r+25,W_)
+    elif S<W_:
+        x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
     out=Image.fromarray(a).resize((1000,1000),Image.LANCZOS)
-    n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
+    n='p_%s-3.jpg'%chave;save(n,out,90);return 'fotos/'+n
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=True))
