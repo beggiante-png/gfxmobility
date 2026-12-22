@@ -51,7 +51,7 @@ for tam,pr in (('300 ml',18),('500 ml',28),('700 ml',33)):
     PROD.append(dict(k='copo-%s'%tam[:3],n='Açaí no copo · %s'%tam,p=float(pr),c=CT3,d='Açaí no copo de %s com até 3 acompanhamentos à sua escolha (complementos ou frutas). Adicionais: Nutella R$ 5,00 e KitKat e Ovomaltine R$ 4,00.'%tam,o=grupos_copo(),av=True))
 # fotos de cada sabor enviadas pelo dono (garrafa inteira no quadrado, lados completados com o próprio fundo da foto): (topo, base, esquerda, direita)
 ALIAS={'ninho-nutella-300':'ninho-nutella-500','nutella-300':'nutella-500'}
-BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(40,1500,405,885),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(115,1685,445,965),'nutella-500':(145,1630,410,890),'ovomaltine-500':(110,1665,445,950),'ovomaltine-300':(110,1660,448,946),'kitkat-300':(365,1595,500,895),'morango-300':(235,1605,480,920),'kitkat-500':(135,1675,460,950),'maracuja-500':(85,1320,440,955),'ninho-lc-500':(180,1640,435,970)}
+BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(40,1500,405,885),'ninho-lc-300':(165,1595,465,935),'ninho-nutella-500':(115,1685,445,965),'nutella-500':(145,1630,410,890),'ovomaltine-500':(110,1665,445,950),'ovomaltine-300':(110,1660,448,946),'kitkat-300':(365,1595,500,895),'morango-300':(235,1605,480,920),'kitkat-500':(135,1675,460,950),'maracuja-500':(85,1320,440,955),'ninho-lc-500':(85,1675,465,935)}
 def foto(chave,f):
     k=chave[4:]
     src=ALIAS.get(k,k) if chave.startswith('gar-') else k
@@ -67,14 +67,14 @@ def foto(chave,f):
         l-=25;r+=25
         if pad>0 or pr>0:
             Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
-        n='p_%s-9.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
+        n='p_%s-10.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     if chave.startswith('copo-'):
         fill={'300':0.72,'500':0.86,'700':0.97}[chave[5:8]]
         cp=Image.open(H+'/fontes/copo.jpg').convert('RGB');S=900;hh=int(S*fill);ww=int(cp.width*hh/cp.height);cp=cp.resize((ww,hh),Image.LANCZOS)
         cv=Image.new('RGB',(S,S),(22,6,34));m=Image.new('L',cp.size,255);dm=ImageDraw.Draw(m)
         for q in range(24):
             v=int(255*q/24);dm.rectangle((q,q,cp.width-1-q,cp.height-1-q),outline=v)
-        cv.paste(cp,((S-ww)//2,S-hh-int(S*0.04)),m);n='p_%s-9.jpg'%chave;save(n,cv,88);return 'fotos/'+n
+        cv.paste(cp,((S-ww)//2,S-hh-int(S*0.04)),m);n='p_%s-10.jpg'%chave;save(n,cv,88);return 'fotos/'+n
     # recorte da foto do cardápio (garrafa ou copo) num quadrado, com o fundo roxo escuro do cardápio nas sobras
     arq='garrafa' if chave.startswith('gar-') else 'copo'
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');S=int(max(im.size)*1.06);bg=Image.new('RGB',(S,S),(22,6,34));bg.paste(im,((S-im.width)//2,(S-im.height)//2))
