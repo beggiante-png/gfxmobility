@@ -47,7 +47,7 @@ for i,tam in enumerate(['200 ml','300 ml','500 ml']):
 # da foto (faixa do fundo espelhada, sem desfoque). (topo, base, esquerda, direita) = onde está a garrafa, em pixels da foto.
 EXT={'tradicional-300':(733,1844,297,673),'mousse-maracuja-300':(333,1980,252,797),'avela-mousse-300':(327,1975,252,797),
  'tradicional-500':(271,2076,232,808),'mousse-maracuja-500':(321,2030,249,786),'avela-mousse-500':(276,2087,229,808)}
-CROP={'mousse-maracuja-200':241,'avela-mousse-200':261}  # início (y) do quadrado recortado
+CROP={'mousse-maracuja-200':241,'avela-mousse-200':261,'tradicional-200':256}  # início (y) do quadrado recortado
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
