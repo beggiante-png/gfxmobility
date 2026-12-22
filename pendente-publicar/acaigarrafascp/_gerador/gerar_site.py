@@ -43,7 +43,27 @@ SAB=[('classico','Clássico Cremoso','com leite em pó e leite condensado.'),
 PROD=[]
 for cat,pr,sz,G in [(C5,24,'500 ml',G5),(C3,19,'300 ml',G3)]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d=G+d,o=[],av=True))
-def foto(chave,f):return 'fotos/p_logo.jpg'
+# fotos enviadas pelo dono: a garrafa inteira cabe no quadrado e a de 500 ml aparece maior que a de 300 ml. Os lados e as sobras
+# são completados com o próprio fundo da foto (faixa do fundo espelhada, sem desfoque).
+# sabor -> (arquivo, (topo, base, esquerda, direita) da garrafa em pixels da foto)
+BOX={'prestigio':('prestigio',(85,1485,385,905)),'ovomaltine':('ovomaltine',(150,1590,465,925))}
+FILL={'500':0.97,'300':0.90}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
+def foto(chave,f):
+    import os
+    import numpy as np
+    sab,tam=chave.rsplit('-',1)
+    if sab not in BOX:return 'fotos/p_logo.jpg'
+    arq,(t,b,l,r)=BOX[sab];im=Image.open(H+'/fontes/foto_%s.jpg'%arq).convert('RGB');W_,H_=im.size;h=b-t;S=int(h/FILL[tam]);cy=(t+b)//2
+    a=np.array(im);top=cy-S//2
+    if top<0 or top+S>H_:
+        padt=max(0,-top);padb=max(0,top+S-H_);a=np.pad(a,((padt,padb),(0,0),(0,0)),mode='reflect');top+=padt
+    a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l-=25;r+=25
+    if pad>0 or pr>0:
+        Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+    out=Image.fromarray(a).resize((900,900),Image.LANCZOS);n='p_%s.jpg'%chave;save(n,out,90);return 'fotos/'+n
+
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
