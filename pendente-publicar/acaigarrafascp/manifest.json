@@ -38,6 +38,16 @@
    "size": 48252
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-300-2.jpg",
+   "sha": "2d7c633bda45f7dfb055165f3bd418b53dffaa33",
+   "size": 180479
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-500-2.jpg",
+   "sha": "e92e5d570282264a7aa0d9b552a514867fdead44",
+   "size": 177037
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ovomaltine-300-2.jpg",
    "sha": "815c8f499acd8063eda294b66cfdb615f2fb7681",
    "size": 184008
@@ -79,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "c72a12c4c5867cfff05ddadde83d29c0f75d8af8",
-   "size": 182608
+   "sha": "589c4a41787407df5a535204da9d6e42b0be60e8",
+   "size": 182668
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "2f475c2b6937117b3d6e0f01c99a97bfb1614205",
-   "size": 198698
+   "sha": "542176ef475d1f45819bc0663de622b45f769881",
+   "size": 198728
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
