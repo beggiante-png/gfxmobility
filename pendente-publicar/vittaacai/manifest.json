@@ -58,6 +58,11 @@
    "size": 198957
   },
   {
+   "file": ".vercel/output/static/fotos/p_gar-nutella-500.jpg",
+   "sha": "7733b7241cc3089709add607881a37458fe3d84b",
+   "size": 202190
+  },
+  {
    "file": ".vercel/output/static/fotos/p_garrafa.jpg",
    "sha": "773020edf0243616e3821fb67f6ddaf35808a22a",
    "size": 71793
@@ -89,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "d21ff9c5f87b24c9fac79095aca73b13c1926bb1",
-   "size": 192113
+   "sha": "482577b4e6f7095808a94c8d923e7447bc06a9ab",
+   "size": 192129
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -104,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "03c7ad4ded5c66e937a0e08ebc776dbcc512d668",
-   "size": 203686
+   "sha": "c9bece6405a5b0c8e9825d07a62849bda5151a42",
+   "size": 203694
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

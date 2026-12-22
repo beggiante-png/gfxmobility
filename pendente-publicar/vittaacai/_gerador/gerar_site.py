@@ -50,7 +50,7 @@ for tam,pr,ct in (('300 ml',15,CT1),('500 ml',25,CT2)):
 for tam,pr in (('300 ml',18),('500 ml',28),('700 ml',33)):
     PROD.append(dict(k='copo-%s'%tam[:3],n='Açaí no copo · %s'%tam,p=float(pr),c=CT3,d='Açaí no copo de %s com até 3 acompanhamentos à sua escolha (complementos ou frutas). Adicionais: Nutella R$ 5,00 e KitKat e Ovomaltine R$ 4,00.'%tam,o=grupos_copo(),av=True))
 # fotos de cada sabor enviadas pelo dono (garrafa inteira no quadrado, lados completados com o próprio fundo da foto): (topo, base, esquerda, direita)
-BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(235,1610,480,925),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(230,1610,485,920)}
+BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(235,1610,480,925),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(230,1610,485,920),'nutella-500':(195,1605,470,925)}
 def foto(chave,f):
     k=chave[4:]
     if chave.startswith('gar-') and k in BOXV:
