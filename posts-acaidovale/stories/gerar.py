@@ -151,13 +151,12 @@ foot(im,1850);save(im,'story-3-estamos-abertos.jpg')
 
 # 4 — estamos encerrando (sem convite para pedir: a loja já fechou)
 im=bg(4);corner(im);lights(im,0,30)
-logo(im,W/2,250,190)
-y=txt(im,'ESTAMOS',W/2,480,110,WH)
+y=txt(im,'ESTAMOS',W/2,300,110,WH)
 y=txt(im,'ENCERRANDO',W/2,y+0,140,YEL)
 y=txt(im,'por hoje!',W/2,y+0,100,WH)
 y=pill(im,W/2,y+30,'Obrigado pela preferência!',50,GRN)
-sq(im,prod('avela-mousse','500'),320,y+40,440,50,GOLD,9)
-yy=y+40+440+40
+logo(im,W/2,y+40,480)
+yy=y+40+480+40
 shadow(im,(110,yy,970,yy+290),50,10,14,110);d=ImageDraw.Draw(im);d.rounded_rectangle((110,yy,970,yy+290),50,fill=(255,255,255,240))
 for t_,sz,fw,dy,col in (('Amanhã voltamos!',60,'ExtraBold',32,(70,10,110)),('Seg a qui 15h–20h · Sex 15h–21h',34,'SemiBold',128,(90,60,110)),('Sáb 10h–18h · Dom 9h–18h',34,'SemiBold',180,(90,60,110))):
     f_=F(sz,fw);d.text((W/2-d.textlength(t_,font=f_)/2,yy+dy),t_,font=f_,fill=col)
