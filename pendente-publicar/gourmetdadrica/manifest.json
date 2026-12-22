@@ -123,9 +123,14 @@
    "size": 139939
   },
   {
-   "file": ".vercel/output/static/fotos/p_geladinhos.jpg",
-   "sha": "5842323e9a4fb4eab8b8d1c0347640dae5d2b144",
-   "size": 65730
+   "file": ".vercel/output/static/fotos/p_gel-prestigio.jpg",
+   "sha": "79f051da3bd102d470b9f4811ea04a738246aa6d",
+   "size": 145507
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gel-pudim.jpg",
+   "sha": "5f339928af66e9bb6891fadbff995d048a8eb307",
+   "size": 113420
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -154,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "20d3e1b1473f726b06186690db6cfad9f3fa2bd4",
-   "size": 195847
+   "sha": "9c5a1b4f769f4f9cdc910004be068ace6b766238",
+   "size": 195851
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -169,8 +174,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "1b57bcdbf58ff0167b916930cd0c014bba5057ea",
-   "size": 205124
+   "sha": "49705c7de9bf2d9c3178ba1e3f63ff8c89df9772",
+   "size": 205126
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
