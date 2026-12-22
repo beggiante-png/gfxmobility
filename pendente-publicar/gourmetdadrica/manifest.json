@@ -1,0 +1,106 @@
+{
+ "name": "gourmetdadrica",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "76b391b1061d7167ca85fdcf49f4acb22741c25b",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "76b391b1061d7167ca85fdcf49f4acb22741c25b",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "fa10332eaf4af50fa4cd368bd74a00852d3e568c",
+   "size": 145662
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "35022e8b1ba51450ca619e3bb91745fb426f6770",
+   "size": 148353
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "478226c6e7cbb0aa6dad0aaf4f006f6cd94414ef",
+   "size": 442252
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo.jpg",
+   "sha": "a9dcd87bb3832cd8cb1d0ce6bde3ee340add2848",
+   "size": 92902
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_garrafa.jpg",
+   "sha": "0bc44b8764d6ad4e3ca6240ff62e04fc7413b8b0",
+   "size": 69418
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_geladinhos.jpg",
+   "sha": "5842323e9a4fb4eab8b8d1c0347640dae5d2b144",
+   "size": 65730
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "00dfdd16aef1c295b08bc9802c2c5b3640b95a2f",
+   "size": 88199
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "4a81f1d5e7e9cf4ebfcd8c0996e696d0edafbace",
+   "size": 130105
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "8055ca9e09fc1c26bf8caa2a7f3ba9c62a9467b8",
+   "size": 59682
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "f01092681bd8195f0bbda78140466b103c121f77",
+   "size": 333268
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "427e5f28ffe611dbc8400884674524e43248a88e",
+   "size": 202850
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "3ab3a7a226ec9ad53e27d7229871e5bd23ee9c81",
+   "size": 195525
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "b2599bfca33d01adf5f02f8f1bf37fee3c26b25a",
+   "size": 686
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "5ded4d135072f1379e18d97bf22748c34bc9f0af",
+   "size": 1203
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "d82d293944a7e3fe6a2e891383deeff2491f95bf",
+   "size": 204963
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "f67743491972201173049ef4aa17dd51831173c4",
+   "size": 742
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "66e5406d826ede0af24ade11cbd13bf02f7d3017",
+   "size": 1041
+  }
+ ]
+}
