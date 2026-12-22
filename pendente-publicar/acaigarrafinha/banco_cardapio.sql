@@ -1,0 +1,2 @@
+-- Açaí na Garrafinha (Jacobina-BA): cardápio inicial (sabor de paçoca). Pode rodar mais de uma vez (só preenche se ainda estiver vazio).
+update public.gfn_store set products = $j$[{"id": "24bbc4ff-0d94-58fb-8ad1-8c91c87022c1", "name": "Açaí na garrafinha de paçoca", "description": "Açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e banana, com paçoca.", "price": 15.0, "category": "Açaí na garrafinha", "image": "fotos/p_pacoca.jpg", "available": true}]$j$::jsonb, updated_at = now() where id and (products is null or jsonb_array_length(products) = 0);
