@@ -38,27 +38,37 @@
    "size": 93087
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-maracuja-300.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-maracuja-300-2.jpg",
    "sha": "b451120463832a2c95f68e1acaa50e4390fda1de",
    "size": 215394
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-morango-500.jpg",
-   "sha": "cd23fe5c820e8cfe70d0f8ecc4e9008538b6e83b",
-   "size": 215417
+   "file": ".vercel/output/static/fotos/p_gar-maracuja-500-2.jpg",
+   "sha": "0cd7702aaca928d8ef45cadeb3a611d06b51a51e",
+   "size": 204325
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-lc-300.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-morango-500-2.jpg",
+   "sha": "964623f2573aa976f7b08e698e0434f1ffb7a024",
+   "size": 201816
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ninho-lc-300-2.jpg",
    "sha": "fbe992c92eb477f5454d9d4cb0fef9354dfbb367",
    "size": 213675
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-nutella-500.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-ninho-lc-500-2.jpg",
+   "sha": "353ce4a6531eac11d793974c05aec417133254ee",
+   "size": 196685
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ninho-nutella-500-2.jpg",
    "sha": "f4dd7e6a78c5e54574b9951ea9f9ee51ff413187",
    "size": 198957
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-nutella-500.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-nutella-500-2.jpg",
    "sha": "7733b7241cc3089709add607881a37458fe3d84b",
    "size": 202190
   },
@@ -94,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "482577b4e6f7095808a94c8d923e7447bc06a9ab",
-   "size": 192129
+   "sha": "e8553509c126b7db2ea70c291c05198689a5e746",
+   "size": 192193
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -109,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "c9bece6405a5b0c8e9825d07a62849bda5151a42",
-   "size": 203694
+   "sha": "a3ed501a4df5d408a250a24f5d8be57a44a633af",
+   "size": 203726
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

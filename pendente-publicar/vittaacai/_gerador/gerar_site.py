@@ -50,7 +50,7 @@ for tam,pr,ct in (('300 ml',15,CT1),('500 ml',25,CT2)):
 for tam,pr in (('300 ml',18),('500 ml',28),('700 ml',33)):
     PROD.append(dict(k='copo-%s'%tam[:3],n='Açaí no copo · %s'%tam,p=float(pr),c=CT3,d='Açaí no copo de %s com até 3 acompanhamentos à sua escolha (complementos ou frutas). Adicionais: Nutella R$ 5,00 e KitKat e Ovomaltine R$ 4,00.'%tam,o=grupos_copo(),av=True))
 # fotos de cada sabor enviadas pelo dono (garrafa inteira no quadrado, lados completados com o próprio fundo da foto): (topo, base, esquerda, direita)
-BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(235,1610,480,925),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(230,1610,485,920),'nutella-500':(195,1605,470,925)}
+BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(40,1500,405,885),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(230,1610,485,920),'nutella-500':(195,1605,470,925),'maracuja-500':(85,1320,440,955),'ninho-lc-500':(180,1640,435,970)}
 def foto(chave,f):
     k=chave[4:]
     if chave.startswith('gar-') and k in BOXV:
@@ -62,7 +62,7 @@ def foto(chave,f):
         l-=25;r+=25
         if pad>0 or pr>0:
             Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
-        n='p_%s.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
+        n='p_%s-2.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     # recorte da foto do cardápio (garrafa ou copo) num quadrado, com o fundo roxo escuro do cardápio nas sobras
     arq='garrafa' if chave.startswith('gar-') else 'copo'
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');S=int(max(im.size)*1.06);bg=Image.new('RGB',(S,S),(22,6,34));bg.paste(im,((S-im.width)//2,(S-im.height)//2))
