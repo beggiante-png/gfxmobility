@@ -38,6 +38,11 @@
    "size": 94944
   },
   {
+   "file": ".vercel/output/static/fotos/p_mousse-morango-nutella.jpg",
+   "sha": "a761df4d69fd5f9d91edeb266f0fc2f9ac4506f6",
+   "size": 190008
+  },
+  {
    "file": ".vercel/output/static/fotos/p_pacoca.jpg",
    "sha": "5d3ead76994c07eb987b6327585998d032dcd3ed",
    "size": 204930
@@ -64,8 +69,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "fb8153e1f95e4742c0307f9bbb53e68518d56b81",
-   "size": 165687
+   "sha": "6eecd2fc3686636d71ede744af29f38ae66d6b84",
+   "size": 167225
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +84,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "c003c05b3c755f7700ba1d62997a5583d2baac34",
-   "size": 192961
+   "sha": "014d2184d2bec708c6c04bffef9115ba6c14d535",
+   "size": 193497
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

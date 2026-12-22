@@ -30,13 +30,14 @@ ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
 # ---------- cardápio
-# cardápio: por enquanto só o sabor de paçoca (R$ 15,00); os outros sabores entram quando o dono mandar
+# cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 G='Açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e banana, '
 CT='Açaí na garrafinha'
-PROD=[dict(k='pacoca',n='Açaí na garrafinha de paçoca',p=15.0,c=CT,d=G+'com paçoca.',o=[],av=True)]
+PROD=[dict(k='pacoca',n='Açaí com creme de paçoca',p=15.0,c=CT,d=G+'com creme de paçoca.',o=[],av=True),
+ dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True)]
 # foto enviada pelo dono (alta, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa do fundo da própria
 # foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
-BOX={'pacoca':(150,1645,470,950)}
+BOX={'pacoca':(150,1645,470,950),'mousse-morango-nutella':(245,1650,485,925)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
@@ -109,7 +110,7 @@ def sql(src,dst):
 sql('banco_aplicado.sql','banco.sql');sql('banco_acesso_aplicado.sql','banco_acesso.sql');sql('banco_automacao.sql','banco_automacao.sql');sql('banco_automacao2.sql','banco_automacao2.sql')
 sql('push/01-tabela-e-funcoes.sql','push/01-tabela-e-funcoes.sql');sql('push/02-gatilho.sql','push/02-gatilho.sql');sql('push/funcao-gar-push.ts','push/funcao-gfn-push.ts')
 prods=[{"id":x['id'],"name":x['n'],"description":x['d'],"price":x['p'],"category":x['c'],"image":x['img'],"available":x['av']} for x in P]
-open(DST+'banco_cardapio.sql','w',encoding='utf8').write("-- Açaí na Garrafinha (Jacobina-BA): cardápio inicial (sabor de paçoca). Pode rodar mais de uma vez (só preenche se ainda estiver vazio).\nupdate public.gfn_store set products = $j$%s$j$::jsonb, updated_at = now() where id and (products is null or jsonb_array_length(products) = 0);\n"%json.dumps(prods,ensure_ascii=False))
+open(DST+'banco_cardapio.sql','w',encoding='utf8').write("-- Açaí na Garrafinha (Jacobina-BA): cardápio inicial (creme de paçoca e mousse de morango com Nutella). Pode rodar mais de uma vez (só preenche se ainda estiver vazio).\nupdate public.gfn_store set products = $j$%s$j$::jsonb, updated_at = now() where id and (products is null or jsonb_array_length(products) = 0);\n"%json.dumps(prods,ensure_ascii=False))
 # ---------- manifest
 base=DST+'alterados/';fl=[]
 for root,_,fs in os.walk(base):
