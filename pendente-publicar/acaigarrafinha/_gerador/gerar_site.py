@@ -31,13 +31,13 @@ for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+90
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
-G='Açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e banana, '
+G='Açaí na garrafinha de 500 ml, preparado com muito carinho: açaí cremoso, leite e banana, '
 CT='Açaí na garrafinha'
-PROD=[dict(k='pacoca',n='Açaí com creme de paçoca',p=15.0,c=CT,d=G+'com creme de paçoca.',o=[],av=True),
- dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True),
- dict(k='ninho',n='Açaí com creme de ninho',p=15.0,c=CT,d=G+'com creme de ninho.',o=[],av=True),
- dict(k='oreo',n='Açaí com creme de Oreo',p=15.0,c=CT,d=G+'com creme de Oreo.',o=[],av=True),
- dict(k='nutella',n='Açaí com Nutella',p=15.0,c=CT,d=G+'com Nutella.',o=[],av=True)]
+PROD=[dict(k='pacoca',n='Açaí com creme de paçoca · 500 ml',p=15.0,c=CT,d=G+'com creme de paçoca.',o=[],av=True),
+ dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella · 500 ml',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True),
+ dict(k='ninho',n='Açaí com creme de ninho · 500 ml',p=15.0,c=CT,d=G+'com creme de ninho.',o=[],av=True),
+ dict(k='oreo',n='Açaí com creme de Oreo · 500 ml',p=15.0,c=CT,d=G+'com creme de Oreo.',o=[],av=True),
+ dict(k='nutella',n='Açaí com Nutella · 500 ml',p=15.0,c=CT,d=G+'com Nutella.',o=[],av=True)]
 # foto enviada pelo dono (alta, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa do fundo da própria
 # foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
 BOX={'pacoca':(150,1645,470,950),'mousse-morango-nutella':(245,1650,485,925),'ninho':(150,1675,485,950),'oreo':(250,1620,490,930),'nutella':(195,1660,488,930)}
@@ -61,7 +61,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e banana. Delivery em Jacobina - BA. Peça pelo site.'
+DESC='açaí na garrafinha de 500 ml, preparado com muito carinho: açaí cremoso, leite e banana. Delivery em Jacobina - BA. Peça pelo site.'
 HORA='Todos os dias das 9h às 18h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
