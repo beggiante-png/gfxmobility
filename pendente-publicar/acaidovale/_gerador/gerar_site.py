@@ -39,8 +39,10 @@ SAB=[('tradicional','Açaí tradicional','Açaí cremoso e geladinho com leite e
 ('mousse-maracuja','Açaí com mousse de maracujá','Açaí cremoso e geladinho com mousse de maracujá.',[('200 ml',14),('300 ml',22),('500 ml',25)]),
 ('avela-mousse','Açaí com creme de avelã e mousse de maracujá','Açaí cremoso e geladinho com creme de avelã e mousse de maracujá.',[('200 ml',16.9),('300 ml',26),('500 ml',28)])]
 PROD=[]
-for k,n,d,sz in SAB:
-    PROD.append(dict(k=k,n=n,p=float(sz[0][1]),c=CT,d=d+' '+' · '.join('%s R$ %s'%(l,brlv(p)) for l,p in sz),o=[tamanho(sz)],av=True))
+for i,tam in enumerate(['200 ml','300 ml','500 ml']):
+    for k,n,d,sz in SAB:
+        pr=dict(sz)[tam]
+        PROD.append(dict(k=k+'-'+tam[:3],n=n+' · '+tam,p=float(pr),c='Açaí '+tam,d=d,o=[],av=True))
 def foto(chave,f):return 'fotos/p_logo.jpg'
 P=[]
 for x in PROD:
