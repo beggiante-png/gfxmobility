@@ -43,6 +43,11 @@
    "size": 190008
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho.jpg",
+   "sha": "a9698d9a26e390b1af2fb6f84cb705743d4b0c58",
+   "size": 176313
+  },
+  {
    "file": ".vercel/output/static/fotos/p_pacoca.jpg",
    "sha": "5d3ead76994c07eb987b6327585998d032dcd3ed",
    "size": 204930
@@ -69,8 +74,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "6eecd2fc3686636d71ede744af29f38ae66d6b84",
-   "size": 167225
+   "sha": "93f1b4aaa30d1fcde2afa748325ee8eef7066b71",
+   "size": 168546
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -84,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "014d2184d2bec708c6c04bffef9115ba6c14d535",
-   "size": 193497
+   "sha": "bc577c95f06238fe9e4464ffd007cbde5d290026",
+   "size": 193955
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

@@ -34,10 +34,11 @@ B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANC
 G='Açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e banana, '
 CT='Açaí na garrafinha'
 PROD=[dict(k='pacoca',n='Açaí com creme de paçoca',p=15.0,c=CT,d=G+'com creme de paçoca.',o=[],av=True),
- dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True)]
+ dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True),
+ dict(k='ninho',n='Açaí com ninho',p=15.0,c=CT,d=G+'com leite Ninho.',o=[],av=True)]
 # foto enviada pelo dono (alta, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa do fundo da própria
 # foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
-BOX={'pacoca':(150,1645,470,950),'mousse-morango-nutella':(245,1650,485,925)}
+BOX={'pacoca':(150,1645,470,950),'mousse-morango-nutella':(245,1650,485,925),'ninho':(150,1675,485,950)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
