@@ -97,7 +97,7 @@ def sticker_slot(im,cy,label='COLE O LINK AQUI',h=150,w=760):
 def arrow(im,cx,y0,y1,c=YEL):
     d=ImageDraw.Draw(im);d.line((cx,y0,cx,y1-10),fill=c,width=14);d.polygon([(cx-34,y1-40),(cx+34,y1-40),(cx,y1+10)],fill=c)
 def save(im,n):im.convert('RGB').save(H+'/'+n,quality=92,optimize=True);print(n)
-def foot(im,y=1850):txt(im,'WhatsApp (11) 92730-9864  ·  Itaquaquecetuba - SP',W/2,y,32,WH,'SemiBold',False)
+def foot(im,y=1850):txt(im,'@jujuka_doceserefrescos  ·  WhatsApp (11) 92730-9864',W/2,y,32,WH,'SemiBold',False)
 LINK='COLE O LINK AQUI'
 def sq(im,name,x,y,w,r=44,border=GOLD,bw=8):card(im,x,y,w,w,name,None,r,border,bw)
 P=lambda k:'p_%s-2.jpg'%k

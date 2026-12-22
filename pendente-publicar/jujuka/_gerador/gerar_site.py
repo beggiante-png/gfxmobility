@@ -4,7 +4,7 @@ import re,json,os,shutil,uuid,hashlib
 from PIL import Image,ImageDraw,ImageFilter
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/'
 SRC=R+'acaigarrafa/';DST=R+'jujuka/';SS=SRC+'alterados/.vercel/output/static/';OUT=DST+'alterados/.vercel/output/static/'
-NOME='Jujuka Doces e Refrescos';WA='5511927309864';IG=None;PFX='jjk'
+NOME='Jujuka Doces e Refrescos';WA='5511927309864';IG='jujuka_doceserefrescos';PFX='jjk'
 NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5(NS,'jujuka-'+k))
 # ---------- limpa e copia a base (sem o gerador e sem SQL específico do outro site)
 if os.path.exists(DST+'alterados'):shutil.rmtree(DST+'alterados')
@@ -85,8 +85,7 @@ def textos(s):
       ('<span>Loja delivery</span>','<span>'+ENDER+'</span>'),('Loja delivery',ENDER),
       ('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 açaí de garrafa de 300 ml grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<a class="mvp-cta[^"]*" href="https://www\.instagram\.com/acai_na_garrafa088/"[^>]*>.*?</a>','',s,flags=re.S)
-    s=s.replace('acai_na_garrafa088','')
+    s=s.replace('acai_na_garrafa088',IG)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>Está com vontade de adoçar o seu dia e se refrescar com muito sabor? Na Jujuka você encontra doces irresistíveis, refrescos deliciosos e muito carinho e sabor em cada detalhe. Experimente, apaixone-se e descubra o prazer de saborear cada momento! Peça pelo site.</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
