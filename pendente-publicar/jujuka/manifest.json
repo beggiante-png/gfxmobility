@@ -83,9 +83,9 @@
    "size": 63737
   },
   {
-   "file": ".vercel/output/static/fotos/p_tradicional500.jpg",
-   "sha": "31e9d521d475a027845bb2cd783f1c8342c98103",
-   "size": 68093
+   "file": ".vercel/output/static/fotos/p_tradicional500-2.jpg",
+   "sha": "73ae8faa5a4744960737433b0351d7428fecbd47",
+   "size": 153693
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -109,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "5020cea9085dbb02b1dcd1e65480debb7b27fdb9",
-   "size": 177786
+   "sha": "7283d5dea8e50eaaac429fda366ea5e29323f1ba",
+   "size": 177790
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "baa644c12d3089b8be202138168d73a045a64138",
-   "size": 197043
+   "sha": "5fbb0a5a5f303989f79dace16fb8fe3de2a53662",
+   "size": 197045
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

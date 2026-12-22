@@ -46,7 +46,7 @@ PROD=[('tradicional500','Açaí de garrafa Tradicional · 500 ml',20,A5,'Açaí 
 ('bebida-morango-choc','Bebida gourmet de morango com chocolate',18,BG,'Batidinha de morango com chocolate.','bebida_morango_choc')]
 # fotos novas enviadas pelo dono (altas, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa
 # do fundo da própria foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
-BOX={'pacoca300':(100,1645,455,945),'nutella500':(95,1640,485,1050)}
+BOX={'pacoca300':(100,1645,455,945),'nutella500':(95,1640,485,1050),'tradicional500':(55,1705,432,972)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
