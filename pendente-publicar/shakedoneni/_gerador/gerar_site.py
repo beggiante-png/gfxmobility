@@ -42,7 +42,23 @@ def grupos():
             {'id':'ex','name':'Acompanhamento a mais (+ R$ 3,00 cada)','min':0,'max':4,'choices':[{'id':'ex%d'%i,'name':n_,'price':3} for i,n_ in enumerate(ACOMP)]}]
 PROD=[dict(k='tradicional-300',n='Açaí tradicional · 300 ml',p=18.0,c=CT,d='Açaí tradicional de 300 ml com 3 acompanhamentos à sua escolha. Acompanhamento a mais: R$ 3,00.',o=grupos(),av=True),
       dict(k='tradicional-500',n='Açaí tradicional · 500 ml',p=25.0,c=CT,d='Açaí tradicional de 500 ml com 3 acompanhamentos à sua escolha. Acompanhamento a mais: R$ 3,00.',o=grupos(),av=True)]
+CG='Garrafinhas 310 ml';CA='Com Absolut (venda só para maiores de 18 anos)'
+GF=[('nutella', 'Açaí com Nutella', 'com Nutella', (185, 1655, 445, 960)), ('ninho', 'Açaí com leite Ninho', 'com leite Ninho', (180, 1640, 480, 985)), ('ninho-ovomaltine', 'Açaí com leite Ninho e Ovomaltine', 'com leite Ninho e Ovomaltine', (250, 1605, 465, 945)), ('ovomaltine', 'Açaí com Ovomaltine', 'com Ovomaltine', (255, 1560, 495, 960)), ('morango', 'Açaí com morango', 'com morango', (220, 1610, 470, 945)), ('maracuja', 'Açaí com maracujá', 'com maracujá', (190, 1590, 545, 1035)), ('morango-absolut', 'Morango com Absolut', 'de morango com Absolut', (85, 1490, 470, 975)), ('acai-absolut', 'Açaí com Absolut', 'com Absolut', (205, 1640, 465, 945)), ('maracuja-absolut', 'Maracujá com Absolut', 'de maracujá com Absolut', (170, 1640, 465, 945))]
+for k,n,d,_ in GF:
+    alc='Absolut' in n
+    PROD.append(dict(k='gf-'+k,n=n+' · 310 ml',p=17.0,c=CA if alc else CG,d=('Bebida alcoólica, venda proibida para menores de 18 anos. ' if alc else '')+'Garrafinha de 310 ml %s.'%d,o=[],av=True))
+BOXGF={k:b for k,_,_,b in GF}
 def foto(chave,f):
+    if chave.startswith('gf-'):
+        import numpy as np
+        k=chave[3:];t,bt,l,r=BOXGF[k];im=Image.open(H+'/fontes/gf_%s.jpg'%k).convert('RGB');W_,H_=im.size
+        S=min(int((bt-t)/0.93),H_);cy=(t+bt)//2;y0=max(0,min(H_-S,cy-S//2));a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
+        def pp(q,n):
+            i=q%(2*n);return i if i<n else 2*n-1-i
+        l-=25;r+=25
+        if pad>0 or pr>0:
+            Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        n='p_%s.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     # foto dos copos do cardápio, num quadrado com o fundo escuro do próprio cardápio nas sobras (sem desfoque)
     im=Image.open(H+'/fontes/copos.jpg').convert('RGB');S=max(im.size);bg=Image.new('RGB',(S,S),(14,8,10));bg.paste(im,((S-im.width)//2,(S-im.height)//2))
     n='p_copos.jpg';save(n,bg.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n

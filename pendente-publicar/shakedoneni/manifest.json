@@ -38,6 +38,51 @@
    "size": 141245
   },
   {
+   "file": ".vercel/output/static/fotos/p_gf-acai-absolut.jpg",
+   "sha": "7e446a733fc85331d4e368cf45b6e5296db48790",
+   "size": 158749
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-maracuja-absolut.jpg",
+   "sha": "136709d0005cd26fd8bf49d838b19ebedeed83f8",
+   "size": 175267
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-maracuja.jpg",
+   "sha": "d5950ab44dd448a87f2a6dfd362c32e47c793cf5",
+   "size": 191325
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-morango-absolut.jpg",
+   "sha": "2e018646cd4568b5e3061b859bf357f0341b35b3",
+   "size": 175839
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-morango.jpg",
+   "sha": "b67d779d76a36dd5579a77246639e01390f9773b",
+   "size": 193020
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-ninho-ovomaltine.jpg",
+   "sha": "7dc467890e549a9364e90a0406720a9d64066793",
+   "size": 171562
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-ninho.jpg",
+   "sha": "7f999dd640497bc1105d6d9b706e6e4323f88c5d",
+   "size": 186795
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-nutella.jpg",
+   "sha": "effb4b118b79f86098e5919c6e9d5e07b2166460",
+   "size": 191389
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gf-ovomaltine.jpg",
+   "sha": "ed10daaf7b092444e0c9dfb49229ffc50b1df698",
+   "size": 189361
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "23c2f13ba877fc5488cfbdaee5d51ac998ac1af6",
    "size": 36046
@@ -64,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "1a16b41612a7de1fcd535ba4bac4288c5c4e21de",
-   "size": 172664
+   "sha": "e053a04b14b4d01506527e589ad5e6ca18839429",
+   "size": 184848
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "3266c37a77bae61d211e719b765972035f9fb153",
-   "size": 198901
+   "sha": "97492d78b40ae89b0d9d001febcd080d8db486ea",
+   "size": 203079
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
