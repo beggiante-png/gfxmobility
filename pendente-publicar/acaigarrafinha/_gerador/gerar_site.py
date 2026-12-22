@@ -35,7 +35,7 @@ G='Açaí na garrafinha, preparado com muito carinho: açaí cremoso, leite e ba
 CT='Açaí na garrafinha'
 PROD=[dict(k='pacoca',n='Açaí com creme de paçoca',p=15.0,c=CT,d=G+'com creme de paçoca.',o=[],av=True),
  dict(k='mousse-morango-nutella',n='Açaí com mousse de morango e Nutella',p=15.0,c=CT,d=G+'com mousse de morango e Nutella.',o=[],av=True),
- dict(k='ninho',n='Açaí com ninho',p=15.0,c=CT,d=G+'com leite Ninho.',o=[],av=True)]
+ dict(k='ninho',n='Açaí com creme de ninho',p=15.0,c=CT,d=G+'com creme de ninho.',o=[],av=True)]
 # foto enviada pelo dono (alta, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa do fundo da própria
 # foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
 BOX={'pacoca':(150,1645,470,950),'mousse-morango-nutella':(245,1650,485,925),'ninho':(150,1675,485,950)}
