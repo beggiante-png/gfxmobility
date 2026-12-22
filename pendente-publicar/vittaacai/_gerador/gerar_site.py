@@ -49,7 +49,20 @@ for tam,pr,ct in (('300 ml',15,CT1),('500 ml',25,CT2)):
         PROD.append(dict(k='gar-%s-%s'%(k,tam[:3]),n='Açaí na garrafa · %s · %s'%(n,tam),p=float(pr),c=ct,d='Açaí na garrafa de %s sabor %s. Mais sabor em cada colher!'%(tam,n.lower()),o=[],av=True))
 for tam,pr in (('300 ml',18),('500 ml',28),('700 ml',33)):
     PROD.append(dict(k='copo-%s'%tam[:3],n='Açaí no copo · %s'%tam,p=float(pr),c=CT3,d='Açaí no copo de %s com até 3 acompanhamentos à sua escolha (complementos ou frutas). Adicionais: Nutella R$ 5,00 e KitKat e Ovomaltine R$ 4,00.'%tam,o=grupos_copo(),av=True))
+# fotos de cada sabor enviadas pelo dono (garrafa inteira no quadrado, lados completados com o próprio fundo da foto): (topo, base, esquerda, direita)
+BOXV={'maracuja-300':(150,1675,450,945),'morango-500':(235,1610,480,925),'ninho-lc-300':(170,1665,465,940),'ninho-nutella-500':(230,1610,485,920)}
 def foto(chave,f):
+    k=chave[4:]
+    if chave.startswith('gar-') and k in BOXV:
+        import numpy as np
+        t,bt,l,r=BOXV[k];im=Image.open(H+'/fontes/gf_%s.jpg'%k).convert('RGB');W_,H_=im.size
+        S=min(int((bt-t)/0.93),H_);cy=(t+bt)//2;y0=max(0,min(H_-S,cy-S//2));a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
+        def pp(q,n):
+            i=q%(2*n);return i if i<n else 2*n-1-i
+        l-=25;r+=25
+        if pad>0 or pr>0:
+            Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        n='p_%s.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     # recorte da foto do cardápio (garrafa ou copo) num quadrado, com o fundo roxo escuro do cardápio nas sobras
     arq='garrafa' if chave.startswith('gar-') else 'copo'
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');S=int(max(im.size)*1.06);bg=Image.new('RGB',(S,S),(22,6,34));bg.paste(im,((S-im.width)//2,(S-im.height)//2))
