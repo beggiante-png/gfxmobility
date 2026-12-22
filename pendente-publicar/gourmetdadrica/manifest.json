@@ -38,24 +38,44 @@
    "size": 92902
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-morango-300-3.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-banana-300-4.jpg",
+   "sha": "400c6a82a04e55dd0c500ac748c1a21cd6ae0273",
+   "size": 157902
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-banana-500-4.jpg",
+   "sha": "40221325a2b942774ca635294968a44b59f8087b",
+   "size": 155615
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-morango-300-4.jpg",
    "sha": "735ac902f9c988b42805f14d202b67bac73dbdf0",
    "size": 150792
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-morango-500-3.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-morango-500-4.jpg",
    "sha": "63c4672ad3b30fc215530d6a55189d242da4deca",
    "size": 145904
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-300-3.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-ninho-300-4.jpg",
    "sha": "244997d57a5188b804d08f36127c6fbb0ded6d8d",
    "size": 153096
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-500-3.jpg",
+   "file": ".vercel/output/static/fotos/p_gar-ninho-500-4.jpg",
    "sha": "b12acbcab8a8f932268f6cca89fa5c6c31dbb0ac",
    "size": 152399
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-pacoca-300-4.jpg",
+   "sha": "8e042edf8db40583f5279c8db5c0639fd1a40c5e",
+   "size": 152304
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-pacoca-500-4.jpg",
+   "sha": "f0f486adcba4ce0e74278ba7f3fa1e5c510e5738",
+   "size": 154304
   },
   {
    "file": ".vercel/output/static/fotos/p_garrafa.jpg",
@@ -94,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "daf1fb8ae705013cab22cb2292d6f1454d1e06e0",
-   "size": 195597
+   "sha": "e17ca0c2113d7018db9926b3ed619ca25c7c0783",
+   "size": 195669
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -109,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "9eda07dcf2305c35230f003148db12aefb2fe200",
-   "size": 204999
+   "sha": "70ebe490c3744a0e59d49da00768c0a4972812c5",
+   "size": 205035
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
