@@ -33,11 +33,6 @@
    "size": 205348
   },
   {
-   "file": ".vercel/output/static/fotos/p_copos.jpg",
-   "sha": "0da3d73c9b9f44e2836457a49c57caeb8326e279",
-   "size": 141245
-  },
-  {
    "file": ".vercel/output/static/fotos/p_gf-acai-absolut.jpg",
    "sha": "7e446a733fc85331d4e368cf45b6e5296db48790",
    "size": 158749
@@ -88,6 +83,16 @@
    "size": 36046
   },
   {
+   "file": ".vercel/output/static/fotos/p_tradicional-300.jpg",
+   "sha": "66abcbd8227a8e6af7a4bb36c76981b2a4d27d63",
+   "size": 227346
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-500.jpg",
+   "sha": "6233264c022cd6683a0c2e5d9d2fff31728a0195",
+   "size": 227322
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "78939af79766df416e81018f65762b4947bccfeb",
    "size": 51910
@@ -109,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "dfbe6aff0e67dab9f4e18d2cdb1d50f88df4c4c2",
-   "size": 187250
+   "sha": "c0a960966a52df4f2c5e4ace02791c57b1173244",
+   "size": 187290
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "97492d78b40ae89b0d9d001febcd080d8db486ea",
-   "size": 203079
+   "sha": "72574ea927ed6e14abd756ad7dcf1555b897ec96",
+   "size": 203099
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

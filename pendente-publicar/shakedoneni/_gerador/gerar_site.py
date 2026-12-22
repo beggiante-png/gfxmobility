@@ -48,7 +48,25 @@ for k,n,d,_ in GF:
     alc='Absolut' in n
     PROD.append(dict(k='gf-'+k,n=n+' · 310 ml',p=17.0,c=CA if alc else CG,d=('Bebida alcoólica, venda proibida para menores de 18 anos. ' if alc else '')+'Garrafinha de 310 ml %s.'%d,o=[],av=True))
 BOXGF={k:b for k,_,_,b in GF}
+# fotos dos copos (300 ml menor, 500 ml maior): (arquivo, topo, base, esquerda, direita do copo, fração da altura do quadrado)
+CUPS={'tradicional-300':('copo300',385,1540,345,1065,0.80),'tradicional-500':('copo500',170,1670,290,1140,0.96)}
 def foto(chave,f):
+    if chave in CUPS:
+        import numpy as np
+        arq,t,bt,l,r,fill=CUPS[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
+        S=int((bt-t)/fill);cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
+        if top<0 or top+S>H_:
+            pt=max(0,-top);pb=max(0,top+S-H_);a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+        a=a[top:top+S]
+        if S>W_:
+            pad=(S-W_)//2;pr=S-W_-pad
+            def pp(q,n):
+                i=q%(2*n);return i if i<n else 2*n-1-i
+            l-=25;r+=25
+            Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        else:
+            x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
+        n='p_%s.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     if chave.startswith('gf-'):
         import numpy as np
         k=chave[3:];t,bt,l,r=BOXGF[k];im=Image.open(H+'/fontes/gf_%s.jpg'%k).convert('RGB');W_,H_=im.size
