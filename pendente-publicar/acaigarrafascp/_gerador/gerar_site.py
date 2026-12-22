@@ -46,9 +46,9 @@ for cat,pr,sz,G in [(C5,24,'500 ml',G5),(C3,19,'300 ml',G3)]:
 # fotos enviadas pelo dono: a garrafa inteira cabe no quadrado e a de 500 ml aparece maior que a de 300 ml. Os lados e as sobras
 # são completados com o próprio fundo da foto (faixa do fundo espelhada, sem desfoque).
 # sabor -> (arquivo, (topo, base, esquerda, direita) da garrafa em pixels da foto)
-BOX={'prestigio':('prestigio',(155,1625,470,935)),'ovomaltine':('ovomaltine',(150,1590,465,925)),'morango':('morango',(80,1670,465,930)),'ninho-nutella':('ninho_nutella',(150,1630,465,925))}
+BOX={'prestigio':('prestigio',(155,1625,470,935)),'ovomaltine':('ovomaltine',(150,1590,465,925)),'morango':('morango',(80,1670,465,930)),'pacoca':('pacoca',(60,1690,445,950)),'ninho-nutella':('ninho_nutella',(150,1630,465,925))}
 # fotos próprias de 300 ml (garrafa menor no quadrado, para ver que é menor que a de 500 ml)
-BOX300={'ovomaltine':('foto300_ovomaltine',(150,1620,465,925)),'prestigio':('foto300_prestigio',(345,1580,515,905)),'ninho-nutella':('foto300_ninho_nutella',(300,1610,495,905)),'morango':('foto300_morango',(150,1625,465,925))}
+BOX300={'ovomaltine':('foto300_ovomaltine',(150,1620,465,925)),'prestigio':('foto300_prestigio',(345,1580,515,905)),'ninho-nutella':('foto300_ninho_nutella',(300,1610,495,905)),'morango':('foto300_morango',(150,1625,465,925)),'pacoca':('foto300_pacoca',(310,1620,480,915))}
 FILL={'500':0.97,'300':0.76}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i

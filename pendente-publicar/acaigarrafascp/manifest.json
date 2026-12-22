@@ -68,6 +68,16 @@
    "size": 184207
   },
   {
+   "file": ".vercel/output/static/fotos/p_pacoca-300-3.jpg",
+   "sha": "dc3de9469c4dca892476641c6ad11d9d549fbca1",
+   "size": 177279
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-500-3.jpg",
+   "sha": "446f117f7b7725f275ad21e5d118210d96fc071e",
+   "size": 197064
+  },
+  {
    "file": ".vercel/output/static/fotos/p_prestigio-300-3.jpg",
    "sha": "ff5a81c16ee6fa595fd3f5e81d1e75e70142ff87",
    "size": 162961
@@ -99,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "86ec1aa924ead4a4843ac497d130751bea3618f9",
-   "size": 182704
+   "sha": "1213bd9bf0516611dd76ea57988ac67a142a5454",
+   "size": 182736
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -114,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "0705073079648bad1678e20c8634ae6c553735f3",
-   "size": 198746
+   "sha": "3b982a9cf9951de63b0d690c78a71e578db24fa0",
+   "size": 198762
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
