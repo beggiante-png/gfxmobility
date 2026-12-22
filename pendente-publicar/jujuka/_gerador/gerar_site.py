@@ -46,10 +46,14 @@ PROD=[('tradicional500','Açaí de garrafa Tradicional · 500 ml',20,A5,'Açaí 
 ('bebida-morango-choc','Bebida gourmet de morango com chocolate',18,BG,'Batidinha de morango com chocolate.','bebida_morango_choc')]
 # fotos novas enviadas pelo dono (altas, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa
 # do fundo da própria foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
-BOX={'pacoca300':(100,1645,455,945),'nutella500':(95,1640,485,1050),'tradicional500':(55,1705,432,972),'ninho-nutella500':(118,1640,435,975),'mousse-morango300':(38,1715,460,965)}
+BOX={'pacoca300':(100,1645,455,945),'nutella500':(95,1640,485,1050),'tradicional500':(55,1705,432,972),'ninho-nutella500':(118,1640,435,975),'mousse-morango300':(38,1715,460,965),'bebida-morango-choc':(95,1700,465,945),'mousse-maracuja300':(45,1715,435,980)}
+CROPSQ={'surpresa-morango':352}  # potinho: só recorta um quadrado (início y)
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    if chave in CROPSQ:
+        im=Image.open(H+'/fontes/%s.jpg'%f).convert('RGB');y0=CROPSQ[chave];out=im.crop((0,y0,im.width,y0+im.width)).resize((800,800),Image.LANCZOS)
+        n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
     if chave in BOX:
         import numpy as np
         im=Image.open(H+'/fontes/%s.jpg'%f).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.95),H_);cy=(t+b)//2

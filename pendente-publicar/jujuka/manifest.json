@@ -33,9 +33,9 @@
    "size": 388267
   },
   {
-   "file": ".vercel/output/static/fotos/p_bebida-morango-choc.jpg",
-   "sha": "a9fa81d6deaaf1fbc59893d86c3435f1ee1f7b4a",
-   "size": 95248
+   "file": ".vercel/output/static/fotos/p_bebida-morango-choc-2.jpg",
+   "sha": "f5d82f2972409c71602fbbcedf28baca85594cf8",
+   "size": 150424
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -48,9 +48,9 @@
    "size": 56205
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-maracuja300.jpg",
-   "sha": "7d1763e2a10ef0a5918542a209707d960769d5e2",
-   "size": 62367
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja300-2.jpg",
+   "sha": "934785cf7352e51c8c47b3887a69e1ede0734f0b",
+   "size": 153670
   },
   {
    "file": ".vercel/output/static/fotos/p_mousse-morango.jpg",
@@ -78,9 +78,9 @@
    "size": 167849
   },
   {
-   "file": ".vercel/output/static/fotos/p_surpresa-morango.jpg",
-   "sha": "be964df8a1445592f9b76356bd062305f779be58",
-   "size": 63737
+   "file": ".vercel/output/static/fotos/p_surpresa-morango-2.jpg",
+   "sha": "305084f8fbbcf602a7968e47a2b3bd97c98581c7",
+   "size": 173912
   },
   {
    "file": ".vercel/output/static/fotos/p_tradicional500-2.jpg",
@@ -109,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "08126f93a78c3e06e0a7bcf6d122e84f8511bf2e",
-   "size": 177798
+   "sha": "24ed9cef87f944e7055849f884eabcf8005c987f",
+   "size": 177810
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "42adc116edc8ad6b698b4a73791038c48c84c0ee",
-   "size": 197049
+   "sha": "a0480fa82f0ef2e6cd01a2af6fc1bf2358e77a75",
+   "size": 197055
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
