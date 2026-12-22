@@ -54,7 +54,7 @@ GEL=[('ninho-nutela','Ninho / Nutela',10),('ninho-morango','Ninho / Morango',10)
 for k,n,pr in GEL:
     PROD.append(dict(k='gel-'+k,n='Geladinho gourmet · '+n,p=float(pr),c=CT4,d='Geladinho gourmet sabor %s.'%n.lower(),o=[],av=True))
 # fotos de cada sabor enviadas pelo dono: a garrafa inteira no quadrado, menor no 300 ml e maior no 500 ml; sobras completadas com o fundo da foto (espelhado, sem desfoque)
-BOXG={'ninho':(310,1590,495,880),'morango':(310,1560,525,920),'pacoca':(195,1590,575,1020),'banana':(230,1570,510,925)}
+BOXG={'ninho':(310,1590,495,880),'morango':(310,1560,525,920),'pacoca':(195,1590,575,1020),'banana':(230,1570,510,925),'oreo':(222,1610,490,915)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
@@ -69,7 +69,7 @@ def foto(chave,f):
             Lp=np.stack([a[:,_pp(q,l2)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r2)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
         else:
             x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
-        n_='p_%s-4.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+        n_='p_%s-6.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     # fotos recortadas dos cartazes da loja, num quadrado com o fundo do próprio cartaz nas sobras (sem desfoque)
     arq='garrafa' if chave.startswith('gar-') else ('copo' if chave.startswith('copo-') else 'geladinhos')
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB')
