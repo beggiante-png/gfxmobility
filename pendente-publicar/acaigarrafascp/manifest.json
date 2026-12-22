@@ -38,32 +38,32 @@
    "size": 48252
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-nutella-300-2.jpg",
-   "sha": "2d7c633bda45f7dfb055165f3bd418b53dffaa33",
-   "size": 180479
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-300-3.jpg",
+   "sha": "998ccfadd5d9eaadad724ab90a234deccbb7c8f3",
+   "size": 169079
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-nutella-500-2.jpg",
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-500-3.jpg",
    "sha": "e92e5d570282264a7aa0d9b552a514867fdead44",
    "size": 177037
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-300-2.jpg",
-   "sha": "815c8f499acd8063eda294b66cfdb615f2fb7681",
-   "size": 184008
+   "file": ".vercel/output/static/fotos/p_ovomaltine-300-3.jpg",
+   "sha": "4b14805f34fcbda738fe711ed56283dda1a3e08a",
+   "size": 191623
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-500-2.jpg",
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500-3.jpg",
    "sha": "fc3f4380e06b8ef0beaaaa59f28566c0c5cbc85b",
    "size": 184207
   },
   {
-   "file": ".vercel/output/static/fotos/p_prestigio-300-2.jpg",
-   "sha": "3c8aa82dc1337527b95fc3172c63476ecaf7539a",
-   "size": 166805
+   "file": ".vercel/output/static/fotos/p_prestigio-300-3.jpg",
+   "sha": "ff5a81c16ee6fa595fd3f5e81d1e75e70142ff87",
+   "size": 162961
   },
   {
-   "file": ".vercel/output/static/fotos/p_prestigio-500-2.jpg",
+   "file": ".vercel/output/static/fotos/p_prestigio-500-3.jpg",
    "sha": "5abb7f88a9a03919329b99a123d3e38e95e8c606",
    "size": 168237
   },
@@ -89,7 +89,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "589c4a41787407df5a535204da9d6e42b0be60e8",
+   "sha": "489404ad81814704ef04b438590db4c840de3715",
    "size": 182668
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "542176ef475d1f45819bc0663de622b45f769881",
+   "sha": "9608bc73606b0b85d7ba718629b60fbcd8ac7be0",
    "size": 198728
   },
   {
