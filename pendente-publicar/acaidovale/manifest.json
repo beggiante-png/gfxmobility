@@ -33,9 +33,39 @@
    "size": 431438
   },
   {
+   "file": ".vercel/output/static/fotos/p_avela-mousse-300.jpg",
+   "sha": "226c5a754dd3559ceb6775643785e6b385af153b",
+   "size": 132640
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_avela-mousse-500.jpg",
+   "sha": "d9522e092a425608a0d9887ae2c5220c832f9ee0",
+   "size": 135381
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "5fa623abc78ad8cc8b8a315cca94888408864e9d",
    "size": 89742
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja-300.jpg",
+   "sha": "a4fe3d7f45f953a8b13bd32ea374f99b0f762368",
+   "size": 124503
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja-500.jpg",
+   "sha": "cf81efacbde625926763cbab004b67120e7763f4",
+   "size": 116715
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-300.jpg",
+   "sha": "5de4ae3bfb4ea7b4163eaf14f67d204b5024191f",
+   "size": 142148
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-500.jpg",
+   "sha": "75777cff2cca86aff566dbd6e63753961e795eab",
+   "size": 142606
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -59,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "8a1859723f8f021b84994deaee7a365fc94455c4",
-   "size": 176636
+   "sha": "515b2b2d3cfa5cc0e464005af8d734d015cef5eb",
+   "size": 176788
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -74,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "986713ce0ea359a866212156db080cd6389adfb7",
-   "size": 196615
+   "sha": "8fee87941e6ae6c024d14e7b91076da120a5727c",
+   "size": 196691
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

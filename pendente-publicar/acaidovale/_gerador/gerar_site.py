@@ -43,7 +43,21 @@ for i,tam in enumerate(['200 ml','300 ml','500 ml']):
     for k,n,d,sz in SAB:
         pr=dict(sz)[tam]
         PROD.append(dict(k=k+'-'+tam[:3],n=n+' · '+tam,p=float(pr),c='Açaí '+tam,d=d,o=[],av=True))
-def foto(chave,f):return 'fotos/p_logo.jpg'
+def foto(chave,f):
+    # fotos enviadas pelo dono (altas, 553x1200): cabem inteiras num quadrado, com o fundo da própria foto desfocado dos lados
+    import os
+    src=H+'/fontes/foto_%s.jpg'%chave
+    if not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');S=1000
+    bgi=im.resize((S,int(im.height*S/im.width)),Image.LANCZOS);y0=(bgi.height-S)//2;bgi=bgi.crop((0,y0,S,y0+S)).filter(ImageFilter.GaussianBlur(28))
+    bgi=Image.blend(bgi,Image.new('RGB',(S,S),(20,8,34)),0.28)
+    cy0,cy1=int(im.height*0.05),int(im.height*0.95);fg=im.crop((0,cy0,im.width,cy1));fg=fg.resize((int(fg.width*S/fg.height),S),Image.LANCZOS)
+    fm=Image.new('L',fg.size,255);fd=ImageDraw.Draw(fm);F=70
+    for x in range(F):
+        v=int(255*x/F);fd.line((x,0,x,S),fill=v);fd.line((fg.width-1-x,0,fg.width-1-x,S),fill=v)
+    bgi.paste(fg,((S-fg.width)//2,0),fm)
+    n='p_%s.jpg'%chave;save(n,bgi,88);return 'fotos/'+n
+
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=True))
