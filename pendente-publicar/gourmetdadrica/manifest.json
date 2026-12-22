@@ -93,6 +93,16 @@
    "size": 166249
   },
   {
+   "file": ".vercel/output/static/fotos/p_gel-morango-pedacos.jpg",
+   "sha": "71480c5972109eb24737c13397673c51583a5d75",
+   "size": 160401
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gel-ninho-nutela.jpg",
+   "sha": "c9176e98995d32e9f03e5e7deac60cdd684d335d",
+   "size": 139939
+  },
+  {
    "file": ".vercel/output/static/fotos/p_geladinhos.jpg",
    "sha": "5842323e9a4fb4eab8b8d1c0347640dae5d2b144",
    "size": 65730
@@ -124,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "73b021c29a3b821d0aca8d1435c45a5a54891578",
-   "size": 195745
+   "sha": "0a5038861b99688b5fc26ad13acb3c1e34c13600",
+   "size": 195775
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -139,8 +149,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "f5706b1c2dce11087f001c145ff61e5a69ac97c8",
-   "size": 205073
+   "sha": "5850888d37006d4a56105c0de936229b3b810ff5",
+   "size": 205088
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
