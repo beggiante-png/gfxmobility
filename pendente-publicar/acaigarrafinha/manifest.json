@@ -48,6 +48,11 @@
    "size": 176313
   },
   {
+   "file": ".vercel/output/static/fotos/p_nutella.jpg",
+   "sha": "7551f8bc3bdc8e4fb7e562ba05fce14da18f889b",
+   "size": 180908
+  },
+  {
    "file": ".vercel/output/static/fotos/p_oreo.jpg",
    "sha": "62544d0dc3fba78cf838adac3e04a0623421d028",
    "size": 181728
@@ -79,8 +84,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "d0f1c2f793b63c36e2a09fcc8eda591cd2648c24",
-   "size": 169982
+   "sha": "321318b3ea833b9b866f40b60f42c56ba77db82f",
+   "size": 171307
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,8 +99,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "9676b497877f3b386b7686d3205eafee6e47f355",
-   "size": 194451
+   "sha": "3f80a3e7ab7929da5d2e4b0ff511504ee7942cef",
+   "size": 194911
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
