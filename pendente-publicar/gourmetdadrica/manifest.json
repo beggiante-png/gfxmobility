@@ -33,9 +33,14 @@
    "size": 442252
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo.jpg",
-   "sha": "a9dcd87bb3832cd8cb1d0ce6bde3ee340add2848",
-   "size": 92902
+   "file": ".vercel/output/static/fotos/p_copo-300-13.jpg",
+   "sha": "40aad8e8616229b8e0d22a78a8cd7837aac81167",
+   "size": 193121
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo-500-13.jpg",
+   "sha": "c109c25f09109933b0d062f3bf3fbb7edd231c78",
+   "size": 242385
   },
   {
    "file": ".vercel/output/static/fotos/p_gar-banana-300-11.jpg",
@@ -119,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "438f71a921308c62ddff0d047bba7412ff44b2bd",
-   "size": 195717
+   "sha": "73b021c29a3b821d0aca8d1435c45a5a54891578",
+   "size": 195745
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -134,8 +139,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "48a860cce41ce10fd133744a6b575431338a03e7",
-   "size": 205059
+   "sha": "f5706b1c2dce11087f001c145ff61e5a69ac97c8",
+   "size": 205073
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

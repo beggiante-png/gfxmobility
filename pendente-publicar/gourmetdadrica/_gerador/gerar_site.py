@@ -58,7 +58,22 @@ BOX5={'ninho':(55,1705,470,950),'morango':(25,1700,490,985),'pacoca':(40,1730,44
 BOXG={'ninho':(310,1590,495,880),'morango':(310,1560,525,920),'pacoca':(195,1590,575,1020),'banana':(230,1570,510,925),'oreo':(222,1610,490,915)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
+COPOS={'300':(195,1650,150,1220),'500':(15,1745,90,1290)}  # (topo, base, esquerda, direita) do copo em cada foto enviada
+FCOPO={'300':0.70,'500':0.99}
 def foto(chave,f):
+    if chave.startswith('copo-'):
+        import numpy as np
+        tam=chave[5:8];t,bt,l,r=COPOS[tam];im=Image.open(H+'/fontes/cp_%s.jpg'%tam).convert('RGB');W_,H_=im.size
+        S=int((bt-t)/FCOPO[tam]);cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
+        if tam=='500':S=min(S,H_);top=0
+        if top<0 or top+S>H_:
+            pt=max(0,-top);pb=max(0,top+S-H_);a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+        a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l2=l-25;r2=r+25
+        if pad>0 or pr>0:
+            Lp=np.stack([a[:,_pp(q,l2)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r2)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        else:
+            x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
+        n_='p_%s-13.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave.startswith('gar-') and chave[4:].rsplit('-',1)[0] in BOXG:
         import numpy as np
         k,tam=chave[4:].rsplit('-',1)
