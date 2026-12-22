@@ -43,21 +43,25 @@ for i,tam in enumerate(['200 ml','300 ml','500 ml']):
     for k,n,d,sz in SAB:
         pr=dict(sz)[tam]
         PROD.append(dict(k=k+'-'+tam[:3],n=n+' · '+tam,p=float(pr),c='Açaí '+tam,d=d,o=[],av=True))
+# fotos enviadas pelo dono (altas, 1040x2256): a garrafa inteira cabe num quadrado. Os lados são completados com o próprio fundo
+# da foto (faixa do fundo espelhada, sem desfoque). (topo, base, esquerda, direita) = onde está a garrafa, em pixels da foto.
+EXT={'tradicional-300':(733,1844,297,673),'mousse-maracuja-300':(333,1980,252,797),'avela-mousse-300':(327,1975,252,797),
+ 'tradicional-500':(271,2076,232,808),'mousse-maracuja-500':(321,2030,249,786),'avela-mousse-500':(276,2087,229,808)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
-    # fotos enviadas pelo dono (altas, 553x1200): cabem inteiras num quadrado, com o fundo da própria foto desfocado dos lados
     import os
+    import numpy as np
     src=H+'/fontes/foto_%s.jpg'%chave
-    if not os.path.exists(src):return 'fotos/p_logo.jpg'
-    im=Image.open(src).convert('RGB');S=1000
-    bgi=im.resize((S,int(im.height*S/im.width)),Image.LANCZOS);y0=(bgi.height-S)//2;bgi=bgi.crop((0,y0,S,y0+S)).filter(ImageFilter.GaussianBlur(28))
-    bgi=Image.blend(bgi,Image.new('RGB',(S,S),(20,8,34)),0.28)
-    cy0,cy1=int(im.height*0.05),int(im.height*0.95);fg=im.crop((0,cy0,im.width,cy1));fg=fg.resize((int(fg.width*S/fg.height),S),Image.LANCZOS)
-    fm=Image.new('L',fg.size,255);fd=ImageDraw.Draw(fm);F=70
-    for x in range(F):
-        v=int(255*x/F);fd.line((x,0,x,S),fill=v);fd.line((fg.width-1-x,0,fg.width-1-x,S),fill=v)
-    bgi.paste(fg,((S-fg.width)//2,0),fm)
-    n='p_%s.jpg'%chave;save(n,bgi,88);return 'fotos/'+n
-
+    if chave not in EXT or not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=EXT[chave];h=b-t;S=min(int(h*1.08),H_);y0=max(0,min(H_-S,t-(S-h)//2))
+    a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
+    if pad>0 or pr>0:
+        Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1) if pad>0 else a[:,:0]
+        Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1) if pr>0 else a[:,:0]
+        a=np.concatenate([Lp,a,Rp],1)
+    out=Image.fromarray(a).resize((1000,1000),Image.LANCZOS)
+    n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=True))
