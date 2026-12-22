@@ -93,9 +93,29 @@
    "size": 166249
   },
   {
+   "file": ".vercel/output/static/fotos/p_gel-chocolate-trufado.jpg",
+   "sha": "4d1055c922da88b9ad9c3de5a9a4483a479813de",
+   "size": 142260
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gel-maracuja-trufado.jpg",
+   "sha": "99b626e44504618ef9d688385af52cf36af31d62",
+   "size": 122208
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gel-morango-nutela.jpg",
+   "sha": "b4dd09b3e2d9a88096d883065124beefaff0cfbe",
+   "size": 144886
+  },
+  {
    "file": ".vercel/output/static/fotos/p_gel-morango-pedacos.jpg",
    "sha": "71480c5972109eb24737c13397673c51583a5d75",
    "size": 160401
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gel-ninho-morango.jpg",
+   "sha": "57121a669097729b9d055d6d949ec7bda5945594",
+   "size": 166612
   },
   {
    "file": ".vercel/output/static/fotos/p_gel-ninho-nutela.jpg",
@@ -134,8 +154,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0a5038861b99688b5fc26ad13acb3c1e34c13600",
-   "size": 195775
+   "sha": "20d3e1b1473f726b06186690db6cfad9f3fa2bd4",
+   "size": 195847
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -149,8 +169,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5850888d37006d4a56105c0de936229b3b810ff5",
-   "size": 205088
+   "sha": "1b57bcdbf58ff0167b916930cd0c014bba5057ea",
+   "size": 205124
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

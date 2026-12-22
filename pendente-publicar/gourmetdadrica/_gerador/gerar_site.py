@@ -96,6 +96,10 @@ def foto(chave,f):
     if chave=='gel-morango-pedacos':   # foto própria do geladinho: recorte quadrado com o geladinho e os morangos
         im=Image.open(H+'/fontes/gel_morango_pedacos.jpg').convert('RGB');W_=im.width;y0=min(im.height-W_,360)
         n_='p_gel-morango-pedacos.jpg';save(n_,im.crop((0,y0,W_,y0+W_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    if chave in ('gel-morango-nutela','gel-ninho-morango','gel-maracuja-trufado','gel-chocolate-trufado'):   # fotos próprias dos geladinhos: recorte quadrado com o geladinho inteiro
+        arq_={'gel-morango-nutela':('gel_morango_nutela',330),'gel-ninho-morango':('gel_ninho_morango',380),'gel-maracuja-trufado':('gel_maracuja_trufado',420),'gel-chocolate-trufado':('gel_chocolate_trufado',330)}[chave]
+        im=Image.open(H+'/fontes/%s.jpg'%arq_[0]).convert('RGB');W_=im.width;y0=min(im.height-W_,arq_[1])
+        n_='p_%s.jpg'%chave;save(n_,im.crop((0,y0,W_,y0+W_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     arq='garrafa' if chave.startswith('gar-') else ('copo' if chave.startswith('copo-') else 'geladinhos')
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB')
     if arq=='copo':   # recorte da logo: tira o que está fora do círculo
