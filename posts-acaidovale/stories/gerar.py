@@ -142,26 +142,25 @@ im=bg(3);corner(im);lights(im,0,30)
 star(im,W/2,300,52)
 y=txt(im,'ESTAMOS',W/2,360,120,WH)
 y=txt(im,'ABERTOS!',W/2,y+0,170,YEL)
-sq(im,prod('mousse-maracuja','500'),240,y+40,600,60,GOLD,10)
-y=y+40+600+50
+logo(im,W/2,y+30,620)
+y=y+30+620+50
 y=pill(im,W/2,y,'Peça agora pelo link da bio',50,RED)
 sticker_slot(im,y+130,LINK,120,700)
 txt(im,'Seg a qui 15h–20h · Sex 15h–21h · Sáb 10h–18h · Dom 9h–18h',W/2,y+230,28,WH,'SemiBold',False)
 foot(im,1850);save(im,'story-3-estamos-abertos.jpg')
 
-# 4 — estamos encerrando
+# 4 — estamos encerrando (sem convite para pedir: a loja já fechou)
 im=bg(4);corner(im);lights(im,0,30)
-logo(im,W/2,260,200)
-y=txt(im,'ESTAMOS',W/2,500,110,WH)
+logo(im,W/2,250,190)
+y=txt(im,'ESTAMOS',W/2,480,110,WH)
 y=txt(im,'ENCERRANDO',W/2,y+0,140,YEL)
 y=txt(im,'por hoje!',W/2,y+0,100,WH)
-y=txt(im,'Obrigado a todos que pediram. Amanhã tem mais açaí gelado e cremoso para você.',W/2,y+40,40,WH,'SemiBold',False) if False else y
-shadow(im,(110,y+50,970,y+330),50,10,14,110);d=ImageDraw.Draw(im);d.rounded_rectangle((110,y+50,970,y+330),50,fill=(255,255,255,240))
-d.text((W/2-d.textlength('Amanhã voltamos!',font=F(60))/2,y+85),'Amanhã voltamos!',font=F(60),fill=(70,10,110))
-d.text((W/2-d.textlength('Seg a qui 15h–20h · Sex 15h–21h',font=F(34,'SemiBold'))/2,y+180),'Seg a qui 15h–20h · Sex 15h–21h',font=F(34,'SemiBold'),fill=(90,60,110))
-d.text((W/2-d.textlength('Sáb 10h–18h · Dom 9h–18h',font=F(34,'SemiBold'))/2,y+232),'Sáb 10h–18h · Dom 9h–18h',font=F(34,'SemiBold'),fill=(90,60,110))
-y=pill(im,W/2,y+380,'Já deixe seu pedido pelo link da bio',44,RED)
-sticker_slot(im,y+130,LINK,120,700)
+y=pill(im,W/2,y+30,'Obrigado pela preferência!',50,GRN)
+sq(im,prod('avela-mousse','500'),320,y+40,440,50,GOLD,9)
+yy=y+40+440+40
+shadow(im,(110,yy,970,yy+290),50,10,14,110);d=ImageDraw.Draw(im);d.rounded_rectangle((110,yy,970,yy+290),50,fill=(255,255,255,240))
+for t_,sz,fw,dy,col in (('Amanhã voltamos!',60,'ExtraBold',32,(70,10,110)),('Seg a qui 15h–20h · Sex 15h–21h',34,'SemiBold',128,(90,60,110)),('Sáb 10h–18h · Dom 9h–18h',34,'SemiBold',180,(90,60,110))):
+    f_=F(sz,fw);d.text((W/2-d.textlength(t_,font=f_)/2,yy+dy),t_,font=f_,fill=col)
 foot(im,1850);save(im,'story-4-encerrando.jpg')
 
 # 5 — cardápio com preços
