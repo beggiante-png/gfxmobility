@@ -43,9 +43,9 @@
    "size": 97053
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-limao.jpg",
-   "sha": "4ef517417e2e5b279f75b3c3e4f6ec48b6fac08d",
-   "size": 56205
+   "file": ".vercel/output/static/fotos/p_mousse-limao-2.jpg",
+   "sha": "3cd52f48b85de1e8cb89324a8eca8897c2379cea",
+   "size": 144476
   },
   {
    "file": ".vercel/output/static/fotos/p_mousse-maracuja300-2.jpg",
@@ -53,9 +53,9 @@
    "size": 153670
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-morango.jpg",
-   "sha": "a3b36d29c8bc5d57cc61dd2d63b142511632617f",
-   "size": 61874
+   "file": ".vercel/output/static/fotos/p_mousse-morango-2.jpg",
+   "sha": "567a5aef92440da3fc1d65cbe818127cb51dd1ce",
+   "size": 163632
   },
   {
    "file": ".vercel/output/static/fotos/p_mousse-morango300-2.jpg",
@@ -109,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "24ed9cef87f944e7055849f884eabcf8005c987f",
-   "size": 177810
+   "sha": "f3dc5a7fe92a349c1941e6002c565392a7e031f4",
+   "size": 177818
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "a0480fa82f0ef2e6cd01a2af6fc1bf2358e77a75",
-   "size": 197055
+   "sha": "cd8d3b1943a4db522d4c52bb71413f912719948c",
+   "size": 197059
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
