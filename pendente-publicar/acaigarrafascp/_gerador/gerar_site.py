@@ -46,7 +46,7 @@ for cat,pr,sz,G in [(C5,24,'500 ml',G5),(C3,19,'300 ml',G3)]:
 # fotos enviadas pelo dono: a garrafa inteira cabe no quadrado e a de 500 ml aparece maior que a de 300 ml. Os lados e as sobras
 # são completados com o próprio fundo da foto (faixa do fundo espelhada, sem desfoque).
 # sabor -> (arquivo, (topo, base, esquerda, direita) da garrafa em pixels da foto)
-BOX={'prestigio':('prestigio',(85,1485,385,905)),'ovomaltine':('ovomaltine',(150,1590,465,925))}
+BOX={'prestigio':('prestigio',(155,1625,470,935)),'ovomaltine':('ovomaltine',(150,1590,465,925))}
 FILL={'500':0.97,'300':0.90}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
@@ -62,7 +62,7 @@ def foto(chave,f):
     a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l-=25;r+=25
     if pad>0 or pr>0:
         Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
-    out=Image.fromarray(a).resize((900,900),Image.LANCZOS);n='p_%s.jpg'%chave;save(n,out,90);return 'fotos/'+n
+    out=Image.fromarray(a).resize((900,900),Image.LANCZOS);n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
 
 P=[]
 for x in PROD:
