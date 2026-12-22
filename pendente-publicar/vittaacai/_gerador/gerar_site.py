@@ -69,12 +69,23 @@ def foto(chave,f):
             Lp=np.stack([a[:,pp(q,l)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
         n='p_%s-11.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     if chave.startswith('copo-'):
-        fill={'300':0.72,'500':0.86,'700':0.97}[chave[5:8]]
-        cp=Image.open(H+'/fontes/copo.jpg').convert('RGB');S=900;hh=int(S*fill);ww=int(cp.width*hh/cp.height);cp=cp.resize((ww,hh),Image.LANCZOS)
-        cv=Image.new('RGB',(S,S),(22,6,34));m=Image.new('L',cp.size,255);dm=ImageDraw.Draw(m)
-        for q in range(24):
-            v=int(255*q/24);dm.rectangle((q,q,cp.width-1-q,cp.height-1-q),outline=v)
-        cv.paste(cp,((S-ww)//2,S-hh-int(S*0.04)),m);n='p_%s-11.jpg'%chave;save(n,cv,88);return 'fotos/'+n
+        # fotos de copo enviadas pelo dono: cada tamanho tem a sua foto; o copo ocupa uma fração da altura do quadrado que cresce com o tamanho
+        import numpy as np
+        tam=chave[5:8];t,bt,l,r={'300':(355,1545,345,1080),'500':(255,1665,295,1125),'700':(80,1735,265,1185)}[tam]
+        fill={'300':0.66,'500':0.82,'700':0.97}[tam]
+        im=Image.open(H+'/fontes/copo_%s.jpg'%tam).convert('RGB');W_,H_=im.size
+        S=int((bt-t)/fill);cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
+        if top<0 or top+S>H_:
+            pt=max(0,-top);pb=max(0,top+S-H_);a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+        a=a[top:top+S]
+        def pp(q,n):
+            i=q%(2*n);return i if i<n else 2*n-1-i
+        if S>W_:
+            pad=(S-W_)//2;pr=S-W_-pad;l2=l-25;r2=r+25
+            Lp=np.stack([a[:,pp(q,l2)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-pp(q,W_-r2)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        else:
+            x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
+        n='p_%s-12.jpg'%chave;save(n,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n
     # recorte da foto do cardápio (garrafa ou copo) num quadrado, com o fundo roxo escuro do cardápio nas sobras
     arq='garrafa' if chave.startswith('gar-') else 'copo'
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');S=int(max(im.size)*1.06);bg=Image.new('RGB',(S,S),(22,6,34));bg.paste(im,((S-im.width)//2,(S-im.height)//2))
