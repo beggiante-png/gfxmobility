@@ -38,6 +38,16 @@
    "size": 48252
   },
   {
+   "file": ".vercel/output/static/fotos/p_morango-300-3.jpg",
+   "sha": "8bfa6c7a06e99c80be3b976a0ca5d5db828988ef",
+   "size": 193607
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-500-3.jpg",
+   "sha": "cfe389e1f0da4037c9ed9cd5461eb8b11ab78a5e",
+   "size": 198483
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ninho-nutella-300-3.jpg",
    "sha": "998ccfadd5d9eaadad724ab90a234deccbb7c8f3",
    "size": 169079
@@ -89,8 +99,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "489404ad81814704ef04b438590db4c840de3715",
-   "size": 182668
+   "sha": "86ec1aa924ead4a4843ac497d130751bea3618f9",
+   "size": 182704
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -104,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "9608bc73606b0b85d7ba718629b60fbcd8ac7be0",
-   "size": 198728
+   "sha": "0705073079648bad1678e20c8634ae6c553735f3",
+   "size": 198746
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
