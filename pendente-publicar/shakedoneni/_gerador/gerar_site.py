@@ -29,6 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
+Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,int(1800*1088/2288)),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cada sabor tem tamanhos com preços diferentes: o produto vale o menor tamanho e o grupo "Tamanho" soma a diferença
 def brlv(v):return ('%.2f'%v).replace('.',',')
@@ -98,7 +99,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí tradicional de 300 ml ou 500 ml, com 3 acompanhamentos à sua escolha. Monte o seu, peça pelo site e receba em casa em Terra de Areia.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Monte o seu açaí do seu jeito</h2>'),
       ('<span>Loja delivery</span>','<span>Terra de Areia - RS · Somente delivery</span>'),('Loja delivery','Terra de Areia - RS · Somente delivery'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 açaí de 300 ml grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Shake do Neni é referência em qualidade: açaí tradicional de 300 ml ou 500 ml, com 3 acompanhamentos à sua escolha e muitas opções para montar o seu. Somente delivery em Terra de Areia. Peça pelo site e receba em casa!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
@@ -119,7 +120,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('sdn-v28','sdn-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}</style>',1)
+s=prefixo(textos(s));s=s.replace('sdn-v28','sdn-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2288/1088!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2288/1088!important}}</style>',1)
 
 # ---------- confirmação de maioridade (18 anos) para os itens com Absolut
 GATE_JS="""<style>.age-ov{position:fixed;inset:0;z-index:99999;background:#000000b8;display:flex;align-items:center;justify-content:center;padding:20px}.age-box{background:#1d0836;color:#f4ecfb;border:1px solid #ffffff2e;border-radius:22px;max-width:380px;width:100%;padding:28px 24px;text-align:center;box-shadow:0 30px 80px #000a;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.age-box h3{font-size:22px;margin:0 0 8px}.age-box p{opacity:.85;margin:0 0 22px;font-size:15px;line-height:1.4}.age-box .age-btns{display:flex;gap:10px}.age-box button{font-family:inherit;flex:1;padding:14px 10px;border-radius:99px;border:0;font-weight:800;font-size:16px;cursor:pointer}.age-box .age-yes{background:#f5b800;color:#2a0b49}.age-box .age-no{background:#ffffff1f;color:#f4ecfb}.age-box .age-msg{margin-top:14px;font-size:14px;color:#ffb4b4}</style>
