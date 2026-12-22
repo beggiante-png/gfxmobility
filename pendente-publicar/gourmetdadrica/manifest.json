@@ -38,54 +38,54 @@
    "size": 92902
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-banana-300-9.jpg",
-   "sha": "400c6a82a04e55dd0c500ac748c1a21cd6ae0273",
-   "size": 157902
+   "file": ".vercel/output/static/fotos/p_gar-banana-300-11.jpg",
+   "sha": "b1377e56d0952763e44073be6221e3f405039b3b",
+   "size": 159290
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-banana-500-9.jpg",
-   "sha": "40221325a2b942774ca635294968a44b59f8087b",
-   "size": 155615
+   "file": ".vercel/output/static/fotos/p_gar-banana-500-11.jpg",
+   "sha": "bfa19b50fe897e96099061baae215ef61ce7e238",
+   "size": 157462
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-morango-300-9.jpg",
-   "sha": "735ac902f9c988b42805f14d202b67bac73dbdf0",
-   "size": 150792
+   "file": ".vercel/output/static/fotos/p_gar-morango-300-11.jpg",
+   "sha": "ac780d00d76551d2fb9d13479809757a7a63fb81",
+   "size": 153669
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-morango-500-9.jpg",
-   "sha": "c37c124a21b838115a46c935535e0bdc1ce3b8fc",
-   "size": 157817
+   "file": ".vercel/output/static/fotos/p_gar-morango-500-11.jpg",
+   "sha": "1556d22ba2a08ef3f7b8dac3275f787cf7cbcb5a",
+   "size": 161034
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-300-9.jpg",
-   "sha": "244997d57a5188b804d08f36127c6fbb0ded6d8d",
-   "size": 153096
+   "file": ".vercel/output/static/fotos/p_gar-ninho-300-11.jpg",
+   "sha": "c8be82cdb3dd7b75920995b5f09d548963f09292",
+   "size": 152004
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho-500-9.jpg",
-   "sha": "d8d019277d058510dba8aba1306fa55386d92924",
-   "size": 170699
+   "file": ".vercel/output/static/fotos/p_gar-ninho-500-11.jpg",
+   "sha": "321920f3ec210a6e8dba2d67ff6c740b93250da7",
+   "size": 172315
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-oreo-300-9.jpg",
-   "sha": "c80d2c47a92a17b9f80fe7085206f566ff3b0c9e",
-   "size": 176288
+   "file": ".vercel/output/static/fotos/p_gar-oreo-300-11.jpg",
+   "sha": "a2fb47de0e541a78e769b5cec1ed8df78828da4f",
+   "size": 177661
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-oreo-500-9.jpg",
-   "sha": "5ca747fbc928db8716a405d36162d166528a6c24",
-   "size": 174186
+   "file": ".vercel/output/static/fotos/p_gar-oreo-500-11.jpg",
+   "sha": "b08c1e5e372339e11e66907cff36846d2d767c25",
+   "size": 181462
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-pacoca-300-9.jpg",
-   "sha": "8e042edf8db40583f5279c8db5c0639fd1a40c5e",
-   "size": 152304
+   "file": ".vercel/output/static/fotos/p_gar-pacoca-300-11.jpg",
+   "sha": "c4b8465a3232050fc42184fe9222c6b018f18754",
+   "size": 153231
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-pacoca-500-9.jpg",
-   "sha": "7db017b1616679162b5b40a1c489491a8f0263e4",
-   "size": 165363
+   "file": ".vercel/output/static/fotos/p_gar-pacoca-500-11.jpg",
+   "sha": "04a96ad6c03a519954630662cff0889cffd41d18",
+   "size": 166249
   },
   {
    "file": ".vercel/output/static/fotos/p_geladinhos.jpg",
@@ -119,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "3204dc6c0b1acdb05b9796514d8661f2be5735c1",
-   "size": 195697
+   "sha": "438f71a921308c62ddff0d047bba7412ff44b2bd",
+   "size": 195717
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -134,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "1d8db4a6e337e4486784681857b11ed1739112b7",
-   "size": 205049
+   "sha": "48a860cce41ce10fd133744a6b575431338a03e7",
+   "size": 205059
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

@@ -54,7 +54,7 @@ GEL=[('ninho-nutela','Ninho / Nutela',10),('ninho-morango','Ninho / Morango',10)
 for k,n,pr in GEL:
     PROD.append(dict(k='gel-'+k,n='Geladinho gourmet · '+n,p=float(pr),c=CT4,d='Geladinho gourmet sabor %s.'%n.lower(),o=[],av=True))
 # fotos de cada sabor enviadas pelo dono: a garrafa inteira no quadrado, menor no 300 ml e maior no 500 ml; sobras completadas com o fundo da foto (espelhado, sem desfoque)
-BOX5={'ninho':(55,1705,470,950),'morango':(25,1700,490,985),'pacoca':(40,1730,440,940)}  # fotos próprias de 500 ml
+BOX5={'ninho':(55,1705,470,950),'morango':(25,1700,490,985),'pacoca':(40,1730,440,940),'banana':(55,1720,455,930),'oreo':(45,1695,465,930)}  # fotos próprias de 500 ml
 BOXG={'ninho':(310,1590,495,880),'morango':(310,1560,525,920),'pacoca':(195,1590,575,1020),'banana':(230,1570,510,925),'oreo':(222,1610,490,915)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
@@ -65,7 +65,7 @@ def foto(chave,f):
         if tam=='500' and k in BOX5:t,bt,l,r=BOX5[k];im=Image.open(H+'/fontes/gf5_%s.jpg'%k).convert('RGB')
         else:t,bt,l,r=BOXG[k];im=Image.open(H+'/fontes/gf_%s.jpg'%k).convert('RGB')
         W_,H_=im.size
-        S=int((bt-t)/(0.97 if tam=='500' else 0.84));cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
+        S=int((bt-t)/(0.92 if tam=='500' else 0.80));cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
         if top<0 or top+S>H_:
             pt=max(0,-top);pb=max(0,top+S-H_);a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
         a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l2=l-25;r2=r+25
@@ -73,7 +73,7 @@ def foto(chave,f):
             Lp=np.stack([a[:,_pp(q,l2)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r2)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
         else:
             x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
-        n_='p_%s-9.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+        n_='p_%s-11.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     # fotos recortadas dos cartazes da loja, num quadrado com o fundo do próprio cartaz nas sobras (sem desfoque)
     arq='garrafa' if chave.startswith('gar-') else ('copo' if chave.startswith('copo-') else 'geladinhos')
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB')
