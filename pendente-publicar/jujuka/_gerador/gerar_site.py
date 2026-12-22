@@ -44,7 +44,19 @@ PROD=[('tradicional500','Açaí de garrafa Tradicional · 500 ml',20,A5,'Açaí 
 ('mousse-morango','Mousse de morango',8,DC,'Mousse de morango cremosa, com calda de morango.','mousse_morango_doce'),
 ('surpresa-morango','Surpresa de morango',20,DC,'Surpresa de morango: sobremesa no pote com morango e granulado.','surpresa_morango'),
 ('bebida-morango-choc','Bebida gourmet de morango com chocolate',18,BG,'Batidinha de morango com chocolate.','bebida_morango_choc')]
+# fotos novas enviadas pelo dono (altas, 4:5): a garrafa inteira cabe no quadrado; os lados são completados com a faixa
+# do fundo da própria foto, espelhada e nítida. (topo, base, esquerda, direita) da garrafa, em pixels da foto.
+BOX={'pacoca300':(100,1645,455,945),'nutella500':(95,1640,485,1050)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    if chave in BOX:
+        import numpy as np
+        im=Image.open(H+'/fontes/%s.jpg'%f).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.95),H_);cy=(t+b)//2
+        y0=max(0,min(H_-S,cy-S//2));a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l-=25;r+=25
+        Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1)
+        out=Image.fromarray(np.concatenate([Lp,a,Rp],1)).resize((800,800),Image.LANCZOS)
+        n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
     im=Image.open(H+'/fontes/%s.jpg'%f).convert('RGB');s_=min(im.size);t=im.crop(((im.width-s_)//2,(im.height-s_)//2,(im.width+s_)//2,(im.height+s_)//2)).resize((700,700),Image.LANCZOS)
     t=t.filter(ImageFilter.UnsharpMask(radius=1.5,percent=60,threshold=2));n='p_%s.jpg'%chave;save(n,t,90);return 'fotos/'+n
 P=[]

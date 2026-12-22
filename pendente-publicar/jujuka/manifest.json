@@ -68,14 +68,14 @@
    "size": 69328
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella500.jpg",
-   "sha": "ea415f76f9a774653e98b972629bb3b21e8918d0",
-   "size": 63499
+   "file": ".vercel/output/static/fotos/p_nutella500-2.jpg",
+   "sha": "90941c6d00edad4b2a5fa47be8606aea5f07f32a",
+   "size": 147090
   },
   {
-   "file": ".vercel/output/static/fotos/p_pacoca300.jpg",
-   "sha": "f8b77ff335acd90f98ad56d55012649419eb8e47",
-   "size": 60307
+   "file": ".vercel/output/static/fotos/p_pacoca300-2.jpg",
+   "sha": "850203d66f224a0b9cc17b428d417ac4fc957c8c",
+   "size": 167849
   },
   {
    "file": ".vercel/output/static/fotos/p_surpresa-morango.jpg",
@@ -109,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a85704f11d2278018c40242e6f1272dd9a13ea02",
-   "size": 177778
+   "sha": "5020cea9085dbb02b1dcd1e65480debb7b27fdb9",
+   "size": 177786
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "2d96938347a3549af0d49ad3dca4b0ac920851a8",
-   "size": 197039
+   "sha": "baa644c12d3089b8be202138168d73a045a64138",
+   "size": 197043
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
