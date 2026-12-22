@@ -47,12 +47,16 @@ for i,tam in enumerate(['200 ml','300 ml','500 ml']):
 # da foto (faixa do fundo espelhada, sem desfoque). (topo, base, esquerda, direita) = onde está a garrafa, em pixels da foto.
 EXT={'tradicional-300':(733,1844,297,673),'mousse-maracuja-300':(333,1980,252,797),'avela-mousse-300':(327,1975,252,797),
  'tradicional-500':(271,2076,232,808),'mousse-maracuja-500':(321,2030,249,786),'avela-mousse-500':(276,2087,229,808)}
+CROP={'mousse-maracuja-200':241,'avela-mousse-200':261}  # início (y) do quadrado recortado
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     import os
     import numpy as np
     src=H+'/fontes/foto_%s.jpg'%chave
+    if chave in CROP and os.path.exists(src):   # foto já quase quadrada (4:5): só recorta um quadrado, sem completar nada
+        im=Image.open(src).convert('RGB');W_=im.width;y0=CROP[chave];out=im.crop((0,y0,W_,y0+W_)).resize((1000,1000),Image.LANCZOS)
+        n='p_%s-2.jpg'%chave;save(n,out,90);return 'fotos/'+n
     if chave not in EXT or not os.path.exists(src):return 'fotos/p_logo.jpg'
     im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=EXT[chave];h=b-t;S=min(int(h*1.08),H_);y0=max(0,min(H_-S,t-(S-h)//2))
     a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad)
