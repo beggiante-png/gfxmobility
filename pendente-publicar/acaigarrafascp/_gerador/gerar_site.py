@@ -46,9 +46,9 @@ for cat,pr,sz,G in [(C5,24,'500 ml',G5),(C3,19,'300 ml',G3)]:
 # fotos enviadas pelo dono: a garrafa inteira cabe no quadrado e a de 500 ml aparece maior que a de 300 ml. Os lados e as sobras
 # são completados com o próprio fundo da foto (faixa do fundo espelhada, sem desfoque).
 # sabor -> (arquivo, (topo, base, esquerda, direita) da garrafa em pixels da foto)
-BOX={'prestigio':('prestigio',(155,1625,470,935)),'ovomaltine':('ovomaltine',(150,1590,465,925)),'morango':('morango',(80,1670,465,930)),'pacoca':('pacoca',(60,1690,445,950)),'maracuja':('maracuja',(25,1660,465,930)),'classico':('classico',(85,1665,470,925)),'ninho-nutella':('ninho_nutella',(150,1630,465,925))}
+BOX={'prestigio':('prestigio',(155,1625,470,935)),'ovomaltine':('ovomaltine',(150,1590,465,925)),'morango':('morango',(80,1670,465,930)),'pacoca':('pacoca',(65,1695,445,955)),'maracuja':('maracuja',(25,1660,465,930)),'classico':('classico',(85,1665,470,925)),'ninho-nutella':('ninho_nutella',(150,1630,465,925))}
 # fotos próprias de 300 ml (garrafa menor no quadrado, para ver que é menor que a de 500 ml)
-BOX300={'ovomaltine':('foto300_ovomaltine',(150,1620,465,925)),'prestigio':('foto300_prestigio',(345,1580,515,905)),'ninho-nutella':('foto300_ninho_nutella',(300,1610,495,905)),'morango':('foto300_morango',(150,1625,465,925)),'pacoca':('foto300_pacoca',(310,1620,480,915)),'classico':('foto300_classico',(285,1600,470,925)),'maracuja':('foto300_maracuja',(295,1620,470,925))}
+BOX300={'ovomaltine':('foto300_ovomaltine',(150,1620,465,925)),'prestigio':('foto300_prestigio',(345,1580,515,905)),'ninho-nutella':('foto300_ninho_nutella',(300,1610,495,905)),'morango':('foto300_morango',(150,1625,465,925)),'pacoca':('foto300_pacoca',(320,1580,485,905)),'classico':('foto300_classico',(285,1600,470,925)),'maracuja':('foto300_maracuja',(295,1620,470,925))}
 FILL={'500':0.97,'300':0.76}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
@@ -65,7 +65,7 @@ def foto(chave,f):
     a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l-=25;r+=25
     if pad>0 or pr>0:
         Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
-    out=Image.fromarray(a).resize((900,900),Image.LANCZOS);n='p_%s-3.jpg'%chave;save(n,out,90);return 'fotos/'+n
+    out=Image.fromarray(a).resize((900,900),Image.LANCZOS);n='p_%s-4.jpg'%chave;save(n,out,90);return 'fotos/'+n
 
 P=[]
 for x in PROD:
