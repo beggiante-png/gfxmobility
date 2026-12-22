@@ -38,6 +38,26 @@
    "size": 92902
   },
   {
+   "file": ".vercel/output/static/fotos/p_gar-morango-300-3.jpg",
+   "sha": "735ac902f9c988b42805f14d202b67bac73dbdf0",
+   "size": 150792
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-morango-500-3.jpg",
+   "sha": "63c4672ad3b30fc215530d6a55189d242da4deca",
+   "size": 145904
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ninho-300-3.jpg",
+   "sha": "244997d57a5188b804d08f36127c6fbb0ded6d8d",
+   "size": 153096
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ninho-500-3.jpg",
+   "sha": "b12acbcab8a8f932268f6cca89fa5c6c31dbb0ac",
+   "size": 152399
+  },
+  {
    "file": ".vercel/output/static/fotos/p_garrafa.jpg",
    "sha": "0bc44b8764d6ad4e3ca6240ff62e04fc7413b8b0",
    "size": 69418
@@ -74,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "3ab3a7a226ec9ad53e27d7229871e5bd23ee9c81",
-   "size": 195525
+   "sha": "daf1fb8ae705013cab22cb2292d6f1454d1e06e0",
+   "size": 195597
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -89,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "d82d293944a7e3fe6a2e891383deeff2491f95bf",
-   "size": 204963
+   "sha": "9eda07dcf2305c35230f003148db12aefb2fe200",
+   "size": 204999
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

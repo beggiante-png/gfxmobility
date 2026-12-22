@@ -53,7 +53,23 @@ GEL=[('ninho-nutela','Ninho / Nutela',10),('ninho-morango','Ninho / Morango',10)
  ('maracuja-trufado','Maracujá trufado',10),('chocolate-trufado','Chocolate trufado',10),('prestigio','Prestígio',10),('pudim','Pudim',12)]
 for k,n,pr in GEL:
     PROD.append(dict(k='gel-'+k,n='Geladinho gourmet · '+n,p=float(pr),c=CT4,d='Geladinho gourmet sabor %s.'%n.lower(),o=[],av=True))
+# fotos de cada sabor enviadas pelo dono: a garrafa inteira no quadrado, menor no 300 ml e maior no 500 ml; sobras completadas com o fundo da foto (espelhado, sem desfoque)
+BOXG={'ninho':(310,1590,495,880),'morango':(310,1560,525,920)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    if chave.startswith('gar-') and chave[4:].rsplit('-',1)[0] in BOXG:
+        import numpy as np
+        k,tam=chave[4:].rsplit('-',1);t,bt,l,r=BOXG[k];im=Image.open(H+'/fontes/gf_%s.jpg'%k).convert('RGB');W_,H_=im.size
+        S=int((bt-t)/(0.97 if tam=='500' else 0.84));cy=(t+bt)//2;top=cy-S//2;a=np.array(im)
+        if top<0 or top+S>H_:
+            pt=max(0,-top);pb=max(0,top+S-H_);a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+        a=a[top:top+S];pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l2=l-25;r2=r+25
+        if pad>0 or pr>0:
+            Lp=np.stack([a[:,_pp(q,l2)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r2)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        else:
+            x0=(l+r)//2-S//2;x0=max(0,min(W_-S,x0));a=a[:,x0:x0+S]
+        n_='p_%s-3.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     # fotos recortadas dos cartazes da loja, num quadrado com o fundo do próprio cartaz nas sobras (sem desfoque)
     arq='garrafa' if chave.startswith('gar-') else ('copo' if chave.startswith('copo-') else 'geladinhos')
     im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB')
