@@ -209,3 +209,29 @@ sticker_slot(im,yy+110,LINK,140,720)
 xs6=[90,400,710]
 for (sab,_),x in zip(SAB,xs6):card(im,x,yy+235,280,280,prod(sab,'500'),None,34,GOLD,7)
 foot(im,1850);save(im,'story-7-como-pedir.jpg')
+
+# 8 — programa de fidelidade: a cada 10 pedidos, 1 garrafinha grátis
+im=bg(8);corner(im);lights(im,0,30)
+y=txt(im,'PROGRAMA',W/2,290,100,WH)
+y=txt(im,'FIDELIDADE',W/2,y+0,140,YEL)
+y=txt(im,'a cada 10 pedidos você ganha',W/2,y+14,50,WH,'SemiBold')
+y=txt(im,'1 GARRAFINHA DE AÇAÍ',W/2,y+6,74,YEL)
+y=txt(im,'GRÁTIS!',W/2,y+0,110,WH)
+# cartão fidelidade com 10 carimbos (o 10º é o prêmio)
+cx0,cy0,cw,ch=80,y+50,920,500
+shadow(im,(cx0,cy0,cx0+cw,cy0+ch),60,12,16,120);d=ImageDraw.Draw(im);d.rounded_rectangle((cx0,cy0,cx0+cw,cy0+ch),60,fill=(255,255,255,245))
+d.text((W/2-d.textlength('MEU CARTÃO FIDELIDADE',font=F(44))/2,cy0+34),'MEU CARTÃO FIDELIDADE',font=F(44),fill=(90,20,140))
+R=62
+for i in range(10):
+    r_,c_=divmod(i,5);x=cx0+110+c_*175;yy=cy0+150+r_*170
+    if i<9:
+        d.ellipse((x-R,yy-R,x+R,yy+R),fill=(245,236,255),outline=(150,70,190),width=5)
+        f=F(52);t=str(i+1);bb=d.textbbox((0,0),t,font=f);d.text((x-(bb[2]-bb[0])/2-bb[0],yy-(bb[3]-bb[1])/2-bb[1]),t,font=f,fill=(150,70,190))
+    else:
+        d.ellipse((x-R-8,yy-R-8,x+R+8,yy+R+8),fill=RED,outline=GOLD,width=8)
+        f=F(34);t='GRÁTIS';bb=d.textbbox((0,0),t,font=f);d.text((x-(bb[2]-bb[0])/2-bb[0],yy-(bb[3]-bb[1])/2-bb[1]),t,font=f,fill=WH)
+ball(im,90,cy0+ch+40,30,GOLD);ball(im,990,cy0+ch+50,30,RED)
+y=cy0+ch+90
+y=pill(im,W/2,y,'Peça pelo link da bio e junte seus pedidos',44,RED)
+sticker_slot(im,y+120,LINK,120,700)
+foot(im,1850);save(im,'story-8-fidelidade.jpg')
