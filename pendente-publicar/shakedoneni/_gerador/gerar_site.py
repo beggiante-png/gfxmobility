@@ -102,6 +102,30 @@ s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div 
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
 s=prefixo(textos(s));s=s.replace('sdn-v28','sdn-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}</style>',1)
+
+# ---------- confirmação de maioridade (18 anos) para os itens com Absolut
+GATE_JS="""<style>.age-ov{position:fixed;inset:0;z-index:99999;background:#000000b8;display:flex;align-items:center;justify-content:center;padding:20px}.age-box{background:#1d0836;color:#f4ecfb;border:1px solid #ffffff2e;border-radius:22px;max-width:380px;width:100%;padding:28px 24px;text-align:center;box-shadow:0 30px 80px #000a;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.age-box h3{font-size:22px;margin:0 0 8px}.age-box p{opacity:.85;margin:0 0 22px;font-size:15px;line-height:1.4}.age-box .age-btns{display:flex;gap:10px}.age-box button{font-family:inherit;flex:1;padding:14px 10px;border-radius:99px;border:0;font-weight:800;font-size:16px;cursor:pointer}.age-box .age-yes{background:#f5b800;color:#2a0b49}.age-box .age-no{background:#ffffff1f;color:#f4ecfb}.age-box .age-msg{margin-top:14px;font-size:14px;color:#ffb4b4}</style>
+<script>(function(){
+var KEY='sdn-18';function ok(){try{return sessionStorage.getItem(KEY)==='1'}catch(e){return window.__sdn18===1}}
+function setok(){try{sessionStorage.setItem(KEY,'1')}catch(e){window.__sdn18=1}}
+function alc(el){var t=(el.getAttribute('data-name')||el.getAttribute('data-text')||'');if(!t){var c=el.closest('article[data-item]');t=c?(c.getAttribute('data-text')||''):''}return /absolut/i.test(t)}
+var pend=null;
+function ask(el){
+ var ov=document.createElement('div');ov.className='age-ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');
+ ov.innerHTML='<div class="age-box"><h3>Bebida alcoólica</h3><p>Este item contém bebida alcoólica (Absolut). Você confirma ter 18 anos ou mais?</p><div class="age-btns"><button type="button" class="age-no">Não</button><button type="button" class="age-yes">Sim</button></div><div class="age-msg" hidden>A venda de bebida alcoólica é proibida para menores de 18 anos.</div></div>';
+ document.body.appendChild(ov);
+ ov.querySelector('.age-yes').onclick=function(){setok();ov.remove();pend=el;el.click();pend=null};
+ ov.querySelector('.age-no').onclick=function(){ov.querySelector('.age-msg').hidden=false;setTimeout(function(){ov.remove()},1800)};
+}
+document.addEventListener('click',function(e){
+ if(pend||ok())return;
+ var el=e.target.closest&&e.target.closest('[data-add],article[data-item]');
+ if(!el||!alc(el))return;
+ if(e.target.closest('.age-ov'))return;
+ e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();ask(el);
+},true);
+})();</script>"""
+k=s.rfind('</body>');s=s[:k]+GATE_JS+s[k:]
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()

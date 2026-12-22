@@ -96,4 +96,24 @@ window.__mvpFillBairros=function(cfg){var s=document.querySelector("[data-cart-b
 document.addEventListener("change",function(e){if(e.target.matches&&e.target.matches("[data-cart-bairro]"))upd()});
 var st=document.createElement("style");st.textContent=".cart-addr{display:grid;gap:12px}.cart-addr select{padding:10px 12px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:var(--surface,#fff);color:inherit;width:100%}.cart-addr select.cart-err{border-color:#e5484d}.cart-addr small{font-size:12.5px;font-weight:700;color:var(--primary)}";document.head.appendChild(st);
 window.__mvpFillBairros(window.__mvpCfg||{});
-})();</script><script>/*rv-fix*/(function(){new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.matches&&n.matches("article.rv"))n.classList.add("in")})})}).observe(document.body,{childList:true,subtree:true})})();</script></body></html>
+})();</script><script>/*rv-fix*/(function(){new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.matches&&n.matches("article.rv"))n.classList.add("in")})})}).observe(document.body,{childList:true,subtree:true})})();</script><style>.age-ov{position:fixed;inset:0;z-index:99999;background:#000000b8;display:flex;align-items:center;justify-content:center;padding:20px}.age-box{background:#1d0836;color:#f4ecfb;border:1px solid #ffffff2e;border-radius:22px;max-width:380px;width:100%;padding:28px 24px;text-align:center;box-shadow:0 30px 80px #000a;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}.age-box h3{font-size:22px;margin:0 0 8px}.age-box p{opacity:.85;margin:0 0 22px;font-size:15px;line-height:1.4}.age-box .age-btns{display:flex;gap:10px}.age-box button{font-family:inherit;flex:1;padding:14px 10px;border-radius:99px;border:0;font-weight:800;font-size:16px;cursor:pointer}.age-box .age-yes{background:#f5b800;color:#2a0b49}.age-box .age-no{background:#ffffff1f;color:#f4ecfb}.age-box .age-msg{margin-top:14px;font-size:14px;color:#ffb4b4}</style>
+<script>(function(){
+var KEY='sdn-18';function ok(){try{return sessionStorage.getItem(KEY)==='1'}catch(e){return window.__sdn18===1}}
+function setok(){try{sessionStorage.setItem(KEY,'1')}catch(e){window.__sdn18=1}}
+function alc(el){var t=(el.getAttribute('data-name')||el.getAttribute('data-text')||'');if(!t){var c=el.closest('article[data-item]');t=c?(c.getAttribute('data-text')||''):''}return /absolut/i.test(t)}
+var pend=null;
+function ask(el){
+ var ov=document.createElement('div');ov.className='age-ov';ov.setAttribute('role','dialog');ov.setAttribute('aria-modal','true');
+ ov.innerHTML='<div class="age-box"><h3>Bebida alcoólica</h3><p>Este item contém bebida alcoólica (Absolut). Você confirma ter 18 anos ou mais?</p><div class="age-btns"><button type="button" class="age-no">Não</button><button type="button" class="age-yes">Sim</button></div><div class="age-msg" hidden>A venda de bebida alcoólica é proibida para menores de 18 anos.</div></div>';
+ document.body.appendChild(ov);
+ ov.querySelector('.age-yes').onclick=function(){setok();ov.remove();pend=el;el.click();pend=null};
+ ov.querySelector('.age-no').onclick=function(){ov.querySelector('.age-msg').hidden=false;setTimeout(function(){ov.remove()},1800)};
+}
+document.addEventListener('click',function(e){
+ if(pend||ok())return;
+ var el=e.target.closest&&e.target.closest('[data-add],article[data-item]');
+ if(!el||!alc(el))return;
+ if(e.target.closest('.age-ov'))return;
+ e.preventDefault();e.stopPropagation();e.stopImmediatePropagation();ask(el);
+},true);
+})();</script></body></html>
