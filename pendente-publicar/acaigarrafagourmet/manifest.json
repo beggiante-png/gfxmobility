@@ -43,6 +43,11 @@
    "size": 209449
   },
   {
+   "file": ".vercel/output/static/fotos/p_explosao-500.jpg",
+   "sha": "c6c9d3198a248bfdca8a77875f2efba6ee5f1f2a",
+   "size": 235304
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "385ff49bf920ef6163b19513a1bcbbdcfe4bd050",
    "size": 86890
@@ -51,6 +56,11 @@
    "file": ".vercel/output/static/fotos/p_maracuja-300.jpg",
    "sha": "1f26ee039075842cd91ace78583828284d0b0c62",
    "size": 201642
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-500.jpg",
+   "sha": "07bd9bfde9f3e94bf2e5bd902fdb01c427f4d3f6",
+   "size": 237551
   },
   {
    "file": ".vercel/output/static/fotos/p_mesclado-300.jpg",
@@ -81,6 +91,11 @@
    "file": ".vercel/output/static/fotos/p_ovomaltine-300.jpg",
    "sha": "1e6f025f6cb4f2734831ed910c709f6526ca66fb",
    "size": 199927
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500.jpg",
+   "sha": "1e4d2389d678a1b6c7a56e28e4a8f91aecec643f",
+   "size": 215515
   },
   {
    "file": ".vercel/output/static/fotos/p_tradicional-300.jpg",
@@ -114,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0c20aa8420a1ad55a9c2732d20b9a07e65214385",
-   "size": 186766
+   "sha": "7b9cc4d04899d516e3e10a0a6565abbd484e0d86",
+   "size": 186818
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -129,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "f6fb943334f0e11b780e9c88eab636ce7aba9736",
-   "size": 200187
+   "sha": "b47d80a32e7a94dabe21c7cb25ee0745518c9e2b",
+   "size": 200213
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
