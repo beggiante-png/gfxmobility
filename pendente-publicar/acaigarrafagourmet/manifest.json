@@ -1,0 +1,116 @@
+{
+ "name": "acaigarrafagourmet",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "4b2aa6af9519459f41fa757cdf22d7c2371427ff",
+   "size": 359
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "4b2aa6af9519459f41fa757cdf22d7c2371427ff",
+   "size": 359
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "b6c6c4f9eff0ce6af0b01dc2384f126cf69f273c",
+   "size": 144024
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "e29617bac3d59d271da5d48370275b7eb04623ff",
+   "size": 142865
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "50a10845d5cd5221caadd07c8109960c579b8e09",
+   "size": 430729
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_completo-500.jpg",
+   "sha": "595cda9009a0cacc0d3bdd1784035d70727ddf4f",
+   "size": 215773
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_explosao-300.jpg",
+   "sha": "fb17e06b5f63da9927d8f283fd24059ab036a1ff",
+   "size": 209449
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "385ff49bf920ef6163b19513a1bcbbdcfe4bd050",
+   "size": 86890
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-300.jpg",
+   "sha": "1f26ee039075842cd91ace78583828284d0b0c62",
+   "size": 201642
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mesclado-300.jpg",
+   "sha": "72654ff6e9baad45de17e0fa90f5c744fd25f321",
+   "size": 191212
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ovomaltine-300.jpg",
+   "sha": "1e6f025f6cb4f2734831ed910c709f6526ca66fb",
+   "size": 199927
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "eded2d815757c9d17ef7ebaa3ea8c4ad958ef65d",
+   "size": 126608
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "7885ba272d92138b7d78118dbf826581c0232c8c",
+   "size": 60331
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "be7af256dfb70fddd57511d2b2db6a25a471e872",
+   "size": 328390
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "9c6759e08f172e744ec3f59d644371a087b857a3",
+   "size": 201535
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "452f4196ab5c19e9cf83306c38c853fc9c18cedd",
+   "size": 186668
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "327fb69ebd2809a9edc0032e36ec31910dd429ac",
+   "size": 716
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "74fc94f3aed74f5c528eaced74a40d29ebdd12c2",
+   "size": 1212
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "4800a9d08556a9084a12e9c0e9d00e14b7ce86da",
+   "size": 200138
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "a6866387399b33e235cdd29cbd0cd2ab9969bbc8",
+   "size": 769
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "3fc4d10fac6c3d5f657eeaf6e495b8a7187aec09",
+   "size": 1041
+  }
+ ]
+}
