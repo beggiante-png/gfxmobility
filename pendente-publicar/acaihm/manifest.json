@@ -43,19 +43,34 @@
    "size": 152622
   },
   {
-   "file": ".vercel/output/static/fotos/p_bt-calabresa.jpg",
+   "file": ".vercel/output/static/fotos/p_bt300-calabresa.jpg",
    "sha": "20d5e064bcd30f66f93753611ae920129521c3d1",
    "size": 222737
   },
   {
-   "file": ".vercel/output/static/fotos/p_bt-cheddar.jpg",
+   "file": ".vercel/output/static/fotos/p_bt300-cheddar.jpg",
    "sha": "4c6da237fab49c909be5bf62786202666475ca37",
    "size": 233324
   },
   {
-   "file": ".vercel/output/static/fotos/p_bt-explosao.jpg",
+   "file": ".vercel/output/static/fotos/p_bt300-explosao.jpg",
    "sha": "a0503728500cfb4d89a544af6934827f1569f443",
    "size": 265432
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bt500-calabresa.jpg",
+   "sha": "151f28f1db9261a369bd99347e63f1b72b2df7c7",
+   "size": 279946
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bt500-cheddar.jpg",
+   "sha": "b6ddc1b2298a6baefb01274d2d1c656d720f854b",
+   "size": 301424
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bt500-explosao.jpg",
+   "sha": "06094f9d778ae9da41d38b5d3f0208c2ac6a3684",
+   "size": 294181
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -144,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "c4008335c20a68adb65ac68e70da4be2745a6f67",
-   "size": 199268
+   "sha": "4611ec95fb1eaee012250714f01da73f4702aae5",
+   "size": 199304
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -159,8 +174,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "fe9654c9379fe6465b44f2c63f95af6107acfb82",
-   "size": 209092
+   "sha": "b1b3fae687ec20184aa5e21a5efbcdaa895d3667",
+   "size": 209110
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
