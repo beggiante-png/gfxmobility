@@ -44,7 +44,7 @@ SAB=[('nutella','Nutella','com Nutella, leite condensado e leite em pó.'),
 PROD=[]
 for cat,pr,sz,G in [(C3,15,'300 ml',G3),(C5,18,'500 ml',G5)]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d=G+d,o=[],av=True))
-BOX={'mesclado-300':(185,1665,440,960,0.80),'maracuja-300':(230,1565,385,855,0.80),'completo-500':(285,1555,320,760,0.93),'explosao-300':(320,1615,350,840,0.80),'ovomaltine-300':(225,1625,435,935,0.80)}   # (topo, base, esquerda, direita) da garrafa na foto enviada
+BOX={'mesclado-300':(185,1665,440,960,0.80),'maracuja-300':(230,1565,385,855,0.80),'completo-500':(285,1555,320,760,0.93),'explosao-300':(320,1615,350,840,0.80),'ovomaltine-300':(225,1625,435,935,0.80),'ninho-300':(195,1610,440,935,0.80),'tradicional-300':(230,1600,405,885,0.80),'nutella-500':(305,1595,495,910,0.93)}   # (topo, base, esquerda, direita) da garrafa na foto enviada
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):

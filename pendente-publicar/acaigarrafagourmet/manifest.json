@@ -58,9 +58,24 @@
    "size": 191212
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-300.jpg",
+   "sha": "7cdd435acdd899f798cd23a4f13a211ebba4757f",
+   "size": 175998
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-500.jpg",
+   "sha": "511056f5842406ddbbb605b58856b780ad9c657d",
+   "size": 236866
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ovomaltine-300.jpg",
    "sha": "1e6f025f6cb4f2734831ed910c709f6526ca66fb",
    "size": 199927
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-300.jpg",
+   "sha": "6625f0680608c3556505a92fdfea1110841d49a3",
+   "size": 183918
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -84,8 +99,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "452f4196ab5c19e9cf83306c38c853fc9c18cedd",
-   "size": 186668
+   "sha": "21938f70278651079bf9db174bb99404e03f78db",
+   "size": 186714
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "4800a9d08556a9084a12e9c0e9d00e14b7ce86da",
-   "size": 200138
+   "sha": "e0d181be46db968e84f30a1c3b7d564ca443e2a5",
+   "size": 200161
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
