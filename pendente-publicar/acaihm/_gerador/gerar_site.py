@@ -71,7 +71,10 @@ def foto(chave,f):
         else:
             x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
         n_='p_%s.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
-    if chave in CREME or chave.startswith('bt'):
+    if chave.startswith('bt'):   # fotos da batata enviadas pelo dono (4:5): quadrado com a bandeja e os molhos inteiros
+        k=chave[6:];im=Image.open(H+'/fontes/bt_%s.jpg'%k).convert('RGB');W_,H_=im.size
+        n_='p_bt-%s.jpg'%k;save(n_,im.crop((0,H_-W_,W_,H_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    if chave in CREME:
         if chave in CREME:arq,esc=CREME[chave];im=Image.open(H+'/fontes/%s.png'%arq).convert('RGB')
         else:
             tam=chave[2:5];arq='c_bt%s_%s'%(tam,chave[6:]);im=Image.open(H+'/fontes/%s.png'%arq).convert('RGB');w0,h0=im.size;im=im.crop((int(w0*0.02),int(h0*0.07),int(w0*0.98),int(h0*0.92)));esc=0.98 if tam=='500' else 0.86
