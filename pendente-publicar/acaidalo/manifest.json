@@ -58,14 +58,19 @@
    "size": 234876
   },
   {
-   "file": ".vercel/output/static/fotos/p_promo-natal.jpg",
-   "sha": "ba0105ef48ef93d547e862023e06bceeb5a1b804",
-   "size": 219908
+   "file": ".vercel/output/static/fotos/p_promo-natal-2.jpg",
+   "sha": "9c20d97b41e8777666439755c81b92c0dc8ad57e",
+   "size": 252436
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "b9f5f29c939d2400ff644739e467876c97399c00",
    "size": 140185
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo.jpg",
+   "sha": "b35c0f34a61801a3d068036d8aaf9829b4c57205",
+   "size": 422693
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -84,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "d70d5ece25d19cafd0c1cd310ccc9daffbfeb400",
-   "size": 189829
+   "sha": "489e8afaf703c3b23b03d93323c227ee3e35e052",
+   "size": 190019
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "eaeeca90dcb4210cc8abbb1432170f2dc1e12d5b",
-   "size": 213100
+   "sha": "f85fb12ffd336a875c5f557239b458777eefb0b3",
+   "size": 213102
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
