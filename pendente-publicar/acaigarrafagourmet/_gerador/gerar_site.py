@@ -44,7 +44,7 @@ SAB=[('nutella','Nutella','com Nutella, leite condensado e leite em pó.'),
 PROD=[]
 for cat,pr,sz,G in [(C3,15,'300 ml',G3),(C5,18,'500 ml',G5)]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d=G+d,o=[],av=True))
-BOX={'mesclado-300':(185,1665,440,960,0.80),'maracuja-300':(230,1565,385,855,0.80),'completo-500':(285,1555,320,760,0.93),'explosao-300':(320,1615,350,840,0.80),'ovomaltine-300':(225,1625,435,935,0.80),'ninho-300':(195,1610,440,935,0.80),'tradicional-300':(230,1600,405,885,0.80),'nutella-500':(95,1665,490,915,0.93),'mesclado-500':(110,1680,465,935,0.93),'tradicional-500':(65,1685,430,910,0.93),'ninho-500':(90,1670,450,940,0.93),'ovomaltine-500':(90,1655,465,915,0.93),'maracuja-500':(0,1670,415,945,0.93),'explosao-500':(60,1665,320,880,0.93)}   # (topo, base, esquerda, direita) da garrafa na foto enviada
+BOX={'mesclado-300':(185,1665,440,960,0.80),'maracuja-300':(230,1565,385,855,0.80),'completo-500':(70,1690,305,790,0.93),'explosao-300':(320,1615,350,840,0.80),'ovomaltine-300':(225,1625,435,935,0.80),'ninho-300':(195,1610,440,935,0.80),'tradicional-300':(230,1600,405,885,0.80),'nutella-500':(95,1665,490,915,0.93),'mesclado-500':(110,1680,465,935,0.93),'tradicional-500':(65,1685,430,910,0.93),'ninho-500':(90,1670,450,940,0.93),'ovomaltine-500':(90,1655,465,915,0.93),'maracuja-500':(0,1670,415,945,0.93),'explosao-500':(60,1665,320,880,0.93)}   # (topo, base, esquerda, direita) da garrafa na foto enviada
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
@@ -58,7 +58,7 @@ def foto(chave,f):
         pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,l-20)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r-20)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
     else:
         x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
-    n_='p_%s.jpg'%(chave+('-2' if chave=='nutella-500' else ''));save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    n_='p_%s.jpg'%(chave+('-2' if chave in ('nutella-500','completo-500') else ''));save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))

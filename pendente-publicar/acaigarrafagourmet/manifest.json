@@ -33,9 +33,9 @@
    "size": 430729
   },
   {
-   "file": ".vercel/output/static/fotos/p_completo-500.jpg",
-   "sha": "595cda9009a0cacc0d3bdd1784035d70727ddf4f",
-   "size": 215773
+   "file": ".vercel/output/static/fotos/p_completo-500-2.jpg",
+   "sha": "796715f946d988ebb90b127e5c7ac613fffa2fcc",
+   "size": 223948
   },
   {
    "file": ".vercel/output/static/fotos/p_explosao-300.jpg",
@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "7b9cc4d04899d516e3e10a0a6565abbd484e0d86",
-   "size": 186818
+   "sha": "2f0d91f4a15f1b18946faf8b887cf67747b9a3af",
+   "size": 186822
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -144,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "b47d80a32e7a94dabe21c7cb25ee0745518c9e2b",
-   "size": 200213
+   "sha": "ee353c796ed4c8356969f7034108961702d02fd3",
+   "size": 200215
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
