@@ -78,6 +78,16 @@
    "size": 78768
   },
   {
+   "file": ".vercel/output/static/fotos/p_mbacia-300.jpg",
+   "sha": "de66e611a3d161df67c85b5d45cca958c26767d3",
+   "size": 235308
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mbacia-500.jpg",
+   "sha": "00182cbded065ff12687b8c450dc4b52753fe735",
+   "size": 247598
+  },
+  {
    "file": ".vercel/output/static/fotos/p_morango-300.jpg",
    "sha": "65c1774bcbed77b30971b180931b8785d0af9345",
    "size": 189887
@@ -86,16 +96,6 @@
    "file": ".vercel/output/static/fotos/p_morango-500.jpg",
    "sha": "43401f102c64bd3bbf2ee1e9c8828aec5303ac59",
    "size": 189252
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_morango-bacia-300.jpg",
-   "sha": "da440ee75cfda8af62038e1f23a2277420fa6c1b",
-   "size": 105418
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_morango-bacia-500.jpg",
-   "sha": "e3625c90a97f26c69972a20ce499e72125f76574",
-   "size": 134720
   },
   {
    "file": ".vercel/output/static/fotos/p_nutella-300.jpg",
@@ -159,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4611ec95fb1eaee012250714f01da73f4702aae5",
-   "size": 199304
+   "sha": "71afd0c3dc40d2db55d80863e745addc1ae211fa",
+   "size": 199276
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -174,8 +174,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "b1b3fae687ec20184aa5e21a5efbcdaa895d3667",
-   "size": 209110
+   "sha": "573c18a8af70808b88fcb3b71e1084513545ad5c",
+   "size": 209096
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
