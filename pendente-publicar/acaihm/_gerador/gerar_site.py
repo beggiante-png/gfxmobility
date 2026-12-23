@@ -74,9 +74,10 @@ def foto(chave,f):
     if chave.startswith('bt'):   # fotos da batata enviadas pelo dono (4:5): quadrado com a bandeja e os molhos inteiros
         k=chave[6:];tam=chave[2:5];im=Image.open(H+'/fontes/'+('bt500_%s.jpg'%k if tam=='500' else 'bt_%s.jpg'%k)).convert('RGB');W_,H_=im.size
         n_='p_bt%s-%s.jpg'%(tam,k);save(n_,im.crop((0,H_-W_,W_,H_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
-    if chave in ('morango-bacia-300','morango-bacia-500'):   # fotos das bacias com morango enviadas pelo dono (4:5): quadrado com a bacia inteira
-        tam=chave[-3:];im=Image.open(H+'/fontes/bm_%s.jpg'%tam).convert('RGB');W_,H_=im.size
-        n_='p_mbacia-%s.jpg'%tam;save(n_,im.crop((0,H_-W_,W_,H_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    BM={'bacia-300':('bm_300','p_bacia2-300'),'bacia-500':('bm_500','p_bacia2-500'),'morango-bacia-300':('bn_morango','p_novmorango'),'morango-bacia-500':('bn_morango','p_novmorango'),'pacoca-bacia-300':('bp_300','p_npacoca-300'),'pacoca-bacia-500':('bp_500','p_npacoca-500')}
+    if chave in BM:   # fotos das bacias enviadas pelo dono (4:5): quadrado com a bacia inteira
+        arq,nome=BM[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
+        n_=nome+'.jpg';save(n_,im.crop((0,H_-W_,W_,H_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave in CREME:
         if chave in CREME:arq,esc=CREME[chave];im=Image.open(H+'/fontes/%s.png'%arq).convert('RGB')
         else:
