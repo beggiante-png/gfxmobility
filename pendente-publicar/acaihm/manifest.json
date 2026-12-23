@@ -88,6 +88,11 @@
    "size": 189252
   },
   {
+   "file": ".vercel/output/static/fotos/p_novmorango-500.jpg",
+   "sha": "017c16c563b8e399412221b8579c7ccc6075596f",
+   "size": 233801
+  },
+  {
    "file": ".vercel/output/static/fotos/p_novmorango.jpg",
    "sha": "0a85b0bf140e04ef36816311a4a7312e068f42e3",
    "size": 239646
@@ -154,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "64807cdaf1b640e857651cc6346abd7963937dd0",
-   "size": 199260
+   "sha": "2bf725d2baf90808e82fb0f4a427e1210b9a3cc0",
+   "size": 199268
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -169,8 +174,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "bfe7787366493cdfbdb4815882f14080f2484f1a",
-   "size": 209088
+   "sha": "978571f0e5d23165d3800cd7371064e149ec33d1",
+   "size": 209092
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
