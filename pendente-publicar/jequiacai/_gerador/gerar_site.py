@@ -39,11 +39,12 @@ PRG={'400':22.0,'500':25.0}
 PROD=[]
 for t_,cat in (('400','Garrafa gourmet 400 ml'),('500','Garrafa gourmet 500 ml')):
     for k,n,d in GAR:PROD.append(dict(k='gar-%s-%s'%(k,t_),n='%s · %s ml'%(n,t_),p=PRG[t_],c=cat,d='Garrafa gourmet de %s ml: '%t_+d,o=[],av=True))
-PROD+=[dict(k='cp-premium',n='Açaí Premium · copo',p=24.0,c='Copos',d='Açaí premium cremoso com creme de ninho, geleia de morango artesanal e leite em pó para finalizar.',o=[tam([('300 ml',24),('400 ml',27),('500 ml',31)])],av=True)]
 for t_,pr_ in (('300',27.0),('400',30.0),('500',35.0)):
     PROD.append(dict(k='cp-tapioca-'+t_,n='Açaí Tapioca dos Deuses · copo %s ml'%t_,p=pr_,c='Copos',d='Copo de %s ml: açaí com creme de tapioca e coco, leite ninho, leite condensado e flocos de arroz. Uma combinação perfeita para os amantes de açaí!'%t_,o=[],av=True))
 for t_,pr_ in (('300',26.0),('400',28.0),('500',36.0)):
     PROD.append(dict(k='cp-premium2-'+t_,n='Açaí Premium 2 · copo %s ml'%t_,p=pr_,c='Copos',d='Copo de %s ml: açaí premium 2 com creme de cupuaçu, creme de ninho, banana fresca e Nutella. Camadas de prazer que conquistam!'%t_,o=[],av=True))
+for t_,pr_ in (('300',24.0),('400',27.0),('500',31.0)):
+    PROD.append(dict(k='cp-premium-'+t_,n='Açaí Premium · copo %s ml'%t_,p=pr_,c='Copos',d='Copo de %s ml: açaí premium cremoso com creme de ninho, geleia de morango artesanal e leite em pó para finalizar. Irresistível, leve e cremoso!'%t_,o=[],av=True))
 # fotos das garrafas do dono (9:16): (topo, base, esquerda, direita) na escala de ~1125 px de largura
 BOX5={'ninho':(260,1860,300,835),'ovomaltine':(215,1905,255,865),'maracuja':(160,1830,285,810),'cupuacu':(140,1870,180,740),'nutella':(130,1750,270,850)}
 BOX={'ninho':(95,1845,315,830),'ovomaltine':(100,1890,280,840),'maracuja':(165,1830,305,785),'cupuacu':(165,1850,185,730),'nutella':(145,1760,300,815)}
@@ -53,9 +54,9 @@ def _pp(k,n):
 CP={'cp-premium':('cartaz_premium',358,480,1052,1100),'cp-tapioca':('cartaz_tapioca',0,372,700,1185),'cp-premium2':('cartaz_premium2',545,300,1140,1092)}
 def foto(chave,f):
     import numpy as np
-    if chave.startswith(('cp-tapioca-','cp-premium2-')):   # fotos dos copos da tapioca enviadas pelo dono (9:16): quadrado com o copo inteiro; 500 ml ocupa mais que 300 ml
-        tp=chave[-3:];tap='tapioca' in chave;im=Image.open(H+'/fontes/%s_%s.jpg'%('gt' if tap else 'gp2',tp)).convert('RGB');W_,H_=im.size;fc=W_/1125
-        t,b,l,r=({'300':(470,1690,160,980),'400':(330,1725,115,1005),'500':(340,1905,15,1120)} if tap else {'300':(545,1565,225,905),'400':(405,1655,185,935),'500':(420,1690,170,960)})[tp];t,b,l,r=[int(v*fc) for v in (t,b,l,r)]
+    if chave.startswith(('cp-tapioca-','cp-premium2-','cp-premium-')):   # fotos dos copos da tapioca enviadas pelo dono (9:16): quadrado com o copo inteiro; 500 ml ocupa mais que 300 ml
+        tp=chave[-3:];fam='gt' if 'tapioca' in chave else ('gp2' if 'premium2' in chave else 'gp');im=Image.open(H+'/fontes/%s_%s.jpg'%(fam,tp)).convert('RGB');W_,H_=im.size;fc=W_/1125
+        t,b,l,r={'gt':{'300':(470,1690,160,980),'400':(330,1725,115,1005),'500':(340,1905,15,1120)},'gp2':{'300':(545,1565,225,905),'400':(405,1655,185,935),'500':(420,1690,170,960)},'gp':{'300':(480,1570,255,845),'400':(395,1725,220,885),'500':(275,1655,190,930)}}[fam][tp];t,b,l,r=[int(v*fc) for v in (t,b,l,r)]
         S=int((b-t)/{'300':0.66,'400':0.82,'500':0.97}[tp]);cy=(t+b)//2;top=cy-S//2;a=np.array(im)
         pt=max(0,-top);pb=max(0,top+S-H_)
         if pt or pb:a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
