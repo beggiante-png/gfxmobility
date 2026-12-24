@@ -43,7 +43,7 @@ PROD+=[dict(k='cp-premium',n='Açaí Premium · copo',p=24.0,c='Copos',d='Açaí
  dict(k='cp-tapioca',n='Açaí Tapioca dos Deuses · copo',p=27.0,c='Copos',d='Açaí com creme de tapioca e coco, leite ninho, leite condensado e flocos de arroz. Uma combinação perfeita para os amantes de açaí!',o=[tam([('300 ml',27),('400 ml',30),('500 ml',35)])],av=True),
  dict(k='cp-premium2',n='Açaí Premium 2 · copo',p=26.0,c='Copos',d='Açaí premium 2 com creme de cupuaçu, creme de ninho, banana fresca e Nutella. Camadas de prazer que conquistam!',o=[tam([('300 ml',26),('400 ml',28),('500 ml',36)])],av=True)]
 # fotos das garrafas do dono (9:16): (topo, base, esquerda, direita) na escala de ~1125 px de largura
-BOX5={'ninho':(260,1860,300,835),'ovomaltine':(215,1905,255,865),'maracuja':(160,1830,285,810),'cupuacu':(140,1870,180,740)}
+BOX5={'ninho':(260,1860,300,835),'ovomaltine':(215,1905,255,865),'maracuja':(160,1830,285,810),'cupuacu':(140,1870,180,740),'nutella':(130,1750,270,850)}
 BOX={'ninho':(95,1845,315,830),'ovomaltine':(100,1890,280,840),'maracuja':(165,1830,305,785),'cupuacu':(165,1850,185,730),'nutella':(145,1760,300,815)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
