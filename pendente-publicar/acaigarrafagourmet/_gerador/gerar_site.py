@@ -29,6 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
+Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
 G5='Açaí na garrafa gourmet de 500 ml, super gelado e irresistível, ';G3='Açaí na garrafa gourmet de 300 ml, super gelado e irresistível, '
@@ -77,7 +78,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí super gelado e irresistível, em 8 sabores, nas garrafas de 300 ml e 500 ml. Experimentou, se apaixonou! Peça pelo site e receba em casa.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Experimentou, se apaixonou!</h2>'),
       ('<span>Loja delivery</span>','<span>Delivery · (69) 99279-9915</span>'),('Loja delivery','Delivery · (69) 99279-9915'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa de 300 ml grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>Seja muito bem-vindo(a) ao Açaí na Garrafa Gourmet! Trabalhamos para oferecer uma experiência deliciosa, com muito sabor e qualidade em cada garrafa: açaí super gelado e irresistível, em 8 sabores, nas garrafas de 300 ml e 500 ml. Peça pelo site e receba em casa!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME).replace('Gourmet Gourmet','Gourmet')
@@ -98,7 +99,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('agg-v28','agg-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}</style>',1)
+s=prefixo(textos(s));s=s.replace('agg-v28','agg-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
