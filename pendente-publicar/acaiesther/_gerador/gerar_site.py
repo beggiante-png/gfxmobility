@@ -32,26 +32,32 @@ B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANC
 Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
-C3='Açaí na garrafa 300 ml'
-SAB=[('tradicional','Tradicional','açaí com leite em pó e leite condensado.'),('pacoca','Paçoca','açaí com creme de paçoca.'),('maracuja','Maracujá','açaí com creme de maracujá.'),('nutella','Nutella','açaí com Nutella.')]
-PROD=[dict(k=k+'-300',n=n+' · 300 ml',p=18.0,c=C3,d='Garrafinha de 300 ml: '+d,o=[],av=True) for k,n,d in SAB]
-# fotos da arte dos sabores (menu.jpg, 1284 px de largura): quadrante da foto e (topo, base, esquerda, direita) da garrafa, na escala de 924 px
-# fotos enviadas pelo dono (9:16): (topo, base, esquerda, direita) da garrafa; quadrado com a garrafa inteira e os lados completados com o fundo da foto (espelhado, nítido)
-BOX={'tradicional':(335,1700,325,755),'pacoca':(345,1750,455,880),'maracuja':(395,1745,325,745),'nutella':(350,1675,360,765)}
+C3='Açaí na garrafa 300 ml';C5='Açaí na garrafa 500 ml'
+SAB=[('tradicional','Tradicional','açaí tradicional, cremoso e gelado.','acai-puro'),('maracuja','Maracujá','açaí com creme de maracujá.','maracuja'),('morango','Morango','açaí com creme de morango.','morango'),('nutella','Nutella','açaí com Nutella.','nutella')]
+PREC={'300':18.0,'500':25.0}   # 500 ml: preço provisório, o dono ajusta no painel
+PROD=[]
+for tam,cat in (('300',C3),('500',C5)):
+    for k,n,d,_ in SAB:PROD.append(dict(k=k+'-'+tam,n=n+' · '+tam+' ml',p=PREC[tam],c=cat,d='Garrafinha de %s ml: '%tam+d,o=[],av=True))
+# fotos enviadas pelo dono (9:16, ~1125x2000 na escala de referência): (topo, base, esquerda, direita) da garrafa; 500 ml ocupa mais do quadrado que 300 ml
+KS=1152/1125
+BOX={'300':{'acai-puro':(325,1700,465,905),'maracuja':(300,1745,180,640),'morango':(380,1730,295,715),'nutella':(415,1790,300,690)},
+     '500':{'acai-puro':(200,1790,310,835),'nutella':(135,1830,300,835),'morango':(180,1850,290,840),'maracuja':(180,1790,280,850)}}
+FILL={'300':0.72,'500':0.95}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     import os
     import numpy as np
-    k=chave.replace('-300','');src=H+'/fontes/es_%s.jpg'%k
-    if k not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'
-    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[k];S=min(int((b-t)/0.84),H_);cy=(t+b)//2
+    k,tam=chave.rsplit('-',1);arq=[x[3] for x in SAB if x[0]==k][0]
+    src=H+'/fontes/g%s_%s.jpg'%(tam,arq)
+    if not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=[int(v*KS) for v in BOX[tam][arq]];S=min(int((b-t)/FILL[tam]),H_);cy=(t+b)//2
     top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
     if pad>0:
         pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,l-20)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r-20)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
     else:
         x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
-    n_='p_%s-2.jpg'%k;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    n_='p_%s-%s-3.jpg'%(k,tam);save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -59,7 +65,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafinha de 300 ml: Tradicional, Paçoca, Maracujá e Nutella. Delivery e retirada em Ariquemes - RO, aberto 24 horas. Peça pelo site.'
+DESC='açaí na garrafinha de 300 e 500 ml: Tradicional, Maracujá, Morango e Nutella. Delivery e retirada em Ariquemes - RO, aberto 24 horas. Peça pelo site.'
 HORA='Aberto 24 horas'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -67,12 +73,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Delivery · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Uma dose de sabor em cada garrafa!'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Garrafinhas de açaí de 300 ml nos sabores Tradicional, Paçoca, Maracujá e Nutella. Delivery e retirada. Peça pelo site.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Garrafinhas de açaí de 300 e 500 ml nos sabores Tradicional, Maracujá, Morango e Nutella. Delivery e retirada. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Uma dose de sabor em cada garrafa</h2>'),
       ('<span>Loja delivery</span>','<span>Ariquemes - RO · Delivery e retirada</span>'),('Loja delivery','Ariquemes - RO · Delivery e retirada'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafinha de 300 ml grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Esther Açaí na Garrafa leva uma dose de sabor em cada garrafa: garrafinhas de 300 ml nos sabores Tradicional, Paçoca, Maracujá e Nutella. Aberto 24 horas, com delivery e retirada em Ariquemes. Peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Esther Açaí na Garrafa leva uma dose de sabor em cada garrafa: garrafinhas de 300 e 500 ml nos sabores Tradicional, Maracujá, Morango e Nutella. Aberto 24 horas, com delivery e retirada em Ariquemes. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME).replace('Esther Esther','Esther')
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
