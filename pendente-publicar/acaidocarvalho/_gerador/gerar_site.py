@@ -29,14 +29,16 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
+Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
 SAB=[('ninho','Ninho','mousse de Ninho'),('morango','Morango','mousse de morango'),('maracuja','Maracujá','mousse de maracujá'),('pacoca','Paçoca','mousse de paçoca'),('oreo','Oreo','mousse de Oreo')]
 CTP=['Ninho','Morango','Maracujá','Maracujá e morango','Napolitano']
-PREC={'300':14.0,'500':16.0}   # 500 ml: preço do cartaz da garrafa maior (R$ 16), a confirmar com o dono
+PREC={'300':14.0,'500':16.0}   # garrafa de 400 ml: R$ 16 do cartaz
 PROD=[]
-for tam,cat in (('300','Garrafinhas 300 ml'),('500','Garrafinhas 500 ml')):
-    for k,n,d in SAB:PROD.append(dict(k=k+'-'+tam,n=n+' · '+tam+' ml',p=PREC[tam],c=cat,d='Garrafinha de %s ml: açaí 100%% natural, cremoso e saboroso, com %s.'%(tam,d),o=[],av=True))
+TL={'300':'300','500':'400'}   # a garrafa maior é de 400 ml (o código interno '500' só nomeia os arquivos de foto)
+for tam,cat in (('300','Garrafinhas 300 ml'),('500','Garrafinhas 400 ml')):
+    for k,n,d in SAB:PROD.append(dict(k=k+'-'+tam,n=n+' · '+TL[tam]+' ml',p=PREC[tam],c=cat,d='Garrafinha de %s ml: açaí 100%% natural, cremoso e saboroso, com %s.'%(TL[tam],d),o=[],av=True))
 PROD.append(dict(k='copo-440',n='Copo trufado · 440 ml',p=20.0,c='Copos trufados',d='Copo de 440 ml: todo o sabor do açaí com cremosidade única. Cremoso, gelado e irresistível! Pode escolher até 2 sabores.',
   o=[{'id':'cp','name':'Escolha até 2 sabores','min':1,'max':2,'choices':[{'id':'cp%d'%i,'name':n_,'price':0} for i,n_ in enumerate(CTP)]}],av=True))
 # fotos do dono (9:16). (arquivo, fator display->pixel, (topo, base, esquerda, direita) da garrafa na foto)
@@ -77,7 +79,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='garrafinhas de açaí de 300 e 500 ml em 5 sabores de mousse e copos trufados de 440 ml. Delivery em Porto Velho - RO. Peça pelo site.'
+DESC='garrafinhas de açaí de 300 e 400 ml em 5 sabores de mousse e copos trufados de 440 ml. Delivery em Porto Velho - RO. Peça pelo site.'
 HORA='Seg, ter, qua e sex 13h–23h · Qui 14h–23h · Sáb 9h–18h · Dom 12h40–23h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -85,12 +87,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Delivery · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Sua dose diária de felicidade!'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Cremoso, saboroso e irresistível: garrafinhas de 300 e 500 ml com o mousse que você escolher e copos trufados de 440 ml. Peça pelo site.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Cremoso, saboroso e irresistível: garrafinhas de 300 e 400 ml com o mousse que você escolher e copos trufados de 440 ml. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sua dose diária de felicidade</h2>'),
       ('<span>Loja delivery</span>','<span>Porto Velho - RO · Delivery</span>'),('Loja delivery','Porto Velho - RO · Delivery'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafinha de 300 ml grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí do Carvalho é a sua dose diária de felicidade: açaí 100% natural, feito com amor, em garrafinhas de 300 e 500 ml com mousse de Ninho, Morango, Maracujá, Paçoca ou Oreo, e copos trufados de 440 ml. Energia e disposição para qualquer hora do dia, em Porto Velho. Peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí do Carvalho é a sua dose diária de felicidade: açaí 100% natural, feito com amor, em garrafinhas de 300 e 400 ml com mousse de Ninho, Morango, Maracujá, Paçoca ou Oreo, e copos trufados de 440 ml. Energia e disposição para qualquer hora do dia, em Porto Velho. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -109,7 +111,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('acv-v28','acv-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}</style>',1)
+s=prefixo(textos(s));s=s.replace('acv-v28','acv-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
