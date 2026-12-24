@@ -38,19 +38,29 @@
    "size": 136500
   },
   {
-   "file": ".vercel/output/static/fotos/p_cp-premium2.jpg",
-   "sha": "06f64d60be5b7f14eaba3c41a51ecfd3fc4bcf99",
-   "size": 127950
+   "file": ".vercel/output/static/fotos/p_cp-premium2-300-2.jpg",
+   "sha": "1679576891f478787e4afeb8638f44f9b25b2197",
+   "size": 256564
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cp-premium2-400-2.jpg",
+   "sha": "b435081513762733d476c96fa51b85dec8f8762c",
+   "size": 276901
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cp-premium2-500-2.jpg",
+   "sha": "262357ba58d1fb9d2e8669dc30d8b99d4af964dd",
+   "size": 255260
   },
   {
    "file": ".vercel/output/static/fotos/p_cp-tapioca-300-2.jpg",
-   "sha": "c1c3eef5d7b0e30736a56388f2b72a85e3791336",
-   "size": 265403
+   "sha": "de01ea26f5e84bdf564178eb838b7cf974ba7bfe",
+   "size": 266624
   },
   {
    "file": ".vercel/output/static/fotos/p_cp-tapioca-400-2.jpg",
-   "sha": "4eae176af663b2ac9857f14a1def8f48c930be4f",
-   "size": 256621
+   "sha": "384de4a792bd96e79c399fbb50bf544a5e00fb95",
+   "size": 256177
   },
   {
    "file": ".vercel/output/static/fotos/p_cp-tapioca-500-2.jpg",
@@ -134,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "af9a2f36cf4b91d06412a6ecde3afbd6a126f825",
-   "size": 185922
+   "sha": "8c52ef3f9a1f4a2a9202f38f4518299d279663dc",
+   "size": 188824
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -149,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "6fce18e1dc587dcbaa5f60f06378be9210aad811",
-   "size": 200081
+   "sha": "9b3e5fec2a248e7ec42121d7b62d67580b3d6ad6",
+   "size": 200949
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
