@@ -36,7 +36,21 @@ PROD=[dict(k='nutella-500',n='Nutella · 500 ml',p=20.0,c=C5,d='Garrafa de 500 m
  dict(k='ninho-500',n='Ninho · 500 ml',p=20.0,c=C5,d='Garrafa de 500 ml: açaí gourmet com creme de Ninho.',o=[],av=True),
  dict(k='maracuja-500',n='Maracujá · 500 ml',p=20.0,c=C5,d='Garrafa de 500 ml: açaí gourmet com creme de maracujá.',o=[],av=True),
  dict(k='natural-500',n='Natural · 500 ml',p=15.0,c=C5,d='Garrafa de 500 ml: açaí natural, puro, de verdade.',o=[],av=True)]
-def foto(chave,f):return 'fotos/p_logo.jpg'   # ainda sem fotos próprias: usa a logo da loja
+BOX={'maracuja':(355,1460,385,805,0.80),'ninho':(355,1460,385,805,0.80),'nutella':(355,1460,385,805,0.80),'natural':(340,1470,425,890,0.80)}   # (topo, base, esquerda, direita, fração)
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
+def foto(chave,f):
+    import os
+    import numpy as np
+    k=chave.replace('-500','');src=H+'/fontes/au_%s.jpg'%k
+    if k not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r,fill=BOX[k];S=min(int((b-t)/fill),H_);cy=(t+b)//2
+    top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
+    if pad>0:
+        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,l-20)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r-20)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+    else:
+        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    n_='p_%s.jpg'%k;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
