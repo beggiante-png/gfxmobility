@@ -48,29 +48,54 @@
    "size": 147308
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-cupuacu.jpg",
-   "sha": "a21ab2b27329165ac259a78d74b0e4b5b746af76",
-   "size": 233858
+   "file": ".vercel/output/static/fotos/p_gar-cupuacu-400-2.jpg",
+   "sha": "de905db7fa8b95ffd8c7cd5340a8ee6cc605ae93",
+   "size": 235898
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-maracuja.jpg",
-   "sha": "c1a7c80d810f68676a4a8b372a2dfb0457322e26",
-   "size": 245351
+   "file": ".vercel/output/static/fotos/p_gar-cupuacu-500-2.jpg",
+   "sha": "ce29d38f50e03937183608bf2ca0fd80a89eab34",
+   "size": 255356
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ninho.jpg",
-   "sha": "d02ec157f7dd50bfdce1263eab81b09393df1d29",
-   "size": 209543
+   "file": ".vercel/output/static/fotos/p_gar-maracuja-400-2.jpg",
+   "sha": "d12019ac6e1feb7937c84a13973f116396e49dbe",
+   "size": 249082
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-nutella.jpg",
-   "sha": "5b101dd09e9b298ea1c9c80d4b5143b74c24ca72",
-   "size": 240115
+   "file": ".vercel/output/static/fotos/p_gar-maracuja-500-2.jpg",
+   "sha": "914ed6b4f758a452b755b0d7cbab5fc604b4701a",
+   "size": 267065
   },
   {
-   "file": ".vercel/output/static/fotos/p_gar-ovomaltine.jpg",
-   "sha": "86ca292d665a9b68b6269ade7c4de52bab801a81",
-   "size": 219407
+   "file": ".vercel/output/static/fotos/p_gar-ninho-400-2.jpg",
+   "sha": "e1de1cd1fd2b3937e5e78976d6ad97366661fe21",
+   "size": 211618
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ninho-500-2.jpg",
+   "sha": "10dc23d3cff04afe91c5f8fc69a49c1f82486e4b",
+   "size": 238529
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-nutella-400-2.jpg",
+   "sha": "3954fea67fc38f7bcbefbb4e0a083f9368982297",
+   "size": 243676
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-nutella-500-2.jpg",
+   "sha": "44ba8cd68c613ddc81d456aac9c39c09483b40c9",
+   "size": 238490
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ovomaltine-400-2.jpg",
+   "sha": "57ccf22527e7e740c3604977677fe626729090b7",
+   "size": 219610
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gar-ovomaltine-500-2.jpg",
+   "sha": "35b11e1f524469413dab0383c26f10a32149ebc4",
+   "size": 238926
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -99,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "664bc3829ef6bc9240aef13fc75c0f92444d292b",
-   "size": 177324
+   "sha": "940a8f9843d8b2f332e24ab3b4ad69b63f0490c6",
+   "size": 182777
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -114,8 +139,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "fd82feab667c5f6454f994657860658c99d37457",
-   "size": 197740
+   "sha": "bd0fd9756d9f654351a93b533b64642fea629f45",
+   "size": 199132
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
