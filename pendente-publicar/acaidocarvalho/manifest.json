@@ -1,0 +1,106 @@
+{
+ "name": "acaidocarvalho",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "27c56ca33690d0a42a5e43e1f25a9273ef31665f",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "27c56ca33690d0a42a5e43e1f25a9273ef31665f",
+   "size": 352
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "0bf270e95afe807f58620e700125c1fe9f233750",
+   "size": 193599
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "801f7ac701b7d5ef9f6a035e83c764ab2453518b",
+   "size": 204464
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "3223ed955a4d6626adfb480ada073c5560e587e7",
+   "size": 524382
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_copo-440.jpg",
+   "sha": "a90d3f965f2f72bcfcd017b6298ed184b0accf1c",
+   "size": 110289
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_garrafa-300.jpg",
+   "sha": "cc714ba3a4e85ee0d11c3e6fc484f49568115e87",
+   "size": 50625
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_garrafa-400.jpg",
+   "sha": "359c5887a4323c8f68a913bebe34cd563b500a7a",
+   "size": 76815
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "c882498c6fb1dbf3a44a20a2bcc9e8f03af4218e",
+   "size": 121760
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "73c0f1992f46e2383992d6966f136cc71dc1199c",
+   "size": 180026
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "1833931c49d0ba8a8cc7ff259fcb6394c6f72fbf",
+   "size": 67093
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "c6eb22ad97e4c958aab21998aef1a5077d7115e8",
+   "size": 396413
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "3603351ae9ce034a62066d3201ace8f6c0e4707b",
+   "size": 237929
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "f2658528b6581f3b42b68b9b1dfbb9d9e5395def",
+   "size": 169627
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "c9f32f2c830895e661d6cde9f0964a12c2a23cdd",
+   "size": 712
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "7224386bac865cafd8cc44c6a437a6ef0bf18c04",
+   "size": 1205
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "4f4175131ec4641923b34ac5a4063a96a78c0f7f",
+   "size": 194816
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "be27d5e31aa7b36f14f01d87d3ffd23ef097927e",
+   "size": 748
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "a9f93206a7cb6991b9449d240f7ef0efbe91e474",
+   "size": 1041
+  }
+ ]
+}
