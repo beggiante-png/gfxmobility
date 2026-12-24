@@ -38,24 +38,24 @@
    "size": 25445
   },
   {
-   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
-   "sha": "cc0fb496e337d0d5e7d6d6535c732baa0e97bc25",
-   "size": 93786
+   "file": ".vercel/output/static/fotos/p_maracuja-2.jpg",
+   "sha": "ff66701f9d54dc78688a8f6bafacdd94b33fbbff",
+   "size": 222619
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella.jpg",
-   "sha": "b9935fc846746a8c523e4cfecf91ed2b6b591d79",
-   "size": 93530
+   "file": ".vercel/output/static/fotos/p_nutella-2.jpg",
+   "sha": "e1bff8c7bbc724bd18e10a739e9fc452d3214bfd",
+   "size": 204134
   },
   {
-   "file": ".vercel/output/static/fotos/p_pacoca.jpg",
-   "sha": "4c64ed2e35c0a034ffdc0df143a9a6a2a312c7e1",
-   "size": 88269
+   "file": ".vercel/output/static/fotos/p_pacoca-2.jpg",
+   "sha": "1270c9805e6b600feb55a87b8d9fb4828b660bbb",
+   "size": 208549
   },
   {
-   "file": ".vercel/output/static/fotos/p_tradicional.jpg",
-   "sha": "7fce4106f1fc8d7e1e0fc012c68ed7a6bf1105b6",
-   "size": 86925
+   "file": ".vercel/output/static/fotos/p_tradicional-2.jpg",
+   "sha": "ba8d023a906e2887029df18a61e2deeff489ed9f",
+   "size": 210436
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -79,8 +79,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a9aec92d545970cdea6800fb6db36bdcc9f0c444",
-   "size": 169413
+   "sha": "79f2d13f4cf31128dd5a9bdb6bdf19f7df158384",
+   "size": 169429
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "a54f044f6b1a29b6956c5a28f2e2afa89f87c66e",
-   "size": 194195
+   "sha": "d56bb83b56cf78cfacbdd1a4b7e57c9967d25d46",
+   "size": 194203
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

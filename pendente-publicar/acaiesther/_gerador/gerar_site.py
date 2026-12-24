@@ -35,25 +35,22 @@ C3='Açaí na garrafa 300 ml'
 SAB=[('tradicional','Tradicional','açaí com leite em pó e leite condensado.'),('pacoca','Paçoca','açaí com creme de paçoca.'),('maracuja','Maracujá','açaí com creme de maracujá.'),('nutella','Nutella','açaí com Nutella.')]
 PROD=[dict(k=k+'-300',n=n+' · 300 ml',p=18.0,c=C3,d='Garrafinha de 300 ml: '+d,o=[],av=True) for k,n,d in SAB]
 # fotos da arte dos sabores (menu.jpg, 1284 px de largura): quadrante da foto e (topo, base, esquerda, direita) da garrafa, na escala de 924 px
-K=1284/924
-# (garrafa: topo, base, esquerda, direita) e uma faixa limpa do fundo (esquerda, direita) do mesmo quadrante, na escala de 924 px
-QUAD={'tradicional':((398,866,80,222),(0,40)),'pacoca':((320,868,595,772),(790,924)),'maracuja':((1100,1625,130,300),(330,460)),'nutella':((1060,1676,612,812),(470,600))}
+# fotos enviadas pelo dono (9:16): (topo, base, esquerda, direita) da garrafa; quadrado com a garrafa inteira e os lados completados com o fundo da foto (espelhado, nítido)
+BOX={'tradicional':(335,1700,325,755),'pacoca':(345,1750,455,880),'maracuja':(395,1745,325,745),'nutella':(350,1675,360,765)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    import os
     import numpy as np
-    k=chave.replace('-300','')
-    if k not in QUAD:return 'fotos/p_logo.jpg'
-    (t,b,l,r),(sx0,sx1)=QUAD[k];im=Image.open(H+'/fontes/menu.jpg').convert('RGB')
-    t,b,l,r,sx0,sx1=[int(v*K) for v in (t,b,l,r,sx0,sx1)]
-    S=int((b-t)/0.88);cy=(t+b)//2;y0=cy-S//2;y1=y0+S
-    strip=np.array(im.crop((sx0,y0,sx1,y1)));tile=[strip,strip[:,::-1]];cols=[];w=0;i=0
-    while w<S:cols.append(tile[i%2]);w+=strip.shape[1];i+=1
-    bg=np.concatenate(cols,1)[:,:S]
-    can=Image.fromarray(bg);hb=b-y0+3;mg=10 if k=='tradicional' else 30;bot=im.crop((l-mg,y0,r+mg,y0+hb))
-    m=Image.new('L',bot.size,255);d_=ImageDraw.Draw(m)
-    for q in range(mg):d_.line((q,0,q,bot.height),fill=int(255*q/mg));d_.line((bot.width-1-q,0,bot.width-1-q,bot.height),fill=int(255*q/mg))
-    for q in range(6):d_.line((0,bot.height-1-q,bot.width,bot.height-1-q),fill=int(255*(1-(q+1)/7)*0+255*(5-q)/6))
-    can.paste(bot,((S-bot.width)//2,0),m)
-    n_='p_%s.jpg'%k;save(n_,can.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    k=chave.replace('-300','');src=H+'/fontes/es_%s.jpg'%k
+    if k not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[k];S=min(int((b-t)/0.84),H_);cy=(t+b)//2
+    top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
+    if pad>0:
+        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,l-20)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r-20)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+    else:
+        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    n_='p_%s-2.jpg'%k;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
