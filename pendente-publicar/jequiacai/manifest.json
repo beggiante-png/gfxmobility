@@ -43,9 +43,19 @@
    "size": 127950
   },
   {
-   "file": ".vercel/output/static/fotos/p_cp-tapioca.jpg",
-   "sha": "a331f443d3bb49ae4e638fe17fa19c017452fc19",
-   "size": 147308
+   "file": ".vercel/output/static/fotos/p_cp-tapioca-300-2.jpg",
+   "sha": "c1c3eef5d7b0e30736a56388f2b72a85e3791336",
+   "size": 265403
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cp-tapioca-400-2.jpg",
+   "sha": "4eae176af663b2ac9857f14a1def8f48c930be4f",
+   "size": 256621
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cp-tapioca-500-2.jpg",
+   "sha": "6463e3305b9b913b03bf4fad86302d5b9c766a16",
+   "size": 262368
   },
   {
    "file": ".vercel/output/static/fotos/p_gar-cupuacu-400-2.jpg",
@@ -124,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "940a8f9843d8b2f332e24ab3b4ad69b63f0490c6",
-   "size": 182777
+   "sha": "af9a2f36cf4b91d06412a6ecde3afbd6a126f825",
+   "size": 185922
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -139,8 +149,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "bd0fd9756d9f654351a93b533b64642fea629f45",
-   "size": 199132
+   "sha": "6fce18e1dc587dcbaa5f60f06378be9210aad811",
+   "size": 200081
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

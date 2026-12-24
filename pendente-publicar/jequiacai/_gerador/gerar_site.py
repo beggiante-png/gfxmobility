@@ -40,8 +40,9 @@ PROD=[]
 for t_,cat in (('400','Garrafa gourmet 400 ml'),('500','Garrafa gourmet 500 ml')):
     for k,n,d in GAR:PROD.append(dict(k='gar-%s-%s'%(k,t_),n='%s · %s ml'%(n,t_),p=PRG[t_],c=cat,d='Garrafa gourmet de %s ml: '%t_+d,o=[],av=True))
 PROD+=[dict(k='cp-premium',n='Açaí Premium · copo',p=24.0,c='Copos',d='Açaí premium cremoso com creme de ninho, geleia de morango artesanal e leite em pó para finalizar.',o=[tam([('300 ml',24),('400 ml',27),('500 ml',31)])],av=True),
- dict(k='cp-tapioca',n='Açaí Tapioca dos Deuses · copo',p=27.0,c='Copos',d='Açaí com creme de tapioca e coco, leite ninho, leite condensado e flocos de arroz. Uma combinação perfeita para os amantes de açaí!',o=[tam([('300 ml',27),('400 ml',30),('500 ml',35)])],av=True),
  dict(k='cp-premium2',n='Açaí Premium 2 · copo',p=26.0,c='Copos',d='Açaí premium 2 com creme de cupuaçu, creme de ninho, banana fresca e Nutella. Camadas de prazer que conquistam!',o=[tam([('300 ml',26),('400 ml',28),('500 ml',36)])],av=True)]
+for t_,pr_ in (('300',27.0),('400',30.0),('500',35.0)):
+    PROD.append(dict(k='cp-tapioca-'+t_,n='Açaí Tapioca dos Deuses · copo %s ml'%t_,p=pr_,c='Copos',d='Copo de %s ml: açaí com creme de tapioca e coco, leite ninho, leite condensado e flocos de arroz. Uma combinação perfeita para os amantes de açaí!'%t_,o=[],av=True))
 # fotos das garrafas do dono (9:16): (topo, base, esquerda, direita) na escala de ~1125 px de largura
 BOX5={'ninho':(260,1860,300,835),'ovomaltine':(215,1905,255,865),'maracuja':(160,1830,285,810),'cupuacu':(140,1870,180,740),'nutella':(130,1750,270,850)}
 BOX={'ninho':(95,1845,315,830),'ovomaltine':(100,1890,280,840),'maracuja':(165,1830,305,785),'cupuacu':(165,1850,185,730),'nutella':(145,1760,300,815)}
@@ -51,6 +52,21 @@ def _pp(k,n):
 CP={'cp-premium':('cartaz_premium',358,480,1052,1100),'cp-tapioca':('cartaz_tapioca',0,372,700,1185),'cp-premium2':('cartaz_premium2',545,300,1140,1092)}
 def foto(chave,f):
     import numpy as np
+    if chave.startswith('cp-tapioca-'):   # fotos dos copos da tapioca enviadas pelo dono (9:16): quadrado com o copo inteiro; 500 ml ocupa mais que 300 ml
+        tp=chave[-3:];im=Image.open(H+'/fontes/gt_%s.jpg'%tp).convert('RGB');W_,H_=im.size;fc=W_/1125
+        t,b,l,r={'300':(470,1690,160,980),'400':(330,1725,115,1005),'500':(340,1905,15,1120)}[tp];t,b,l,r=[int(v*fc) for v in (t,b,l,r)]
+        S=int((b-t)/{'300':0.74,'400':0.86,'500':0.97}[tp]);cy=(t+b)//2;top=cy-S//2;a=np.array(im)
+        pt=max(0,-top);pb=max(0,top+S-H_)
+        if pt or pb:a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+        a=a[top:top+S];pad=max(0,(S-W_)//2)
+        if pad>0:
+            pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(40,l-10))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(40,W_-r-10))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1).astype(float)
+            for x in range(pad):a[:,x]*=0.5+0.5*(x/pad)**0.7
+            for x in range(pr):a[:,S-1-x]*=0.5+0.5*(x/pr)**0.7
+            a=a.clip(0,255).astype('uint8')
+        else:
+            x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+        n_='p_%s-2.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave in CP:
         arq,x0,y0,x1,y1=CP[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB').crop((x0,y0,x1,y1));S=900
         sc=min(S*0.90/im.width,S*0.90/im.height);im=im.resize((int(im.width*sc),int(im.height*sc)),Image.LANCZOS)
