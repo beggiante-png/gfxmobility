@@ -33,9 +33,9 @@
    "size": 524382
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-440.jpg",
-   "sha": "a90d3f965f2f72bcfcd017b6298ed184b0accf1c",
-   "size": 110289
+   "file": ".vercel/output/static/fotos/p_copo-440-2.jpg",
+   "sha": "3fbb7b00ed98385b8f70225a12a25a8ddadf54fd",
+   "size": 255158
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -114,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "1decb0420f539df4eec34184b5ae26de0a841559",
-   "size": 179410
+   "sha": "0770ec58b629bc3d27d1c1445e650419f75c2a67",
+   "size": 179414
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "00a007dc68adbd0660aa625327f6f9a9338686e1",
-   "size": 197776
+   "sha": "7274fdc8e001d00f6c376700b9bac75ba8849ff3",
+   "size": 197778
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

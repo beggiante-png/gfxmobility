@@ -49,14 +49,14 @@ def _pp(k,n):
 def foto(chave,f):
     import numpy as np
     k,tam=chave.rsplit('-',1)
-    if k=='copo':
-        im=Image.open(H+'/fontes/menu_copos.jpg').convert('RGB');cp=im.crop((0,int(640*K),int(545*K),int(1480*K)));S=900
-        cp=cp.resize((int(cp.width*S*0.88/cp.height),int(S*0.88)),Image.LANCZOS)
-        bg=Image.new('RGB',(S,S));d=ImageDraw.Draw(bg)
-        for y in range(S):k_=y/S;d.line((0,y,S,y),fill=(int(58-26*k_),10,int(88-40*k_)))
-        m=Image.new('L',cp.size,255);dm=ImageDraw.Draw(m)
-        for q in range(26):dm.rectangle((q,q,cp.width-1-q,cp.height-1-q),outline=int(255*q/26))
-        bg.paste(cp,((S-cp.width)//2,S-cp.height-int(S*0.05)),m);n_='p_copo-440.jpg';save(n_,bg,90);return 'fotos/'+n_
+    if k=='copo':   # foto do copo trufado enviada pelo dono (9:16): quadrado com o copo inteiro, lados completados com o fundo espelhado
+        im=Image.open(H+'/fontes/copo440.jpg').convert('RGB');W_,H_=im.size;f_=W_/1125;t,b,l,r=[int(v*f_) for v in (320,1755,50,955)]
+        S=min(int((b-t)/0.92),H_);cy=(t+b)//2;top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
+        if pad>0:
+            pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-5))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-5))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+        else:
+            x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+        n_='p_copo-440-2.jpg';save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     arq,fac,(t,b,l,r)=BOX[tam][k];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
     t,b,l,r=[int(v*fac) for v in (t,b,l,r)];S=min(int((b-t)/FILL[tam]),H_);cy=(t+b)//2;top=max(0,min(H_-S,cy-S//2));a=np.array(im)
     pt=max(0,-top);pb=max(0,top+S-H_)
