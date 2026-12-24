@@ -31,35 +31,45 @@ for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+90
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
-MOUSSES=['Ninho','Morango','Maracujá','Paçoca','Oreo'];CTP=['Ninho','Morango','Maracujá','Maracujá e morango','Napolitano']
-def g_mousse():return [{'id':'ms','name':'Escolha seu mousse favorito','min':1,'max':1,'choices':[{'id':'ms%d'%i,'name':n_,'price':0} for i,n_ in enumerate(MOUSSES)]}]
-PROD=[dict(k='garrafa-300',n='Garrafinha · 300 ml',p=14.0,c='Garrafinhas',d='Garrafinha de 300 ml: açaí 100% natural, cremoso e saboroso, com o mousse da sua escolha.',o=g_mousse(),av=True),
- dict(k='garrafa-400',n='Garrafinha · 400 ml',p=16.0,c='Garrafinhas',d='Garrafinha de 400 ml: açaí 100% natural, cremoso e saboroso, com o mousse da sua escolha.',o=g_mousse(),av=True),
- dict(k='copo-440',n='Copo trufado · 440 ml',p=20.0,c='Copos trufados',d='Copo de 440 ml: todo o sabor do açaí com cremosidade única. Cremoso, gelado e irresistível! Pode escolher até 2 sabores.',
-  o=[{'id':'cp','name':'Escolha até 2 sabores','min':1,'max':2,'choices':[{'id':'cp%d'%i,'name':n_,'price':0} for i,n_ in enumerate(CTP)]}],av=True)]
-# fotos recortadas dos cartazes do dono (posições na escala de 924 px de largura): (arquivo, esquerda, topo, direita, base)
+SAB=[('ninho','Ninho','mousse de Ninho'),('morango','Morango','mousse de morango'),('maracuja','Maracujá','mousse de maracujá'),('pacoca','Paçoca','mousse de paçoca'),('oreo','Oreo','mousse de Oreo')]
+CTP=['Ninho','Morango','Maracujá','Maracujá e morango','Napolitano']
+PREC={'300':14.0,'500':16.0}   # 500 ml: preço do cartaz da garrafa maior (R$ 16), a confirmar com o dono
+PROD=[]
+for tam,cat in (('300','Garrafinhas 300 ml'),('500','Garrafinhas 500 ml')):
+    for k,n,d in SAB:PROD.append(dict(k=k+'-'+tam,n=n+' · '+tam+' ml',p=PREC[tam],c=cat,d='Garrafinha de %s ml: açaí 100%% natural, cremoso e saboroso, com %s.'%(tam,d),o=[],av=True))
+PROD.append(dict(k='copo-440',n='Copo trufado · 440 ml',p=20.0,c='Copos trufados',d='Copo de 440 ml: todo o sabor do açaí com cremosidade única. Cremoso, gelado e irresistível! Pode escolher até 2 sabores.',
+  o=[{'id':'cp','name':'Escolha até 2 sabores','min':1,'max':2,'choices':[{'id':'cp%d'%i,'name':n_,'price':0} for i,n_ in enumerate(CTP)]}],av=True))
+# fotos do dono (9:16). (arquivo, fator display->pixel, (topo, base, esquerda, direita) da garrafa na foto)
+BOX={'300':{'ninho':('g300_ninho',1.12,(170,1760,190,725)),'morango':('g300_morango',1.2,(380,1700,140,580)),'maracuja':('g300_maracuja',1.0,(95,1780,350,930)),'pacoca':('g300_pacoca',1.024,(145,1810,270,850)),'oreo':('g300_oreo',1.0,(130,1680,375,945))},
+     '500':{'ninho':('g500_ninho',1.024,(175,1810,250,835)),'morango':('g500_morango',1.024,(145,1800,265,810)),'maracuja':('g500_maracuja',1.024,(75,1830,245,840)),'pacoca':('g500_pacoca',1.024,(145,1810,285,835)),'oreo':('g500_oreo',1.024,(85,1790,245,860))}}
+FILL={'300':0.80,'500':0.97}   # a de 500 ml ocupa mais do quadrado: fica nítido que é maior
 K=1284/924
-CRP={'garrafa-300':('menu_garrafas',100,840,362,1428),'garrafa-400':('menu_garrafas',345,540,628,1428),'copo-440':('menu_copos',0,640,545,1480)}
-ESC={'garrafa-300':0.62,'garrafa-400':0.80,'copo-440':0.86}   # mesma escala nas duas garrafas: a de 400 ml aparece maior que a de 300 ml
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     import numpy as np
-    arq,x0,y0,x1,y1=CRP[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB')
-    cp=im.crop((int(x0*K),int(y0*K),int(x1*K),int(y1*K)));S=900
-    hmax=int(S*0.88)
-    sc=hmax/((1428-540)*K) if chave!='copo-440' else hmax/cp.height
-    cp=cp.resize((max(1,int(cp.width*sc)),max(1,int(cp.height*sc))),Image.LANCZOS)
-    if cp.width>S*0.94:cp=cp.resize((int(S*0.94),int(cp.height*S*0.94/cp.width)),Image.LANCZOS)
-    bg=Image.new('RGB',(S,S));d=ImageDraw.Draw(bg)
-    for y in range(S):k_=y/S;d.line((0,y,S,y),fill=(int(58-26*k_),int(10),int(88-40*k_)))
-    m=Image.new('L',cp.size,255);dm=ImageDraw.Draw(m);F_=26
-    for q in range(F_):dm.rectangle((q,q,cp.width-1-q,cp.height-1-q),outline=int(255*q/F_))
-    if chave=='garrafa-300':   # recorte sem a tampa (o selo de preço do cartaz cobre a tampa): topo esmaecido
-        for q in range(110):dm.line((0,q,cp.width,q),fill=int(255*q/110)) if False else None
-        m=m.copy();px=m.load()
-        for yy in range(min(110,cp.height)):
-            for xx in range(cp.width):px[xx,yy]=min(px[xx,yy],int(255*yy/110))
-    bg.paste(cp,((S-cp.width)//2,S-cp.height-int(S*0.05)),m)
-    n_='p_%s.jpg'%chave;save(n_,bg,90);return 'fotos/'+n_
+    k,tam=chave.rsplit('-',1)
+    if k=='copo':
+        im=Image.open(H+'/fontes/menu_copos.jpg').convert('RGB');cp=im.crop((0,int(640*K),int(545*K),int(1480*K)));S=900
+        cp=cp.resize((int(cp.width*S*0.88/cp.height),int(S*0.88)),Image.LANCZOS)
+        bg=Image.new('RGB',(S,S));d=ImageDraw.Draw(bg)
+        for y in range(S):k_=y/S;d.line((0,y,S,y),fill=(int(58-26*k_),10,int(88-40*k_)))
+        m=Image.new('L',cp.size,255);dm=ImageDraw.Draw(m)
+        for q in range(26):dm.rectangle((q,q,cp.width-1-q,cp.height-1-q),outline=int(255*q/26))
+        bg.paste(cp,((S-cp.width)//2,S-cp.height-int(S*0.05)),m);n_='p_copo-440.jpg';save(n_,bg,90);return 'fotos/'+n_
+    arq,fac,(t,b,l,r)=BOX[tam][k];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
+    t,b,l,r=[int(v*fac) for v in (t,b,l,r)];S=min(int((b-t)/FILL[tam]),H_);cy=(t+b)//2;top=max(0,min(H_-S,cy-S//2));a=np.array(im)
+    pt=max(0,-top);pb=max(0,top+S-H_)
+    if pt or pb:a=np.pad(a,((pt,pb),(0,0),(0,0)),mode='reflect');top+=pt
+    a=a[top:top+S];pad=(S-W_)//2
+    if pad>0:
+        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,l-20)] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,W_-r-20)] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1).astype(float)
+        for x in range(pad):a[:,x]*=0.5+0.5*(x/pad)**0.7
+        for x in range(pr):a[:,S-1-x]*=0.5+0.5*(x/pr)**0.7
+        a=a.clip(0,255).astype('uint8')
+    else:
+        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    n_='p_%s-%s-2.jpg'%(k,tam);save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -67,7 +77,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='garrafinhas de açaí de 300 e 400 ml com mousse à escolha e copos trufados de 440 ml. Delivery em Porto Velho - RO. Peça pelo site.'
+DESC='garrafinhas de açaí de 300 e 500 ml em 5 sabores de mousse e copos trufados de 440 ml. Delivery em Porto Velho - RO. Peça pelo site.'
 HORA='Seg, ter, qua e sex 13h–23h · Qui 14h–23h · Sáb 9h–18h · Dom 12h40–23h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -75,12 +85,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Delivery · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Sua dose diária de felicidade!'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Cremoso, saboroso e irresistível: garrafinhas de 300 e 400 ml com o mousse que você escolher e copos trufados de 440 ml. Peça pelo site.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Cremoso, saboroso e irresistível: garrafinhas de 300 e 500 ml com o mousse que você escolher e copos trufados de 440 ml. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sua dose diária de felicidade</h2>'),
       ('<span>Loja delivery</span>','<span>Porto Velho - RO · Delivery</span>'),('Loja delivery','Porto Velho - RO · Delivery'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafinha de 300 ml grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí do Carvalho é a sua dose diária de felicidade: açaí 100% natural, feito com amor, em garrafinhas de 300 e 400 ml com mousse de Ninho, Morango, Maracujá, Paçoca ou Oreo, e copos trufados de 440 ml. Energia e disposição para qualquer hora do dia, em Porto Velho. Peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí do Carvalho é a sua dose diária de felicidade: açaí 100% natural, feito com amor, em garrafinhas de 300 e 500 ml com mousse de Ninho, Morango, Maracujá, Paçoca ou Oreo, e copos trufados de 440 ml. Energia e disposição para qualquer hora do dia, em Porto Velho. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
