@@ -29,6 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
+Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS).save(OUT+'fotos/topo.jpg',quality=86,optimize=True)
 # ---------- cardápio
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
 C3='Açaí na garrafa 300 ml'
@@ -69,7 +70,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Garrafinhas de açaí de 300 ml nos sabores Tradicional, Paçoca, Maracujá e Nutella. Delivery e retirada. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Uma dose de sabor em cada garrafa</h2>'),
       ('<span>Loja delivery</span>','<span>Ariquemes - RO · Delivery e retirada</span>'),('Loja delivery','Ariquemes - RO · Delivery e retirada'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafinha de 300 ml grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Esther Açaí na Garrafa leva uma dose de sabor em cada garrafa: garrafinhas de 300 ml nos sabores Tradicional, Paçoca, Maracujá e Nutella. Aberto 24 horas, com delivery e retirada em Ariquemes. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME).replace('Esther Esther','Esther')
