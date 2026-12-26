@@ -48,14 +48,14 @@
    "size": 171817
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-pacoca.jpg",
-   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
-   "size": 171817
+   "file": ".vercel/output/static/fotos/p_acai-pacoca-2.jpg",
+   "sha": "45c1be25bd1063d5b694efa31fa82e873a125a91",
+   "size": 142237
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-zero-lactose.jpg",
-   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
-   "size": 171817
+   "file": ".vercel/output/static/fotos/p_acai-zero-lactose-2.jpg",
+   "sha": "fb3c0e3b1c13211181b9e4eb70b834ac3f3dd963",
+   "size": 130327
   },
   {
    "file": ".vercel/output/static/fotos/p_brownie-doce.jpg",
@@ -114,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4fcb7463caf3a862afa0803f3cce454689b55362",
-   "size": 180980
+   "sha": "89a190780487e0652282d76972273716237a9d53",
+   "size": 180988
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "345b4fbbd68a71de44948f4f8efca3c755615eea",
-   "size": 198513
+   "sha": "3b92009b140f638f1eece1bf7a3b4486b3b02bb4",
+   "size": 198517
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
