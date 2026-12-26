@@ -34,7 +34,7 @@ Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 G='Garrafinha de açaí de 300 ml, '
 CT='Garrafinhas de açaí'
-SAB=[('maracuja','Açaí com mousse de maracujá','com mousse de maracujá.',(0,0,0,0)),('morango','Açaí com mousse de morango','com mousse de morango.',(0,0,0,0)),('nutella','Açaí com Nutella','com Nutella.',(0,0,0,0)),('ninho','Açaí com creme de Ninho','com creme de Ninho.',(0,0,0,0))]
+SAB=[('maracuja','Açaí com mousse de maracujá','com mousse de maracujá.',(470,1540,330,745)),('morango','Açaí com mousse de morango','com mousse de morango.',(395,1525,350,815)),('nutella','Açaí com Nutella','com Nutella.',(280,1595,445,945)),('ninho','Açaí com creme de Ninho','com creme de Ninho.',(390,1525,475,905))]
 PROD=[dict(k=k,n=n+' · 300 ml',p=18.0,c=CT,d=G+d,o=[],av=True) for k,n,d,_ in SAB]
 BOX={k:b for k,_,_,b in SAB}
 def _pp(k,n):
@@ -44,7 +44,7 @@ def foto(chave,f):
     import numpy as np
     src=H+'/fontes/foto_%s.jpg'%chave
     if chave not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'
-    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.66),H_);cy=(t+b)//2
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.78),H_);cy=(t+b)//2
     y0=max(0,min(H_-S,cy-S//2));a=np.array(im.crop((0,y0,W_,y0+S)));pad=max(0,(S-W_)//2);pr=max(0,S-W_-pad);l-=25;r+=25
     if pad>0 or pr>0:
         Lp=np.stack([a[:,_pp(k,l)] for k in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(k,W_-r)] for k in range(pr)],1)
