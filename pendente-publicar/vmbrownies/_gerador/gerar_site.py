@@ -4,7 +4,7 @@ import re,json,os,shutil,uuid,hashlib
 from PIL import Image,ImageDraw,ImageFilter
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/'
 SRC=R+'acaigarrafa/';DST=R+'vmbrownies/';SS=SRC+'alterados/.vercel/output/static/';OUT=DST+'alterados/.vercel/output/static/'
-NOME='VM Brownies';WA='5524998324675';IG='acaidegarrafa.delivery';PFX='vmb'
+NOME='VM Açaí + Brownies';WA='5524998324675';IG='acaidegarrafa.delivery';PFX='vmb'
 NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5(NS,'vmbrownies-'+k))
 # ---------- limpa e copia a base (sem o gerador e sem SQL específico do outro site)
 if os.path.exists(DST+'alterados'):shutil.rmtree(DST+'alterados')
@@ -34,7 +34,11 @@ B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANC
 CB='Brownies';CC='Copos e potes de brownie'
 SABC=['Ovomaltine','Ninho com Nutella','Doce de leite']
 def g_sabor():return [{'id':'sb','name':'Escolha o sabor','min':1,'max':1,'choices':[{'id':'sb%d'%i,'name':n_,'price':0} for i,n_ in enumerate(SABC)]}]
-PROD=[dict(k='brownie-tradicional',n='Brownie Tradicional',p=3.0,c=CB,d='O clássico que todo mundo ama! Crocante por fora, macio e úmido por dentro.',o=[],av=True),
+CA='Açaí de garrafa 300 ml'
+ACAI=[('natural','Açaí Natural','Açaí batido com leite integral, leite condensado e leite em pó.'),('zero-lactose','Açaí Zero Lactose','Açaí batido com guaraná.'),
+ ('pacoca','Açaí de Paçoca','Açaí batido com leite integral, leite condensado, leite em pó e paçoca cremosa.'),('nutella','Açaí de Nutella','Açaí batido com leite integral, Nutella e leite em pó.'),
+ ('ovomaltine','Açaí Ovomaltine','Açaí batido com leite integral e leite em pó, com delicioso Ovomaltine.')]
+PROD=[dict(k='acai-'+k,n=n+' · 300 ml',p=18.0,c=CA,d='Açaí de garrafa de 300 ml, gelado, cremoso e cheio de sabor. '+d,o=[],av=True) for k,n,d in ACAI]+[dict(k='brownie-tradicional',n='Brownie Tradicional',p=3.0,c=CB,d='O clássico que todo mundo ama! Crocante por fora, macio e úmido por dentro.',o=[],av=True),
  dict(k='brownie-doce',n='Brownie de Doce de Leite',p=12.0,c=CB,d='Massa de brownie de chocolate com recheio cremoso de doce de leite.',o=[],av=True),
  dict(k='brownie-nutella',n='Brownie de Nutella',p=12.0,c=CB,d='Massa de brownie de chocolate com recheio de Nutella e cobertura cremosa.',o=[],av=True),
  dict(k='copo-380',n='Copo da Felicidade · 380 ml',p=20.0,c=CC,d='Copo de 380 ml com camadas generosas de brownie e cremes irresistíveis. Escolha o sabor.',o=g_sabor(),av=True),
@@ -44,6 +48,10 @@ PROD=[dict(k='brownie-tradicional',n='Brownie Tradicional',p=3.0,c=CB,d='O clás
 FT={'brownie-tradicional':('brownie_tradicional',None),'brownie-doce':('brownie_doce',None),'brownie-nutella':('brownie_nutella',None),
  'copo-380':('copo_380',(0,150,1070,1220)),'pote-300':('copo_300',(0,230,1196,1426)),'pote-250':('pote_250',(0,160,814,974))}
 def foto(chave,f):
+    if chave.startswith('acai-'):   # garrafa do cartaz do açaí, no quadrado com o fundo roxo do próprio cartaz
+        g=Image.open(H+'/fontes/garrafa_acai.jpg').convert('RGB');S=max(g.size);bgc=g.getpixel((4,g.height-4))
+        can=Image.new('RGB',(S,S),bgc);can.paste(g,((S-g.width)//2,(S-g.height)//2))
+        n_='p_%s.jpg'%chave;save(n_,can.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     arq,box=FT[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
     cr=im.crop(box) if box else im.crop((0,H_-W_,W_,H_))
     n_='p_%s.jpg'%chave;save(n_,cr.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
@@ -54,7 +62,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='brownies recheados, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.'
+DESC='açaí de garrafa de 300 ml, brownies, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.'
 HORA='Sob encomenda'
 def tema(s):
     for a,b_ in [('Bateu vontade de um açaí?','Bateu vontade de um doce?'),('#4a0d63 0,#22073a 55%,#18032a 100%) fixed,#22073a','#3a2214 0,#1a0f0a 55%,#120a06 100%) fixed,#1a0f0a'),('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),(':root{--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;',':root{--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),('#4b1583,#1d0836','#8a5524,#3a1f0d'),('#f6effd','#1a0f0a')]:s=s.replace(a,b_)
@@ -65,12 +73,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Entregas · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Feito com amor em cada pedaço'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Brownies de chocolate, copos da felicidade e potes de bolo de brownie. Peça pelo site e receba no conforto da sua casa.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí de garrafa gelado e cremoso, brownies de chocolate, copos da felicidade e potes de bolo de brownie. Peça pelo site e receba no conforto da sua casa.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Feito com amor em cada pedaço</h2>'),
       ('<span>Loja delivery</span>','<span>Entregas sob encomenda</span>'),('Loja delivery','Entregas sob encomenda'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/banner.jpg'),
       ('1 garrafa de 500 ml grátis','1 brownie grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A VM Brownies faz brownies com ingredientes selecionados e muito sabor em cada pedaço: tradicional, de doce de leite e de Nutella, além do Copo da Felicidade e dos potes de bolo de brownie. Perfeito para presentes, festas, café da tarde e ocasiões especiais. Produtos feitos sob encomenda, com embalagem segura para chegar perfeito até você. Faça já o seu pedido pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A VM Açaí + Brownies faz açaí de garrafa gelado, cremoso e cheio de sabor, em 300 ml, nos sabores natural, zero lactose, paçoca, Nutella e Ovomaltine, e também brownies com ingredientes selecionados e muito sabor em cada pedaço: tradicional, de doce de leite e de Nutella, além do Copo da Felicidade e dos potes de bolo de brownie. Perfeito para presentes, festas, café da tarde e ocasiões especiais. Produtos feitos sob encomenda, com embalagem segura para chegar perfeito até você. Faça já o seu pedido pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return tema(s)
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)

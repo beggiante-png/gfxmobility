@@ -1,7 +1,7 @@
 {
- "name": "VM Brownies",
- "short_name": "VM Brownies",
- "description": "VM Brownies: brownies recheados, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.",
+ "name": "VM Açaí + Brownies",
+ "short_name": "VM Açaí + Brownies",
+ "description": "VM Açaí + Brownies: açaí de garrafa de 300 ml, brownies, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",

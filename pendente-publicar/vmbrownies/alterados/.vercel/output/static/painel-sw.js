@@ -1,4 +1,4 @@
-/* Serviço do painel da VM Brownies: recebe os avisos de novo pedido (push). Não guarda cache nem mexe nas páginas. */
+/* Serviço do painel da VM Açaí + Brownies: recebe os avisos de novo pedido (push). Não guarda cache nem mexe nas páginas. */
 self.addEventListener("install", function () { self.skipWaiting(); });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener("push", function (e) {

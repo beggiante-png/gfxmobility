@@ -9,13 +9,13 @@
   },
   {
    "file": ".vercel/output/static/adm/index.html",
-   "sha": "8687abb5a35399cbd0623b9cca31c38e6fb52e08",
-   "size": 345
+   "sha": "a12756be70fc66da5ac40c22195317de80c9a960",
+   "size": 354
   },
   {
    "file": ".vercel/output/static/admin/index.html",
-   "sha": "8687abb5a35399cbd0623b9cca31c38e6fb52e08",
-   "size": 345
+   "sha": "a12756be70fc66da5ac40c22195317de80c9a960",
+   "size": 354
   },
   {
    "file": ".vercel/output/static/fotos/banner.jpg",
@@ -31,6 +31,31 @@
    "file": ".vercel/output/static/fotos/logo.png",
    "sha": "9dbf6245150a8cad33d3ee2e0708a74cabe73a90",
    "size": 318255
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-natural.jpg",
+   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
+   "size": 171817
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-nutella.jpg",
+   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
+   "size": 171817
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-ovomaltine.jpg",
+   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
+   "size": 171817
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-pacoca.jpg",
+   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
+   "size": 171817
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-zero-lactose.jpg",
+   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
+   "size": 171817
   },
   {
    "file": ".vercel/output/static/fotos/p_brownie-doce.jpg",
@@ -89,28 +114,28 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "6cd6a2ebb973996378d492d247104cb97ebe651d",
-   "size": 173068
+   "sha": "a478e1f0c18d1d8b3072888dba438d9c2da72411",
+   "size": 180976
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "eae25c1b824b26668998176b7ce584d2647e7a69",
-   "size": 698
+   "sha": "8534198bb424540082d0929724f6cf40bfe1230d",
+   "size": 744
   },
   {
    "file": ".vercel/output/static/painel-sw.js",
-   "sha": "5c59605250db027d4195ea539f027c63140b7c00",
-   "size": 1198
+   "sha": "23f63d9ebd211817b9f90e188a9b7fd19de91c88",
+   "size": 1207
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "795555651500b7c71bf88ac14b8961056e65cae3",
-   "size": 195870
+   "sha": "79d82d807e16d3c7ac7b1c7034b5880d08598eee",
+   "size": 198511
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
-   "sha": "2e5f9ff7c5f81d7727bdee9fed7e546b2753637a",
-   "size": 727
+   "sha": "d4501748790826fe4d9a3b522c9ea6eb64197c1e",
+   "size": 754
   },
   {
    "file": ".vercel/output/static/sw.js",

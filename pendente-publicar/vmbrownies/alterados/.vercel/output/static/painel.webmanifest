@@ -1,7 +1,7 @@
 {
-  "name": "Painel VM Brownies",
-  "short_name": "Painel VM Brownies",
-  "description": "Pedidos, cardápio e avisos de novos pedidos do VM Brownies.",
+  "name": "Painel VM Açaí + Brownies",
+  "short_name": "Painel VM Açaí + Brownies",
+  "description": "Pedidos, cardápio e avisos de novos pedidos do VM Açaí + Brownies.",
   "lang": "pt-BR",
   "start_url": "/painel.html",
   "scope": "/",
