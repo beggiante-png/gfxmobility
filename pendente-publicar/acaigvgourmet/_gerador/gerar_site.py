@@ -36,7 +36,22 @@ SAB=[('morango','Morango','sabor morango.'),('maracuja','Maracujá','sabor marac
 PROD=[]
 for cat,pr,sz in [(C3,17,'300 ml'),(C2,13,'200 ml')]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d='Açaí na garrafa de %s, gelado e cremoso, '%sz+d,o=[],av=True))
-def foto(chave,f):return 'fotos/p_logo.jpg'   # ainda sem fotos próprias: usa a logo da loja
+# fotos do dono (garrafa de 200 ml): (topo, base, esquerda, direita) da garrafa na foto
+BOX={'morango':(695,1685,510,885),'maracuja':(805,1655,630,990),'pacoca':(745,1620,455,810),'ninho':(755,1625,520,885),'avela':(730,1640,520,870)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
+def foto(chave,f):
+    import os
+    import numpy as np
+    k,tam=chave.rsplit('-',1);src=H+'/fontes/g200_%s.jpg'%k
+    if tam!='200' or k not in BOX or not os.path.exists(src):return 'fotos/p_logo.jpg'   # 300 ml: ainda sem foto própria
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[k];fac=W_/1408;t,b,l,r=[int(v*fac) for v in (t,b,l,r)]
+    S=min(int((b-t)/0.62),H_);cy=(t+b)//2;top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
+    if pad>0:
+        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-20))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-20))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+    else:
+        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    n_='p_%s-200.jpg'%k;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
