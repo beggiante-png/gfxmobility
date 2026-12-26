@@ -38,14 +38,14 @@
    "size": 154122
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-nutella.jpg",
-   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
-   "size": 171817
+   "file": ".vercel/output/static/fotos/p_acai-nutella-2.jpg",
+   "sha": "9fc2b385304bf5c1170ac6cda9f619a636604d11",
+   "size": 138684
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-ovomaltine.jpg",
-   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
-   "size": 171817
+   "file": ".vercel/output/static/fotos/p_acai-ovomaltine-2.jpg",
+   "sha": "0a770b46f972ddbf3176127f1e442c968f637b00",
+   "size": 156572
   },
   {
    "file": ".vercel/output/static/fotos/p_acai-pacoca-2.jpg",
@@ -98,6 +98,11 @@
    "size": 90904
   },
   {
+   "file": ".vercel/output/static/fotos/topo.jpg",
+   "sha": "0138b37837f811e16da6e5d4e50a87c1fc73cb6a",
+   "size": 372795
+  },
+  {
    "file": ".vercel/output/static/icone-192.png",
    "sha": "301e316e499aeaa953ec1c6a2fed36f461874c40",
    "size": 43771
@@ -114,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "89a190780487e0652282d76972273716237a9d53",
-   "size": 180988
+   "sha": "4aae1cc3a250d4797141bc1a4296b5a990f32bf5",
+   "size": 181182
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -129,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "3b92009b140f638f1eece1bf7a3b4486b3b02bb4",
-   "size": 198517
+   "sha": "8e83f2081e8a1e1c381847b8fd1561411af7c023",
+   "size": 198521
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
