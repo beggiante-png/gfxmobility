@@ -1,0 +1,91 @@
+{
+ "name": "acaigvgourmet",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "54172bcf559202af46b4b4ebfe382811f71a4248",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "54172bcf559202af46b4b4ebfe382811f71a4248",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "203918d7e9b293026367f7d9e4a7299a35bb5c7f",
+   "size": 118217
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "ec237c17f08d2d18b865cf85a678e4dc5654c96e",
+   "size": 112574
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "380f7445156e4a66118146b70adf8eb4a19b834e",
+   "size": 351089
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "10bbacf4b858ea0906348e04377a60b084f99b52",
+   "size": 66418
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "fd43e0663c1f8b464cb9e20fedeb45d30008d50c",
+   "size": 98173
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "e97c994f67135774d316b1a8026ecedb76494ac9",
+   "size": 49186
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "b1aa9cd82d27728c7f37fb20fe78b255c7f7aa15",
+   "size": 269875
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "9f69890a5532b4c1bf36a955d55fae49bb233312",
+   "size": 167710
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "5968e3a63f494f152d1ba726a3c5a8d177d81e51",
+   "size": 176657
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "babe22a5f9cd251cec786678acc81565bae3181f",
+   "size": 699
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "f459863257546c12f0983306f0cf135e1231b347",
+   "size": 1204
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "dcf661486892b92019bab2847c7f32ef53c2d6a2",
+   "size": 196756
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "b5749f53bf3db111186c40512397cebf8f788f2e",
+   "size": 745
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "7ced085936062f1bb99a7d5c32481a031f85682f",
+   "size": 1041
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "name": "GV Açaí Gourmet",
+ "short_name": "GV Açaí Gourmet",
+ "description": "GV Açaí Gourmet: açaí na garrafa de 200 e 300 ml em 5 sabores. Delivery em Brejo Santo - CE, todos os dias das 6h às 23h. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
