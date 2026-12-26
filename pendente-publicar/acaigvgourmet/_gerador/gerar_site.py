@@ -34,7 +34,8 @@ Image.open(H+'/fontes/topo.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS
 # cardápio: 7 sabores em dois tamanhos (500 ml e 300 ml), cada tamanho é um produto separado, como no cardápio de papel
 C3='Açaí na garrafa 300 ml';C2='Açaí na garrafa 200 ml'
 SAB=[('morango','Morango','sabor morango.'),('maracuja','Maracujá','sabor maracujá.'),('pacoca','Paçoca','sabor paçoca.'),('ninho','Ninho','sabor Ninho.'),('avela','Creme de avelã','sabor creme de avelã.')]
-PROD=[]
+PROD=[dict(k='combo-casal',n='Combo Casal',p=43.0,c='Combos',d='Porque o amor também pede açaí! 2 açaís na garrafa + batata recheada de 300 g, por apenas R$ 43,00.',
+  o=[{'id':'cs','name':'Escolha os 2 sabores das garrafas','min':2,'max':2,'choices':[{'id':'cs%d'%i,'name':n_,'price':0} for i,n_ in enumerate(['Morango','Maracujá','Paçoca','Ninho','Creme de avelã'])]}],av=True)]
 for cat,pr,sz in [(C3,17,'300 ml'),(C2,13,'200 ml')]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d='Açaí na garrafa de %s, gelado e cremoso, '%sz+d,o=[],av=True))
 for k,n,pr in (('batata-p','Batata frita P',15.0),('batata-m','Batata frita M',20.0)):
@@ -45,6 +46,8 @@ BOX={'morango':(705,1520,545,845),'pacoca':(650,1535,545,845),'ninho':(565,1590,
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    if chave=='combo-casal':   # arte do combo (post do Instagram da loja), quadrada
+        im=Image.open(H+'/fontes/combo_casal.jpg').convert('RGB');n_='p_combo-casal.jpg';save(n_,im.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave.startswith('batata'):   # fotos da batata P e M enviadas pelo dono (4:5): quadrado com a caixa inteira; a M ocupa mais do quadro
         im=Image.open(H+'/fontes/batata_%s.jpg'%chave[-1]).convert('RGB');W_,H_=im.size;S=W_;top=H_-S-60
         cr=im.crop((0,H_-S-120,S,H_-120)) if chave.endswith('-m') else im.crop((0,top,S,top+S))   # M: foto cheia, de perto; P: recorte mais aberto
