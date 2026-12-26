@@ -98,6 +98,35 @@ def arrow(im,cx,y0,y1,c=YEL):
     d=ImageDraw.Draw(im);d.line((cx,y0,cx,y1-10),fill=c,width=14);d.polygon([(cx-34,y1-40),(cx+34,y1-40),(cx,y1+10)],fill=c)
 def save(im,n):im.convert('RGB').save(H+'/'+n,quality=92,optimize=True);print(n)
 def foot(im,y=1850):txt(im,'@acaidegarrafa.delivery  ·  WhatsApp (24) 99832-4675',W/2,y,32,WH,'SemiBold',False)
+
+# ---------- fundo sem tema de Natal: roxo com brilhos suaves, moldura dourada fina e jabuticabas nos cantos
+def bg2(seed=0):
+    im=Image.new('RGB',(W,HH));d=ImageDraw.Draw(im)
+    for y in range(HH):
+        k=y/HH;d.line((0,y,W,y),fill=(int(92-46*k),int(18-6*k),int(130-62*k)))
+    im=im.convert('RGBA');ov=Image.new('RGBA',(W,HH),(0,0,0,0));o=ImageDraw.Draw(ov);r=random.Random(seed)
+    for _ in range(14):   # bokeh
+        x,y,s_=r.randint(0,W),r.randint(0,HH),r.randint(40,130);c=r.choice([(255,214,0),(190,90,220),(255,255,255)]);o.ellipse((x-s_,y-s_,x+s_,y+s_),fill=c+(r.randint(14,34),))
+    ov=ov.filter(ImageFilter.GaussianBlur(10));im=Image.alpha_composite(im,ov)
+    d=ImageDraw.Draw(im);d.rounded_rectangle((26,26,W-26,HH-26),46,outline=(255,214,0,150),width=4)
+    d.rounded_rectangle((40,40,W-40,HH-40),38,outline=(255,214,0,60),width=2)
+    return im
+def folha(im,x,y,L,ang):
+    d=ImageDraw.Draw(im);a=math.radians(ang);pts=[]
+    for t in range(0,181,15):
+        u=math.radians(t);px=(L/2)*(1-math.cos(u));py=(L*0.18)*math.sin(u)
+        pts.append((x+px*math.cos(a)-py*math.sin(a),y+px*math.sin(a)+py*math.cos(a)))
+    for t in range(180,361,15):
+        u=math.radians(t);px=(L/2)*(1-math.cos(u));py=(L*0.18)*math.sin(u)
+        pts.append((x+px*math.cos(a)-py*math.sin(a),y+px*math.sin(a)+py*math.cos(a)))
+    d.polygon(pts,fill=(40,140,70));
+def jabu(im,x,y,r):
+    d=ImageDraw.Draw(im);d.ellipse((x-r,y-r,x+r,y+r),fill=(34,10,56),outline=(120,60,160),width=3);d.ellipse((x-r*.55,y-r*.65,x-r*.15,y-r*.3),fill=(255,255,255,120))
+def deco(im):   # cacho de jabuticabas com folhas no canto superior esquerdo, espelhado no direito
+    L=Image.new('RGBA',(330,300),(0,0,0,0))
+    folha(L,70,150,150,-35);folha(L,70,150,130,25)
+    for dx,dy,r in ((90,100,34),(150,140,29),(80,165,27),(140,85,23)):jabu(L,dx,dy,r)
+    im.alpha_composite(L,(40,40));im.alpha_composite(L.transpose(Image.FLIP_LEFT_RIGHT),(W-40-330,40))
 LINK='COLE O LINK AQUI'
 def sq(im,name,x,y,w,r=44,border=GOLD,bw=8):card(im,x,y,w,w,name,None,r,border,bw)
 def brl(v):return ('R$ %.2f'%v).replace('.',',')
@@ -110,7 +139,7 @@ def linha(im,yy,foto,nome,pr,desc,h=340):
     for i,l_ in enumerate(desc):d.text((x,yy+205+i*42),l_,font=F(30,'SemiBold'),fill=(120,80,70))
 
 # 1 — agora temos cardápio digital
-im=bg(1);corner(im);lights(im,0,30)
+im=bg2(1);deco(im)
 logo(im,W/2,240,170)
 y=txt(im,'AGORA TEMOS',W/2,430,84,YEL)+8
 y=txt(im,'CARDÁPIO',W/2,y,150,WH)-10
@@ -123,7 +152,7 @@ sticker_slot(im,y+175,LINK,140,740)
 foot(im);save(im,'story-1-cardapio-digital.jpg')
 
 # 2 — peça pelo cardápio digital
-im=bg(2);corner(im);lights(im,0,30)
+im=bg2(2);deco(im)
 y=txt(im,'PEÇA PELO',W/2,300,100,WH)
 y=txt(im,'CARDÁPIO DIGITAL',W/2,y,92,YEL)
 y=txt(im,'açaí de garrafa, brownies e muito mais',W/2,y+14,44,WH,'SemiBold')
@@ -135,7 +164,7 @@ sticker_slot(im,y+180,LINK,140,740)
 foot(im);save(im,'story-2-peca-pelo-cardapio.jpg')
 
 # 3 — açaí de garrafa
-im=bg(3);corner(im);lights(im,0,30)
+im=bg2(3);deco(im)
 y=txt(im,'AÇAÍ DE GARRAFA',W/2,290,96,YEL)
 y=pill(im,W/2,y+14,'300 ml · R$ 18,00',50,RED)
 yy=y+40
@@ -148,7 +177,7 @@ y=pill(im,W/2,yy+960,'Peça pelo link da bio',48,RED)
 foot(im);save(im,'story-3-acai-de-garrafa.jpg')
 
 # 4 — brownies
-im=bg(4);corner(im);lights(im,0,30)
+im=bg2(4);deco(im)
 y=txt(im,'BROWNIES',W/2,290,120,YEL)
 y=txt(im,'feitos com amor em cada pedaço',W/2,y+6,44,WH,'SemiBold')
 yy=y+40
@@ -158,7 +187,7 @@ y=pill(im,W/2,yy+4,'Peça pelo link da bio',46,RED)
 foot(im);save(im,'story-4-brownies.jpg')
 
 # 5 — copo da felicidade e potes
-im=bg(5);corner(im);lights(im,0,30)
+im=bg2(5);deco(im)
 y=txt(im,'COPO DA FELICIDADE',W/2,290,80,YEL)
 y=txt(im,'e potes de bolo de brownie',W/2,y+6,48,WH,'SemiBold')
 yy=y+40
@@ -169,7 +198,7 @@ y=pill(im,W/2,y+16,'Peça pelo link da bio',44,RED)
 foot(im);save(im,'story-5-copo-e-potes.jpg')
 
 # 6 — brownie tradicional por R$ 3
-im=bg(6);corner(im);lights(im,0,30)
+im=bg2(6);deco(im)
 y=txt(im,'BROWNIE',W/2,290,120,WH)
 y=txt(im,'TRADICIONAL',W/2,y,110,YEL)
 sq(im,'p_brownie-tradicional.jpg',140,y+50,800,60,WH,10)
@@ -179,7 +208,7 @@ y=txt(im,'o clássico que todo mundo ama!',W/2,y+30,44,WH,'SemiBold')
 foot(im);save(im,'story-6-brownie-tradicional.jpg')
 
 # 7 — presentes, festas, sob encomenda
-im=bg(7);corner(im);lights(im,0,30)
+im=bg2(7);deco(im)
 y=txt(im,'PERFEITO PARA',W/2,290,84,WH)
 y=txt(im,'PRESENTES E FESTAS',W/2,y,84,YEL)
 y=txt(im,'café da tarde e ocasiões especiais',W/2,y+10,44,WH,'SemiBold')
@@ -191,7 +220,7 @@ sticker_slot(im,y+130,LINK,130,720)
 foot(im);save(im,'story-7-presentes-e-festas.jpg')
 
 # 8 — como pedir
-im=bg(8);corner(im);lights(im,0,30)
+im=bg2(8);deco(im)
 y=txt(im,'COMO PEDIR',W/2,300,120,YEL)
 y=txt(im,'é fácil e rapidinho',W/2,y+8,54,WH,'SemiBold')
 passos=[('1','Acesse o link da bio','Cardápio digital sempre atualizado'),('2','Escolha o que você quer','Açaí de garrafa, brownies e potes'),('3','Envie pelo WhatsApp','Seu pedido chega prontinho pra gente')]
