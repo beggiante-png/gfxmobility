@@ -1,0 +1,31 @@
+{
+ "name": "Bora de Açaí",
+ "short_name": "Bora de Açaí",
+ "description": "Bora de Açaí: açaí cremoso na garrafinha de 300 e 500 ml em 4 sabores. Delivery e retirada, todos os dias do meio-dia às 22h. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

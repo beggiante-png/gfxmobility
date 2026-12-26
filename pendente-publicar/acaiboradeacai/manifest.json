@@ -1,0 +1,136 @@
+{
+ "name": "acaiboradeacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "d66e2c6956019d1a221919973e3c373191cd6c53",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "d66e2c6956019d1a221919973e3c373191cd6c53",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "963517602d1c2430bfc196282efabcf2d13ef6ab",
+   "size": 111931
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "036bfd6c43422eb5f45956df461165f49b7918c4",
+   "size": 103155
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "9f26af5c45291ba60aeb23e21f871b563fa13ebf",
+   "size": 296013
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "921df9e2b10a7f9846ea8f89ca70be09a54a5606",
+   "size": 66656
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-300.jpg",
+   "sha": "5f0b7c63fabe0430da4abfd0b7d4f9eb59059e4b",
+   "size": 150686
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-500.jpg",
+   "sha": "35c189df7cc1c804ad2f862bc000a1200e5b7cbf",
+   "size": 135764
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-leite-300.jpg",
+   "sha": "f2ca626733c4f026b2cc70bac70a8cdfddc0a886",
+   "size": 144057
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-leite-500.jpg",
+   "sha": "6787c68d55d50a7deea66caa04c5f3fd34226e8a",
+   "size": 140477
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-morango-300.jpg",
+   "sha": "e933b743b95283972a1288ed5450e87e95a83b8d",
+   "size": 138202
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-morango-500.jpg",
+   "sha": "e2a6edde8fce7f920ae8afb8fb2f579dc4126ef8",
+   "size": 129619
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-ninho-300.jpg",
+   "sha": "7ee207d5f17cf05d65620b9c74d8ef1d45a458e0",
+   "size": 130117
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-ninho-500.jpg",
+   "sha": "72396501631ae8335a83813b34839c1efa2707ed",
+   "size": 142679
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "461ae86681f945298751a64f698f776e459b1469",
+   "size": 92098
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo.jpg",
+   "sha": "acada8ad263073c08508e7ae253bfb0292d2c2b2",
+   "size": 317116
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "bf2c9de27d34480efaaf99ce5511851c4965d071",
+   "size": 46209
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "a83b010238f08e49626a3cee2efb416bb44b7f0c",
+   "size": 224617
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "82e0917542deb0f689b67eb9778d27a18535a935",
+   "size": 141942
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "c90d41e905ec209df1c92dcac525405bc2d70ce1",
+   "size": 175199
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "f4956802c0dc8fd4c7a3b97c238ce78c54c40da1",
+   "size": 697
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "7866fe60e06bd978587f05f2d8640b245a5e5ff1",
+   "size": 1201
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "a0a8a2fb329f87ee2c171b92cb1be3ae182a3103",
+   "size": 196171
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "139a8b0f62d131649544cf4192fd662c6b1b2e20",
+   "size": 736
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "80b5b8baab31729cc653387b8dc2160292dd2095",
+   "size": 1041
+  }
+ ]
+}
