@@ -58,6 +58,11 @@
    "size": 134120
   },
   {
+   "file": ".vercel/output/static/fotos/p_pacoca.jpg",
+   "sha": "f7efdf5e8a2df5078059bb7bfb55742d3233aaad",
+   "size": 136893
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "f078758aefea38a52c7c343bf3077a462302895d",
    "size": 111280
@@ -84,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "c8616c37ae5b43cd94fbaf86c66099fa310dba0c",
-   "size": 170838
+   "sha": "727c62665e6aa20f442c91d17d08df1746c5cd17",
+   "size": 170842
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "f3bf60b20f4220bb0085cdf892bd11b05b419ce3",
-   "size": 194661
+   "sha": "c5f4f59230397cb62d944c7f943abf8d42cd6383",
+   "size": 194663
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
