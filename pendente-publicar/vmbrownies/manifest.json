@@ -38,11 +38,6 @@
    "size": 154122
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-nutella-2.jpg",
-   "sha": "9fc2b385304bf5c1170ac6cda9f619a636604d11",
-   "size": 138684
-  },
-  {
    "file": ".vercel/output/static/fotos/p_acai-ovomaltine-2.jpg",
    "sha": "0a770b46f972ddbf3176127f1e442c968f637b00",
    "size": 156572
@@ -56,21 +51,6 @@
    "file": ".vercel/output/static/fotos/p_acai-zero-lactose-2.jpg",
    "sha": "fb3c0e3b1c13211181b9e4eb70b834ac3f3dd963",
    "size": 130327
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_brownie-doce.jpg",
-   "sha": "b2866589ba2a18fd479ac3a93b454942880c3906",
-   "size": 147231
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_brownie-nutella.jpg",
-   "sha": "43b7975156523c11e18ba726e022fedbc6c45b2d",
-   "size": 172428
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_brownie-tradicional.jpg",
-   "sha": "7755618396eb3d2ce74e6653b73a6212b61bd93c",
-   "size": 163930
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-380.jpg",
@@ -119,13 +99,13 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4aae1cc3a250d4797141bc1a4296b5a990f32bf5",
-   "size": 181182
+   "sha": "7aae9f00ab93a4b0bc7cf43bd669d600722b757b",
+   "size": 184103
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "f6dac78eae85d532a834a659fd081d8ea6d9e31f",
-   "size": 744
+   "sha": "7d15d184e487e0151a1cf2a247991019cd21c607",
+   "size": 757
   },
   {
    "file": ".vercel/output/static/painel-sw.js",
@@ -134,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "6c87fa5ce6a509d14d5cc2c38bfa44cab05189b9",
-   "size": 198521
+   "sha": "1981e792ffd91b0c148687714e1dbd2f149e6a25",
+   "size": 199343
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

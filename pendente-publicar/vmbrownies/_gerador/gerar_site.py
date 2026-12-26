@@ -62,6 +62,29 @@ def foto(chave,f):
     arq,box=FT[chave];im=Image.open(H+'/fontes/%s.jpg'%arq).convert('RGB');W_,H_=im.size
     cr=im.crop(box) if box else im.crop((0,H_-W_,W_,H_))
     n_='p_%s.jpg'%chave;save(n_,cr.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+# ---------- cardápio oficial enviado pelo dono (substitui o anterior)
+CF='Brownie tamanho família · 2 L';CP2='Brownie gourmet no pote · 200 ml';CA2='Açaí gourmet na garrafa · 300 ml'
+SF=['Ninho com Nutella','Doce de Leite','Chocolate ao Leite','Bombom Serenata','Bombom Sonho de Valsa']
+PROD=[dict(k='familia-2l',n='Brownie Gourmet Tamanho Família · 2 L',p=150.0,c=CF,d='Agora a felicidade vem em tamanho família! 2 litros de brownie, camadas generosas de recheio cremoso e cobertura deliciosa. Ideal para aniversários, festas, confraternizações e reuniões em família. Produto disponível mediante encomenda.',
+  o=[{'id':'sf','name':'Escolha o sabor','min':1,'max':1,'choices':[{'id':'sf%d'%i,'name':n_,'price':0} for i,n_ in enumerate(SF)]}],av=True)]
+for k,n,d in (('pote-sonho','Brownie de Sonho de Valsa com Nutella','Brownie de chocolate, recheio cremoso, Nutella e o sabor irresistível do bombom Sonho de Valsa. Perfeito para os apaixonados por chocolate.'),
+ ('pote-ouro','Brownie de Ouro Branco com Nutella','Camadas de brownie de chocolate, recheio cremoso, Nutella e todo o sabor do bombom Ouro Branco. Equilibrado e irresistível.'),
+ ('pote-leite','Brownie de Chocolate ao Leite','Brownie de chocolate com um delicioso recheio cremoso de chocolate ao leite. Uma sobremesa clássica, intensa e perfeita para adoçar o seu dia.'),
+ ('pote-doce','Brownie de Doce de Leite','Camadas de brownie de chocolate intercaladas com recheio cremoso de doce de leite: sabores marcantes e textura irresistível.'),
+ ('pote-ninho','Brownie de Ninho com Nutella','Brownie de chocolate, creme de Leite Ninho e a irresistível Nutella. Cremoso e saboroso a cada colherada.'),
+ ('pote-serenata','Brownie de Bombom Serenata com Nutella','Camadas de brownie de chocolate com recheio cremoso, Nutella e o sabor do bombom Serenata de Amor.')):
+    PROD.append(dict(k=k,n=n+' · 200 ml',p=10.0,c=CP2,d=d,o=[],av=True))
+for k,n,d in (('acai-ninho-nutella','Açaí de Ninho com Nutella','Açaí cremoso batido com leite integral e leite em pó, com Leite Ninho e Nutella. Refrescante, cremoso e irresistível.'),
+ ('acai-ovomaltine','Açaí de Ovomaltine','Açaí batido com leite integral, leite em pó e Ovomaltine: cremosidade e sabor maltado com chocolate.'),
+ ('acai-pacoca','Açaí de Paçoca','Açaí cremoso batido com leite integral, leite condensado, leite em pó e paçoca cremosa.'),
+ ('acai-natural','Açaí Natural Tradicional','Açaí batido com leite integral, leite condensado e leite em pó. Clássico, refrescante e cremoso.'),
+ ('acai-zero-lactose','Açaí Zero Lactose','Açaí batido com guaraná, sem adição de leite ou derivados lácteos no preparo.')):
+    PROD.append(dict(k=k,n=n+' · 300 ml',p=12.0,c=CA2,d=d,o=[],av=True))
+_foto_antiga=foto
+_ALIAS={'familia-2l':'copo-380','pote-doce':'pote-250','pote-sonho':'pote-300','pote-ouro':'pote-300','pote-leite':'pote-300','pote-ninho':'pote-300','pote-serenata':'pote-300'}
+def foto(chave,f):
+    if chave=='acai-ninho-nutella':return 'fotos/p_logo.jpg'   # ainda sem foto própria
+    return _foto_antiga(_ALIAS.get(chave,chave),f)
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -69,7 +92,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí de garrafa de 300 ml, brownies, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.'
+DESC='brownie gourmet no pote, brownie tamanho família e açaí gourmet na garrafa, feitos com amor em cada pedaço. Angra dos Reis - RJ. Produtos sob encomenda. Peça pelo site.'
 HORA='Sob encomenda'
 def tema(s):
     for a,b_ in [('Bateu vontade de um açaí?','Bateu vontade de um doce?'),('#4a0d63 0,#22073a 55%,#18032a 100%) fixed,#22073a','#3a2214 0,#1a0f0a 55%,#120a06 100%) fixed,#1a0f0a'),('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),(':root{--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;',':root{--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),('#4b1583,#1d0836','#8a5524,#3a1f0d'),('theme-color" content="#f6effd"','theme-color" content="#1a0f0a"'),
@@ -83,12 +106,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Entregas · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Feito com amor em cada pedaço'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí de garrafa gelado e cremoso, brownies de chocolate, copos da felicidade e potes de bolo de brownie. Peça pelo site e receba no conforto da sua casa.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Brownies gourmet no pote, brownie tamanho família e açaí gourmet na garrafa. Consulte a disponibilidade e os prazos e faça a sua encomenda pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Feito com amor em cada pedaço</h2>'),
-      ('<span>Loja delivery</span>','<span>Entregas sob encomenda</span>'),('Loja delivery','Entregas sob encomenda'),
+      ('<span>Loja delivery</span>','<span>Angra dos Reis - RJ · Sob encomenda</span>'),('Loja delivery','Angra dos Reis - RJ · Sob encomenda'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo.jpg'),
       ('1 garrafa de 500 ml grátis','1 brownie grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A VM Açaí + Brownies faz açaí de garrafa gelado, cremoso e cheio de sabor, em 300 ml, nos sabores natural, zero lactose, paçoca, Nutella e Ovomaltine, e também brownies com ingredientes selecionados e muito sabor em cada pedaço: tradicional, de doce de leite e de Nutella, além do Copo da Felicidade e dos potes de bolo de brownie. Perfeito para presentes, festas, café da tarde e ocasiões especiais. Produtos feitos sob encomenda, com embalagem segura para chegar perfeito até você. Faça já o seu pedido pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A VM Açaí + Brownies faz brownies gourmet no pote de 200 ml, em seis sabores, o brownie tamanho família de 2 litros e o açaí gourmet na garrafa de 300 ml, em cinco sabores. Ideal para aniversários, festas, confraternizações e momentos especiais. Produtos feitos sob encomenda, em Angra dos Reis, no Rio de Janeiro. Consulte a disponibilidade e os prazos e peça pelo site. Feito com amor em cada pedaço!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return tema(s)
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
