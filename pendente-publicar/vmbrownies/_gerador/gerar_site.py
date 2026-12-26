@@ -86,7 +86,9 @@ def foto(chave,f):
     if chave=='familia-2l':   # foto do pote de 2 L enviada pelo dono (4:5): quadrado com o pote inteiro
         im=Image.open(H+'/fontes/familia_2l.jpg').convert('RGB');W_,H_=im.size
         n_='p_familia-2l.jpg';save(n_,im.crop((0,160,W_,160+W_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
-    if chave=='acai-ninho-nutella':return 'fotos/p_logo.jpg'   # ainda sem foto própria
+    if chave=='acai-ninho-nutella':   # foto do açaí de Ninho com Nutella enviada pelo dono (4:5): quadrado com a garrafa inteira
+        im=Image.open(H+'/fontes/acai_ninho.jpg').convert('RGB');W_=im.width
+        n_='p_acai-ninho-nutella-2.jpg';save(n_,im.crop((0,206,W_,206+W_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     return _foto_antiga(_ALIAS.get(chave,chave),f)
 P=[]
 for x in PROD:
