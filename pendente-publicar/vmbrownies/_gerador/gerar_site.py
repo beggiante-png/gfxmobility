@@ -81,8 +81,11 @@ for k,n,d in (('acai-ninho-nutella','Açaí de Ninho com Nutella','Açaí cremos
  ('acai-zero-lactose','Açaí Zero Lactose','Açaí batido com guaraná, sem adição de leite ou derivados lácteos no preparo.')):
     PROD.append(dict(k=k,n=n+' · 300 ml',p=12.0,c=CA2,d=d,o=[],av=True))
 _foto_antiga=foto
-_ALIAS={'familia-2l':'copo-380','pote-doce':'pote-250','pote-sonho':'pote-300','pote-ouro':'pote-300','pote-leite':'pote-300','pote-ninho':'pote-300','pote-serenata':'pote-300'}
+_ALIAS={'pote-doce':'pote-250','pote-sonho':'pote-300','pote-ouro':'pote-300','pote-leite':'pote-300','pote-ninho':'pote-300','pote-serenata':'pote-300'}
 def foto(chave,f):
+    if chave=='familia-2l':   # foto do pote de 2 L enviada pelo dono (4:5): quadrado com o pote inteiro
+        im=Image.open(H+'/fontes/familia_2l.jpg').convert('RGB');W_,H_=im.size
+        n_='p_familia-2l.jpg';save(n_,im.crop((0,160,W_,160+W_)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave=='acai-ninho-nutella':return 'fotos/p_logo.jpg'   # ainda sem foto própria
     return _foto_antiga(_ALIAS.get(chave,chave),f)
 P=[]
