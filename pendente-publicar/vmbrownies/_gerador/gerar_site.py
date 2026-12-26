@@ -72,7 +72,10 @@ cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 DESC='açaí de garrafa de 300 ml, brownies, copos da felicidade e potes de bolo de brownie, feitos com amor em cada pedaço. Entregas sob encomenda. Peça pelo site.'
 HORA='Sob encomenda'
 def tema(s):
-    for a,b_ in [('Bateu vontade de um açaí?','Bateu vontade de um doce?'),('#4a0d63 0,#22073a 55%,#18032a 100%) fixed,#22073a','#3a2214 0,#1a0f0a 55%,#120a06 100%) fixed,#1a0f0a'),('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),(':root{--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;',':root{--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),('#4b1583,#1d0836','#8a5524,#3a1f0d'),('#f6effd','#1a0f0a')]:s=s.replace(a,b_)
+    for a,b_ in [('Bateu vontade de um açaí?','Bateu vontade de um doce?'),('#4a0d63 0,#22073a 55%,#18032a 100%) fixed,#22073a','#3a2214 0,#1a0f0a 55%,#120a06 100%) fixed,#1a0f0a'),('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),(':root{--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;',':root{--primary:#7a4a1e;--secondary:#d4a85a;--bg:#1a0f0a;--text:#f7ece0;--surface:#2b1912;'),('#4b1583,#1d0836','#8a5524,#3a1f0d'),('theme-color" content="#f6effd"','theme-color" content="#1a0f0a"'),
+      # painel: tema claro (marrom e dourado sobre creme), como nos outros painéis
+      (':root{--primary:#3b0f6b;--secondary:#f5b800;--bg:#f6effd;--text:#1f0d38;--surface:#ffffff;',':root{--primary:#6b3f1d;--secondary:#d4a85a;--bg:#f7efe6;--text:#2a1710;--surface:#ffffff;'),
+      ('theme-color" content="#2e0e5c"','theme-color" content="#4a2a14"')]:s=s.replace(a,b_)
     return s
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
