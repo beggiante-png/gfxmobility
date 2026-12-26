@@ -43,6 +43,11 @@
    "size": 159235
   },
   {
+   "file": ".vercel/output/static/fotos/topo.jpg",
+   "sha": "e5670d79317d94524fd992e427bc8188d28f151d",
+   "size": 282644
+  },
+  {
    "file": ".vercel/output/static/icone-192.png",
    "sha": "eece871eb9ac9e76ea735a70913a218600abc4d3",
    "size": 63827
@@ -59,8 +64,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0b3171dcfe94bc652aff58dca60ef89704eb2e26",
-   "size": 169470
+   "sha": "114cbc5400b9abf3574663f8a8856028036b1edb",
+   "size": 169656
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
