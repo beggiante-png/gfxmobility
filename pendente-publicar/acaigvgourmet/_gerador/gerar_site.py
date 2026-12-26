@@ -44,6 +44,12 @@ BOX={'morango':(695,1685,510,885),'maracuja':(805,1655,630,990),'pacoca':(745,16
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
+    if chave.startswith('batata'):   # foto da batata do dono (4:5): quadrado com a caixa inteira; a M ocupa mais do quadro que a P
+        im=Image.open(H+'/fontes/batata.jpg').convert('RGB');W_,H_=im.size
+        S=W_;top=H_-S-60
+        if chave.endswith('-m'):cr=im.crop((120,top+250,120+int(S*0.78),top+250+int(S*0.78)))   # M: recorte fechado, porção maior
+        else:cr=im.crop((0,top,S,top+S))   # P: recorte aberto, porção menor no quadro
+        n_='p_%s.jpg'%chave;save(n_,cr.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     import os
     import numpy as np
     k,tam=chave.rsplit('-',1);src=H+'/fontes/g%s_%s.jpg'%(tam,k);bx=(BOX3 if tam=='300' else BOX)

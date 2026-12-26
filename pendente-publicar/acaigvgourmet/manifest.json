@@ -43,6 +43,16 @@
    "size": 157977
   },
   {
+   "file": ".vercel/output/static/fotos/p_batata-m.jpg",
+   "sha": "11db61ffaa0d93bc22daac0a564407636c4e8884",
+   "size": 204565
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_batata-p.jpg",
+   "sha": "5bca4d0ba8981cc2bdc6f4244e2699df1f41d62c",
+   "size": 203917
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "10bbacf4b858ea0906348e04377a60b084f99b52",
    "size": 66418
@@ -109,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "c4e6210861b8db54fdd3e95a42cc39d5131c13cd",
-   "size": 179084
+   "sha": "36190b9e6f82431cbf78731521c4f79df786af7c",
+   "size": 179100
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "91a1b871b867e805ceee0cd14015e7d723b0e001",
-   "size": 197582
+   "sha": "fdee1cd77e722eb4f40797640fa319b8b90bbcca",
+   "size": 197590
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
