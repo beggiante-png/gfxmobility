@@ -38,6 +38,11 @@
    "size": 140041
   },
   {
+   "file": ".vercel/output/static/fotos/p_avela-300.jpg",
+   "sha": "8fbd0054348d39ec2361f33f5b52872208d1f009",
+   "size": 157977
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "10bbacf4b858ea0906348e04377a60b084f99b52",
    "size": 66418
@@ -48,9 +53,19 @@
    "size": 156825
   },
   {
+   "file": ".vercel/output/static/fotos/p_maracuja-300.jpg",
+   "sha": "215b166d84b747e736f16b46c519fcee1806947b",
+   "size": 161902
+  },
+  {
    "file": ".vercel/output/static/fotos/p_morango-200.jpg",
    "sha": "cbe2cd5778a2a784810da7f21b006c1f83190d17",
    "size": 150317
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-300.jpg",
+   "sha": "8ba38a136e6eed62a1f1a8f673a9bac001593117",
+   "size": 183848
   },
   {
    "file": ".vercel/output/static/fotos/p_ninho-200.jpg",
@@ -58,9 +73,19 @@
    "size": 134459
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-300.jpg",
+   "sha": "4988bfedb39c47b36ca10bb102033fb09c614078",
+   "size": 132496
+  },
+  {
    "file": ".vercel/output/static/fotos/p_pacoca-200.jpg",
    "sha": "1257cfe1d1ab4bb035c8809274fbccc9e25d2ef6",
    "size": 140545
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-300.jpg",
+   "sha": "aeeb304407fa8c9da07b8954af36a44e9309549d",
+   "size": 192952
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -84,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "1b8f57550751c8625827b08d78e855fa77d0d2b8",
-   "size": 176719
+   "sha": "b636da0cc8c3b12cc494109610511c68c79aa8e4",
+   "size": 176781
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "440f85c5deb1d94382ef6e93ce4e961b91e504a3",
-   "size": 196787
+   "sha": "86cef487e0727f318599fb8cf72dd8c0dd6a8c54",
+   "size": 196818
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
