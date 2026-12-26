@@ -102,7 +102,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('gva-v28','gva-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('gva-v28','gva-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*botao-dourado*/.add{background:linear-gradient(135deg,#ffe58a,#f5b800 55%,#c98f00)!important;color:#2a1500!important;box-shadow:0 2px 10px #f5b80066,inset 0 0 0 1px #fff3b8aa!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
