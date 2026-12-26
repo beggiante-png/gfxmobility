@@ -40,15 +40,15 @@ for cat,pr,sz in [(C3,17,'300 ml'),(C2,13,'200 ml')]:
 for k,n,pr in (('batata-p','Batata frita P',15.0),('batata-m','Batata frita M',20.0)):
     PROD.append(dict(k=k,n=n,p=pr,c='Batata frita',d='Porção de batata frita, ' + ('tamanho P.' if k.endswith('-p') else 'tamanho M.'),o=[],av=True))
 # fotos do dono (garrafa de 200 ml): (topo, base, esquerda, direita) da garrafa na foto
-BOX3={'morango':(165,1640,430,980),'maracuja':(170,1640,425,985),'pacoca':(150,1620,410,1005),'ninho':(490,1575,520,890),'avela':(645,1525,550,870)}
+BOX3={'morango':(530,1595,525,885),'maracuja':(530,1595,525,885),'avela':(530,1595,525,885),'ninho':(530,1595,525,885),'pacoca':(530,1595,525,885)}
 BOX={'morango':(705,1520,545,845),'pacoca':(650,1535,545,845),'ninho':(565,1590,525,850),'avela':(760,1565,530,875),'maracuja':(645,1570,540,865)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     if chave.startswith('batata'):   # fotos da batata P e M enviadas pelo dono (4:5): quadrado com a caixa inteira; a M ocupa mais do quadro
         im=Image.open(H+'/fontes/batata_%s.jpg'%chave[-1]).convert('RGB');W_,H_=im.size;S=W_;top=H_-S-60
-        cr=im.crop((120,top+250,120+int(S*0.78),top+250+int(S*0.78))) if chave.endswith('-m') else im.crop((0,top,S,top+S))
-        n_='p_%s-2.jpg'%chave;save(n_,cr.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+        cr=im.crop((0,H_-S-120,S,H_-120)) if chave.endswith('-m') else im.crop((0,top,S,top+S))   # M: foto cheia, de perto; P: recorte mais aberto
+        n_='p_%s-4.jpg'%chave;save(n_,cr.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     import os
     import numpy as np
     k,tam=chave.rsplit('-',1);src=H+'/fontes/g%s_%s.jpg'%(tam,k);bx=(BOX3 if tam=='300' else BOX)
@@ -59,7 +59,7 @@ def foto(chave,f):
         pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-20))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-20))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
     else:
         x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
-    n_='p_%s-%s%s.jpg'%(k,tam,'-2' if tam=='200' else '');save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    n_='p_%s-%s-2.jpg'%(k,tam);save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
