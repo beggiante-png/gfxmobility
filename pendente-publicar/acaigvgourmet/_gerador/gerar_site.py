@@ -41,7 +41,7 @@ for k,n,pr in (('batata-p','Batata frita P',15.0),('batata-m','Batata frita M',2
     PROD.append(dict(k=k,n=n,p=pr,c='Batata frita',d='Porção de batata frita, ' + ('tamanho P.' if k.endswith('-p') else 'tamanho M.'),o=[],av=True))
 # fotos do dono (garrafa de 200 ml): (topo, base, esquerda, direita) da garrafa na foto
 BOX3={'morango':(165,1640,430,980),'maracuja':(170,1640,425,985),'pacoca':(150,1620,410,1005),'ninho':(490,1575,520,890),'avela':(645,1525,550,870)}
-BOX={'morango':(695,1685,510,885),'maracuja':(805,1655,630,990),'pacoca':(745,1620,455,810),'ninho':(755,1625,520,885),'avela':(730,1640,520,870)}
+BOX={'morango':(705,1520,545,845),'pacoca':(650,1535,545,845),'ninho':(565,1590,525,850),'avela':(760,1565,530,875),'maracuja':(645,1570,540,865)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
@@ -59,7 +59,7 @@ def foto(chave,f):
         pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-20))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-20))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
     else:
         x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
-    n_='p_%s-%s.jpg'%(k,tam);save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    n_='p_%s-%s%s.jpg'%(k,tam,'-2' if tam=='200' else '');save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
