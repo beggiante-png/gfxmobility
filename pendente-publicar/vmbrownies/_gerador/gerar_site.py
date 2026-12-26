@@ -48,6 +48,9 @@ PROD=[dict(k='acai-'+k,n=n+' · 300 ml',p=18.0,c=CA,d='Açaí de garrafa de 300 
 FT={'brownie-tradicional':('brownie_tradicional',None),'brownie-doce':('brownie_doce',None),'brownie-nutella':('brownie_nutella',None),
  'copo-380':('copo_380',(0,150,1070,1220)),'pote-300':('copo_300',(0,230,1196,1426)),'pote-250':('pote_250',(0,160,814,974))}
 def foto(chave,f):
+    if chave=='acai-natural':   # foto do açaí natural enviada pelo dono (4:5): quadrado com a garrafa inteira
+        im=Image.open(H+'/fontes/acai_natural.jpg').convert('RGB');W_,H_=im.size
+        n_='p_acai-natural-2.jpg';save(n_,im.crop((0,H_-W_-60,W_,H_-60)).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave.startswith('acai-'):   # garrafa do cartaz do açaí, no quadrado com o fundo roxo do próprio cartaz
         g=Image.open(H+'/fontes/garrafa_acai.jpg').convert('RGB');S=max(g.size);bgc=g.getpixel((4,g.height-4))
         can=Image.new('RGB',(S,S),bgc);can.paste(g,((S-g.width)//2,(S-g.height)//2))

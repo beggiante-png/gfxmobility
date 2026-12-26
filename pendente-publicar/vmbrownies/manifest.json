@@ -33,9 +33,9 @@
    "size": 318255
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-natural.jpg",
-   "sha": "769ea92d7bc45a10cbd9264a736831840da3b974",
-   "size": 171817
+   "file": ".vercel/output/static/fotos/p_acai-natural-2.jpg",
+   "sha": "d1d52f79c1bcf5808e1f84f310cbbd14f5053927",
+   "size": 154122
   },
   {
    "file": ".vercel/output/static/fotos/p_acai-nutella.jpg",
@@ -114,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a478e1f0c18d1d8b3072888dba438d9c2da72411",
-   "size": 180976
+   "sha": "4fcb7463caf3a862afa0803f3cce454689b55362",
+   "size": 180980
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "79d82d807e16d3c7ac7b1c7034b5880d08598eee",
-   "size": 198511
+   "sha": "345b4fbbd68a71de44948f4f8efca3c755615eea",
+   "size": 198513
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
