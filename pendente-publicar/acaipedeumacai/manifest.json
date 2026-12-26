@@ -1,0 +1,111 @@
+{
+ "name": "acaipedeumacai",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "f486c5708dcce8a38a55edf89bc029b0b448624b",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "f486c5708dcce8a38a55edf89bc029b0b448624b",
+   "size": 348
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "4ca6f1b94d84e1443f05b069562f278a679febf6",
+   "size": 199486
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "764800603ce2c00de5885c1f767db6600f1a317e",
+   "size": 213374
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "4be22bff56e054e95d7404d76f7fa87777f002a9",
+   "size": 534245
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "4fe3920ab9a0acbd9779318d30940bbc518a5597",
+   "size": 124708
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja.jpg",
+   "sha": "304a31ba258b905597c3d6b94371bee5da4fdb95",
+   "size": 136885
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho.jpg",
+   "sha": "7ef72e6aafa1af4d61d3388cbc3d85cb7876ae69",
+   "size": 160300
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella.jpg",
+   "sha": "73bcbcf3d4cd937692be8851dc36f8fd12c4c2c2",
+   "size": 142123
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "2318a4532fc67c0645ae44ad3c199f3c5a929da1",
+   "size": 182024
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo.jpg",
+   "sha": "191cc1a4a5d343f3af833af9bc03e4c1d25d6706",
+   "size": 297708
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "2a9b3dbe68f9e93810ede54d29d222a6a2f7b8fe",
+   "size": 65461
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "4527c5f140ccba69b7ca0dde89191c8aff15e53a",
+   "size": 402887
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "5bf942e4eb02a8d018d030ade583cf4a65c8956c",
+   "size": 238123
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "b89483d0d8db97a17904fb1a763c9411ad086b15",
+   "size": 168135
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "a1bbf9f6edfe3d250af63ef936709b2c2bf7f3ef",
+   "size": 720
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "975ce75eab40d6352fff25fd76738101f11f36db",
+   "size": 1201
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "ab5c6fdf31810f287f97d5d48b5ed7fadec9bd66",
+   "size": 193733
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "80accb66fda8d092b7c14edec3b8b35e8280c0e8",
+   "size": 736
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "087449edbccf77c448e6254a0d2660c5c1fbad02",
+   "size": 1041
+  }
+ ]
+}
