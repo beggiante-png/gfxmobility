@@ -36,6 +36,8 @@ SAB=[('morango','Morango','sabor morango.'),('maracuja','Maracujá','sabor marac
 PROD=[]
 for cat,pr,sz in [(C3,17,'300 ml'),(C2,13,'200 ml')]:
     for k,n,d in SAB:PROD.append(dict(k=k+'-'+sz[:3],n=n+' · '+sz,p=float(pr),c=cat,d='Açaí na garrafa de %s, gelado e cremoso, '%sz+d,o=[],av=True))
+for k,n,pr in (('batata-p','Batata frita P',15.0),('batata-m','Batata frita M',20.0)):
+    PROD.append(dict(k=k,n=n,p=pr,c='Batata frita',d='Porção de batata frita, ' + ('tamanho P.' if k.endswith('-p') else 'tamanho M.'),o=[],av=True))
 # fotos do dono (garrafa de 200 ml): (topo, base, esquerda, direita) da garrafa na foto
 BOX3={'morango':(165,1640,430,980),'maracuja':(170,1640,425,985),'pacoca':(150,1620,410,1005),'ninho':(490,1575,520,890),'avela':(645,1525,550,870)}
 BOX={'morango':(695,1685,510,885),'maracuja':(805,1655,630,990),'pacoca':(745,1620,455,810),'ninho':(755,1625,520,885),'avela':(730,1640,520,870)}
