@@ -232,3 +232,38 @@ for n,t,s_ in passos:
 sticker_slot(im,yy+110,LINK,140,720)
 for k,x in zip(['p_acai-natural-2.jpg','p_brownie-doce.jpg','p_copo-380.jpg'],[90,400,710]):sq(im,k,x,yy+235,280,34,GOLD,7)
 foot(im);save(im,'story-8-como-pedir.jpg')
+
+# 9 — estamos abertos (logo da loja)
+im=bg2(9);deco(im)
+y=txt(im,'ESTAMOS',W/2,330,120,WH)
+y=txt(im,'ABERTOS!',W/2,y,170,YEL)
+logo(im,W/2,y+30,600)
+y=y+30+600+50
+y=pill(im,W/2,y,'Faça seu pedido pelo link da bio',46,RED)
+sticker_slot(im,y+130,LINK,120,700)
+foot(im);save(im,'story-9-estamos-abertos.jpg')
+
+# 10 — estamos encerrando (logo da loja, sem convite para pedir)
+im=bg2(10);deco(im)
+y=txt(im,'ESTAMOS',W/2,300,110,WH)
+y=txt(im,'ENCERRANDO',W/2,y,140,YEL)
+y=txt(im,'por hoje!',W/2,y,100,WH)
+y=pill(im,W/2,y+30,'Obrigado pela preferência!',50,GRN)
+logo(im,W/2,y+40,520)
+yy=y+40+520+50
+shadow(im,(110,yy,970,yy+200),50,10,14,110);d=ImageDraw.Draw(im);d.rounded_rectangle((110,yy,970,yy+200),50,fill=(255,255,255,240))
+for t_,sz,fw,dy,col in (('Amanhã voltamos!',64,'ExtraBold',32,(90,40,20)),('Açaí, brownies e muito carinho',34,'SemiBold',125,(120,80,70))):
+    f_=F(sz,fw);d.text((W/2-d.textlength(t_,font=f_)/2,yy+dy),t_,font=f_,fill=col)
+foot(im);save(im,'story-10-estamos-encerrando.jpg')
+
+# 11 — já fez o seu pedido hoje?
+im=bg2(11);deco(im)
+y=txt(im,'JÁ FEZ O SEU',W/2,300,100,WH)
+y=txt(im,'PEDIDO HOJE?',W/2,y,120,YEL)
+y=txt(im,'açaí gelado ou brownie recheado',W/2,y+12,44,WH,'SemiBold')
+for k,f in enumerate(['p_acai-ovomaltine-2.jpg','p_brownie-nutella.jpg','p_pote-300.jpg']):sq(im,f,50+k*340,y+60,320,36,WH,7)
+y=y+60+320+50
+y=pill(im,W/2,y,'Peça pelo link da bio',54,RED)
+arrow(im,W/2,y+12,y+85)
+sticker_slot(im,y+180,LINK,140,740)
+foot(im);save(im,'story-11-ja-fez-seu-pedido.jpg')
