@@ -47,7 +47,7 @@ def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     if chave=='combo-casal':   # arte do combo (post do Instagram da loja), quadrada
-        im=Image.open(H+'/fontes/combo_casal.jpg').convert('RGB');n_='p_combo-casal.jpg';save(n_,im.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+        im=Image.open(H+'/fontes/combo_casal.jpg').convert('RGB');n_='p_combo-casal-2.jpg';save(n_,im.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
     if chave.startswith('batata'):   # fotos da batata P e M enviadas pelo dono (4:5): quadrado com a caixa inteira; a M ocupa mais do quadro
         im=Image.open(H+'/fontes/batata_%s.jpg'%chave[-1]).convert('RGB');W_,H_=im.size;S=W_;top=H_-S-60
         cr=im.crop((0,H_-S-120,S,H_-120)) if chave.endswith('-m') else im.crop((0,top,S,top+S))   # M: foto cheia, de perto; P: recorte mais aberto

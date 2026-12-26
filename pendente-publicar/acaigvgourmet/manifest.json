@@ -53,9 +53,9 @@
    "size": 166645
   },
   {
-   "file": ".vercel/output/static/fotos/p_combo-casal.jpg",
-   "sha": "f3e0056a4bda0ea115cf958ed9303eea58f91111",
-   "size": 245519
+   "file": ".vercel/output/static/fotos/p_combo-casal-2.jpg",
+   "sha": "bdae29a4d49992ac96fc536836cffcaaa4104da4",
+   "size": 182917
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "f5723b95201b38cfeaa6e2cdc1e671d1c352102b",
-   "size": 181037
+   "sha": "c370e067ad661b4e43ab5f0f58f57bd7ab94c769",
+   "size": 181041
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -144,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "0944b48094a4eb39e316772834b843eeda2a2716",
-   "size": 198387
+   "sha": "d68cff2e999ea5eb760c64e574aa81f1e1e0e72d",
+   "size": 198389
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
