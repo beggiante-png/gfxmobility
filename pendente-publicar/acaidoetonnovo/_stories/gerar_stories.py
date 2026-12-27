@@ -109,3 +109,26 @@ for i,t in enumerate(['Toque no link da bio','Escolha seu açaí ou picolé','Fi
     y=1070+i*150;card(im,(80,y,1000,y+124),62);d=ImageDraw.Draw(im);d.ellipse((96,y+12,196,y+112),fill=ROX);txt(d,(146,y+62),str(i+1),fnt(BLK,62),OURO,'mm');txt(d,(230,y+62),t,fnt(XB,42),ROX,'lm')
 box=(80,1540,1000,1700);shadow(im,box,80,10,18,90);d=ImageDraw.Draw(im);d.rounded_rectangle(box,80,fill=(37,211,102));txt(d,(W/2,1588),'WhatsApp',fnt(BD,34),(4,35,15),'mm');txt(d,(W/2,1648),WA,fnt(BLK,68),(4,35,15),'mm')
 txt(d,(W/2,1780),IG,fnt(BLK,54),OURO2,'mm');save(im,'story-6-como-pedir.jpg')
+# 7 ESTAMOS ABERTOS
+im=cover(P(2),W,Hh,.5,.5).filter(ImageFilter.UnsharpMask(2,70,2)).convert('RGBA');fade(im,700,900,225,250,(14,8,30));stars(im,21,60)
+logo(im,W//2,260,340);d=ImageDraw.Draw(im)
+txt(d,(W/2,1040),'ESTAMOS',fnt(BLK,130),BR,'mm',6,(20,8,40));txt(d,(W/2,1190),'ABERTOS!',fnt(BLK,190),OURO,'mm',7,(20,8,40))
+txt(d,(W/2,1340),'Hoje das 13h às 21h',fnt(XB,56),OURO2,'mm')
+cta(im,1440,'PEÇA PELO LINK DA BIO');footer(im,1740);save(im,'story-7-estamos-abertos.jpg')
+# 8 ESTAMOS ENCERRANDO
+im=grad((30,12,50),NEG);stars(im,22,110);d=ImageDraw.Draw(im)
+logo(im,W//2,330,420);d=ImageDraw.Draw(im)
+txt(d,(W/2,720),'ESTAMOS',fnt(BLK,120),BR,'mm',5,ROX);txt(d,(W/2,870),'ENCERRANDO',fnt(BLK,150),OURO,'mm',6,ROX);txt(d,(W/2,1000),'por hoje!',fnt(BLKI,100),BR,'mm',5,ROX)
+pill(im,W//2,1100,'Obrigado pela preferência!',fnt(BLK,52))
+card(im,(110,1280,970,1480),60);d=ImageDraw.Draw(im)
+txt(d,(W/2,1345),'Amanhã voltamos às 13h!',fnt(BLK,58),ROX,'mm');txt(d,(W/2,1425),'Açaí, picolé e sorvete com carinho',fnt(BD,38),NEG,'mm')
+txt(d,(W/2,1780),IG+' · WhatsApp '+WA,fnt(MD,34),BR,'mm');save(im,'story-8-estamos-encerrando.jpg')
+# 9 JÁ FEZ SEU PEDIDO HOJE
+im=grad(ROX2,NEG);stars(im,23,100);d=ImageDraw.Draw(im)
+txt(d,(W/2,190),'JÁ FEZ O SEU',fnt(BLK,100),BR,'mm',5,ROX);txt(d,(W/2,320),'PEDIDO HOJE?',fnt(BLK,130),OURO,'mm',6,ROX)
+txt(d,(W/2,430),'açaí gelado, picolé ou casadinho',fnt(XB,42),OURO2,'mm')
+for k,(i,fx,fy) in enumerate([(1,.5,.5),(3,.55,.4),(2,.5,.5)]):
+    x0=60+k*320;card(im,(x0,520,x0+300,1000),50);im.alpha_composite(rcrop(cover(P(i),270,450,fx,fy),36),(x0+15,535))
+d=ImageDraw.Draw(im)
+card(im,(80,1090,1000,1280),70,OURO+(255,));d=ImageDraw.Draw(im);txt(d,(W/2,1150),'DELIVERY GRÁTIS',fnt(BLK,76),NEG,'mm');txt(d,(W/2,1228),'todos os dias das 13h às 21h',fnt(XB,42),NEG,'mm')
+cta(im,1380,'PEÇA PELO LINK DA BIO');txt(ImageDraw.Draw(im),(W/2,1640),'WhatsApp '+WA,fnt(BLK,58),BR,'mm');txt(ImageDraw.Draw(im),(W/2,1730),IG,fnt(BLK,54),OURO2,'mm');save(im,'story-9-ja-fez-seu-pedido.jpg')
