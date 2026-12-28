@@ -93,6 +93,11 @@
    "size": 153271
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-morango-500.jpg",
+   "sha": "860371587348a70dcc608f31d6ad706b69415acb",
+   "size": 120125
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ninho-negresco-500.jpg",
    "sha": "a9ede8e8ae89bf4ff0a406cf380d4f13e73e4b7d",
    "size": 116910
@@ -174,8 +179,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b971447208306dc1afdf6e5475d86176475cea1c",
-   "size": 203491
+   "sha": "b7bec22125ae2670e4c80604c8419f8276c5ec22",
+   "size": 203517
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -189,8 +194,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "d07f9d272f17eb6b524399fa37b5fc573b3fe604",
-   "size": 206074
+   "sha": "56b3de6ba3858f3563cd1a6c07581ab61a57ded2",
+   "size": 206087
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
