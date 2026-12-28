@@ -44,7 +44,7 @@ SABS=[('tradicional','Tradicional','Leite Ninho e leite condensado.',C1),('ovoma
 OPT=[{'id':'tam','name':'Tamanho','min':1,'max':1,'choices':[{'id':'t300','name':'300 ml','price':0},{'id':'t500','name':'500 ml (+ R$ 5,00)','price':5}]}]
 PROD=[dict(k=k,n=n,p=15.0,c=c,d='Açaí na garrafa. Ingredientes: '+d[0].lower()+d[1:] if d[0]=='C' else 'Açaí na garrafa. Ingredientes: '+d,o=OPT,av=True) for k,n,d,c in SABS]
 # fotos do dono (4:5, 1408x1760) das garrafas de 300 ml: (topo, base, esquerda, direita) da garrafa
-BOX={'tradicional':(365,1560,465,940),'ovomaltine':(270,1530,490,930),'negresco':(395,1450,450,960),'creme-ninho':(490,1745,340,795),'creme-nutella':(335,1500,390,905),'creme-morango':(335,1515,400,905)}
+BOX={'tradicional':(365,1560,465,940),'ovomaltine':(270,1530,490,930),'negresco':(395,1450,450,960),'creme-ninho':(490,1745,340,795),'creme-nutella':(335,1500,390,905),'creme-morango':(335,1515,400,905),'creme-amendoim':(517,1775,321,827),'nutella-negresco':(395,1560,465,945),'ninho-negresco':(310,1560,440,960)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):

@@ -33,6 +33,11 @@
    "size": 396775
   },
   {
+   "file": ".vercel/output/static/fotos/p_creme-amendoim.jpg",
+   "sha": "e6db34f0aa74ee9ea11a0baaeb2bf662bc54868f",
+   "size": 126850
+  },
+  {
    "file": ".vercel/output/static/fotos/p_creme-morango.jpg",
    "sha": "dc5e2b86401b1a1b1b62bd78d8cfcde036b8d2d9",
    "size": 140098
@@ -56,6 +61,16 @@
    "file": ".vercel/output/static/fotos/p_negresco.jpg",
    "sha": "4cf466205bd4e2d3bf527bf2fc89406707fc4d13",
    "size": 153271
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-negresco.jpg",
+   "sha": "ef0363f6a350895c32f20d6d08cdd8e0d23f8765",
+   "size": 141541
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-negresco.jpg",
+   "sha": "7c08e274a2254a03747b4a4cec377778407d5fe8",
+   "size": 131161
   },
   {
    "file": ".vercel/output/static/fotos/p_ovomaltine.jpg",
@@ -94,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "76b4038ac6cf1f2e29e23f7436060f42dfa6da49",
-   "size": 185232
+   "sha": "a6b56d0e498a10b8d6591a406936884d23d778ca",
+   "size": 185296
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -109,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "2f5d7ff51f51f564af949b558204e418a7397185",
-   "size": 201163
+   "sha": "bd41dcfaf4e1cffed4d02f4d383bfe28b96d7afa",
+   "size": 201195
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
