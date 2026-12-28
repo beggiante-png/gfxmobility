@@ -33,44 +33,44 @@
    "size": 396775
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-amendoim-500-v3.jpg",
-   "sha": "f6826d7d7335ff00a232b6f3349518d39d322ef0",
-   "size": 117958
+   "file": ".vercel/output/static/fotos/p_creme-amendoim-500-v4.jpg",
+   "sha": "c0b447d1e480927a4432763bd3ff00934ada96c2",
+   "size": 112890
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-amendoim-v3.jpg",
-   "sha": "3bc7af67188bead2e4cc3f770bea8c447ec3151e",
-   "size": 106113
+   "file": ".vercel/output/static/fotos/p_creme-amendoim-v4.jpg",
+   "sha": "428b13f706880cfbe4c2d353d8041809b93f420c",
+   "size": 81232
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-morango-500-v3.jpg",
-   "sha": "d2256d9dac916c9b1615df686ce5864bd60647d1",
-   "size": 109445
+   "file": ".vercel/output/static/fotos/p_creme-morango-500-v4.jpg",
+   "sha": "b4473d7e32a0f931557d6c0bcc36290efbb7d577",
+   "size": 111156
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-morango-v3.jpg",
-   "sha": "15ee3ff2fe487f9862736bf80d1337aebb3c7d3e",
-   "size": 123316
+   "file": ".vercel/output/static/fotos/p_creme-morango-v4.jpg",
+   "sha": "f56b70d46ed1198689233bace429520c1468ab47",
+   "size": 81291
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-ninho-500-v3.jpg",
-   "sha": "a1a6ba3c2ab393b2bc4127b99384fd5423a76cd4",
-   "size": 123862
+   "file": ".vercel/output/static/fotos/p_creme-ninho-500-v4.jpg",
+   "sha": "6b803722536ee0f0021c7d4ec611c8b500789b13",
+   "size": 111085
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-ninho-v3.jpg",
-   "sha": "987de13812ddc84eca3119dab1ceebd831619fa1",
-   "size": 120595
+   "file": ".vercel/output/static/fotos/p_creme-ninho-v4.jpg",
+   "sha": "5affdd67171d580009e924c8d03c7e88f34d23f2",
+   "size": 79561
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-nutella-500-v3.jpg",
-   "sha": "e28ff0a6079293eef5a6ef675427f4083a488174",
-   "size": 127621
+   "file": ".vercel/output/static/fotos/p_creme-nutella-500-v4.jpg",
+   "sha": "c183716a0a72b654b27ee98f6e87e490d62c99ed",
+   "size": 116377
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-nutella-v3.jpg",
-   "sha": "e2122881ea2b6b87d06ec87fd1e64b4a7f98ce78",
-   "size": 127014
+   "file": ".vercel/output/static/fotos/p_creme-nutella-v4.jpg",
+   "sha": "b085962edfccf6a1b92077c3868d9996801192f9",
+   "size": 80928
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -78,99 +78,104 @@
    "size": 83552
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-negresco-500-v3.jpg",
-   "sha": "bdd80e426b563695337b5dfbd0af157ef3bb9b67",
-   "size": 129168
+   "file": ".vercel/output/static/fotos/p_morango-negresco-500-v4.jpg",
+   "sha": "4772bb6578bc699875647e2c7d6c47c3662bacf2",
+   "size": 118816
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-negresco-v3.jpg",
-   "sha": "19d9f8f7db3a600db297891a26834f5523d7e172",
-   "size": 116687
+   "file": ".vercel/output/static/fotos/p_morango-negresco-v4.jpg",
+   "sha": "560eda3feac163c8feaae6769d3d688a94b18ca2",
+   "size": 83387
   },
   {
-   "file": ".vercel/output/static/fotos/p_negresco-500-v3.jpg",
-   "sha": "623938132d8d62aa09db037ea37ef580dea8f329",
-   "size": 114578
+   "file": ".vercel/output/static/fotos/p_negresco-500-v4.jpg",
+   "sha": "eb07f6213ab2a3f7eea51f3a5a0a5a5745b2d9bb",
+   "size": 122140
   },
   {
-   "file": ".vercel/output/static/fotos/p_negresco-v3.jpg",
-   "sha": "1645d884b9238bc043106671ecc5f91bcd5c421c",
-   "size": 124889
+   "file": ".vercel/output/static/fotos/p_negresco-v4.jpg",
+   "sha": "dc6aebd7ab0077c43516c4948723a84d39f2d56c",
+   "size": 85281
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-morango-500-v3.jpg",
-   "sha": "6649c937ebbb1c9cf8b9f20a7936b5a8ae7d93fe",
-   "size": 123652
+   "file": ".vercel/output/static/fotos/p_ninho-morango-500-v4.jpg",
+   "sha": "c41f23447d24c1e0f0065c072cf1a8aac46f16d0",
+   "size": 109623
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-morango-v3.jpg",
-   "sha": "17db824619e4d6b7b5eb3c956eefad273a42611d",
-   "size": 120446
+   "file": ".vercel/output/static/fotos/p_ninho-morango-v4.jpg",
+   "sha": "26a1a84f1e7988d671185be020561761bfc0eaed",
+   "size": 81072
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-negresco-500-v3.jpg",
-   "sha": "81a9d67c6e049862598455ffa5904d0102c7df84",
-   "size": 120201
+   "file": ".vercel/output/static/fotos/p_ninho-negresco-500-v4.jpg",
+   "sha": "8c6504688b987d76c8d36bc3310e151db7a48d87",
+   "size": 117546
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-negresco-v3.jpg",
-   "sha": "10f542577b8f1628c01215595dae71ddf04f35ad",
-   "size": 115883
+   "file": ".vercel/output/static/fotos/p_ninho-negresco-v4.jpg",
+   "sha": "d55f3dc9c1615571762fa107245d643ecd384c49",
+   "size": 79486
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-amendoim-500-v3.jpg",
-   "sha": "e83e4b9f6b568012680bdce019efd3ab531645a2",
-   "size": 125089
+   "file": ".vercel/output/static/fotos/p_nutella-amendoim-500-v4.jpg",
+   "sha": "e6ab98673fcf302d24429c9e6dd3466c50ff5e78",
+   "size": 115238
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-amendoim-v3.jpg",
-   "sha": "391661da5014e80abc8c12295c56b62d53094565",
-   "size": 117493
+   "file": ".vercel/output/static/fotos/p_nutella-amendoim-v4.jpg",
+   "sha": "48ec810c07687dd4f87ba7454a7d0c1b55eff781",
+   "size": 80675
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-morango-500-v3.jpg",
-   "sha": "4739b07c98068378ec23b1b2a4c416788b1a31b9",
-   "size": 109593
+   "file": ".vercel/output/static/fotos/p_nutella-morango-500-v4.jpg",
+   "sha": "d168b65b8d1165a358301c6983212d8be3d64171",
+   "size": 110738
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-morango-v3.jpg",
-   "sha": "23e1d142d664f95a516ac9383df024619a3605a5",
-   "size": 107183
+   "file": ".vercel/output/static/fotos/p_nutella-morango-v4.jpg",
+   "sha": "c088f19d796ce4b82451f015a9a507bff91b010f",
+   "size": 80788
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-negresco-500-v3.jpg",
-   "sha": "07e113e510bb0b72361a18829bc90dd25e8db1fd",
-   "size": 131866
+   "file": ".vercel/output/static/fotos/p_nutella-negresco-500-v4.jpg",
+   "sha": "3999d222142f49a0e21867da95678df3e5943fce",
+   "size": 119172
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-negresco-v3.jpg",
-   "sha": "4b9cf518d2cbfb6d703918d474a57a7ae9fc9335",
-   "size": 111284
+   "file": ".vercel/output/static/fotos/p_nutella-negresco-v4.jpg",
+   "sha": "c1d5dd9ce22adc856ab2debfe44410f47a0c4b99",
+   "size": 82320
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-ninho-v3.jpg",
-   "sha": "356ac80f08f50baf46a27889c85dc2f9280df5f5",
-   "size": 111167
+   "file": ".vercel/output/static/fotos/p_nutella-ninho-500-v4.jpg",
+   "sha": "20fc48c3e1121b8dc21d50974cc1a1d7ad208367",
+   "size": 110489
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-500-v3.jpg",
-   "sha": "048aeb6554eda4918e0d41b0395d2ca1c27ee696",
-   "size": 124918
+   "file": ".vercel/output/static/fotos/p_nutella-ninho-v4.jpg",
+   "sha": "ca80532aacec226076fa045a0f24fc9163f390a4",
+   "size": 79669
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-v3.jpg",
-   "sha": "36c632ac36d92f2ddfbd516e4b1e819ecdd06e8f",
-   "size": 138099
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500-v4.jpg",
+   "sha": "a009a2337435ba33568c8798a19c39cad1f40206",
+   "size": 114445
   },
   {
-   "file": ".vercel/output/static/fotos/p_tradicional-500-v3.jpg",
-   "sha": "d26f769d633818ae45bf467cb54715c8f92b757c",
-   "size": 115600
+   "file": ".vercel/output/static/fotos/p_ovomaltine-v4.jpg",
+   "sha": "796c064e6cd6763c195fec89299fea64ed10050e",
+   "size": 80284
   },
   {
-   "file": ".vercel/output/static/fotos/p_tradicional-v3.jpg",
-   "sha": "012d5cc5fcacafbff948f6c4a0996daf53f3dcb7",
-   "size": 122072
+   "file": ".vercel/output/static/fotos/p_tradicional-500-v4.jpg",
+   "sha": "6cdc5bff3e4e58ca73d5764ce9ad966e5215fa86",
+   "size": 109042
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-v4.jpg",
+   "sha": "48963956185c65c68550582e8da128b687db55a9",
+   "size": 81228
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -178,7 +183,7 @@
    "size": 122078
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v3.jpg",
+   "file": ".vercel/output/static/fotos/topo-v4.jpg",
    "sha": "599e5a1aea7bd522f3fa0dfbfa32a69717d52dee",
    "size": 329348
   },
@@ -199,8 +204,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "f878546e16926322054f838f5adc7765619484c0",
-   "size": 203776
+   "sha": "e3959485920ed6f52628e26c71bf20daacb52b63",
+   "size": 203784
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -214,8 +219,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "bf7311cf9e31090d2f8b9f0e9ee9f074e0d281f5",
-   "size": 206215
+   "sha": "9727f1018eb1431d00907326b3ae8010cf53a04c",
+   "size": 206219
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -224,7 +229,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "1d2e2c9656a4db9ddf0320698be2e90ec568af35",
+   "sha": "b5c9c18ed8aa56f23af9eda24478cc4be6a5942f",
    "size": 1041
   }
  ]
