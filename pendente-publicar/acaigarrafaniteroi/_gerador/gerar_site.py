@@ -43,7 +43,22 @@ SABS=[('tradicional','Tradicional','Leite Ninho e leite condensado.',C1),('ovoma
  ('ninho-morango','Creme de Ninho + Creme de Morango','Creme de Ninho, creme de morango, '+B_+'.',C2)]
 OPT=[{'id':'tam','name':'Tamanho','min':1,'max':1,'choices':[{'id':'t300','name':'300 ml','price':0},{'id':'t500','name':'500 ml (+ R$ 5,00)','price':5}]}]
 PROD=[dict(k=k,n=n,p=15.0,c=c,d='Açaí na garrafa. Ingredientes: '+d[0].lower()+d[1:] if d[0]=='C' else 'Açaí na garrafa. Ingredientes: '+d,o=OPT,av=True) for k,n,d,c in SABS]
-def foto(chave,f):return 'fotos/p_logo.jpg'
+# fotos do dono (4:5, 1408x1760) das garrafas de 300 ml: (topo, base, esquerda, direita) da garrafa
+BOX={'tradicional':(365,1560,465,940),'ovomaltine':(270,1530,490,930),'negresco':(395,1450,450,960),'creme-ninho':(490,1745,340,795),'creme-nutella':(335,1500,390,905),'creme-morango':(335,1515,400,905)}
+def _pp(k,n):
+    i=k%(2*n);return i if i<n else 2*n-1-i
+def foto(chave,f):
+    import os
+    import numpy as np
+    src=H+'/fontes/foto_%s.jpg'%chave
+    if not os.path.exists(src):return 'fotos/p_logo.jpg'
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.88),H_);cy=(t+b)//2
+    top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
+    if pad>0:
+        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-20))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-20))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
+    else:
+        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    n_='p_%s.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
