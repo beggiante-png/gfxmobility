@@ -51,21 +51,21 @@ def _pp(k,n):
 def foto(chave,f):
     import os
     import numpy as np
+    from PIL import ImageFilter as _IF
+    _e500=chave.endswith('-500')
     src=H+'/fontes/foto_%s.jpg'%chave.replace('-500','_500')
     if chave.endswith('-500') and not os.path.exists(src):src=H+'/fontes/foto_%s.jpg'%chave[:-4];chave=chave[:-4]
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
-    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.88),H_);cy=(t+b)//2
-    top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
-    if pad>0:
-        pr=S-W_-pad;Lp=np.stack([a[:,_pp(q,max(2,l-20))] for q in range(pad,0,-1)],1);Rp=np.stack([a[:,W_-1-_pp(q,max(2,W_-r-20))] for q in range(pr)],1);a=np.concatenate([Lp,a,Rp],1)
-        from PIL import ImageFilter as _IF
-        _bl=np.array(Image.fromarray(a).filter(_IF.GaussianBlur(26))).astype(float);_w=np.zeros(S)
-        _fd=70;_w[:pad]=1;_w[S-pr:]=1
-        for _q in range(_fd):
-            _w[pad+_q]=max(_w[pad+_q],1-_q/_fd);_w[S-pr-1-_q]=max(_w[S-pr-1-_q],1-_q/_fd)
-        a=(a.astype(float)*(1-_w[None,:,None])+_bl*_w[None,:,None]).astype(np.uint8)
-    else:
-        x0=max(0,min(W_-S,(l+r)//2-S//2));a=a[:,x0:x0+S]
+    im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave]
+    # escala pela LARGURA da garrafa: todas as de 300 ml ficam do mesmo tamanho (31% do quadro) e as de 500 ml maiores (33%)
+    S=max(int((r-l)/(0.33 if _e500 else 0.31)),int((b-t)/0.92));cx=(l+r)//2;cy=(t+b)//2
+    x0=cx-S//2;y0=cy-S//2
+    # completa o que faltar fora da foto (esticando as bordas e desfocando), para o recorte quadrado nunca cortar a garrafa
+    P=S//2+40;arr=np.array(im);pad=np.pad(arr,((P,P),(P,P),(0,0)),mode='edge');big=Image.fromarray(pad)
+    bl=np.array(big.filter(_IF.GaussianBlur(40))).astype(float);m=np.ones(pad.shape[:2]);m[P:P+H_,P:P+W_]=0
+    m=np.array(Image.fromarray((m*255).astype(np.uint8)).filter(_IF.GaussianBlur(30))).astype(float)/255;m[P+30:P+H_-30,P+30:P+W_-30]=0
+    out=(pad.astype(float)*(1-m[...,None])+bl*m[...,None]).astype(np.uint8)
+    a=out[y0+P:y0+P+S,x0+P:x0+P+S]
     n_='p_%s.jpg'%chave;save(n_,Image.fromarray(a).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
