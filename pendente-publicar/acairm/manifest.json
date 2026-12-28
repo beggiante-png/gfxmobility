@@ -1,0 +1,151 @@
+{
+ "name": "acairm",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "917296ec662d8a887652918fa863283b934561a7",
+   "size": 343
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "917296ec662d8a887652918fa863283b934561a7",
+   "size": 343
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "c30344e5c205aa925cae485ca037656cab231651",
+   "size": 85167
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "d41f05c68e0985b07740bb376f5d4bf5beb6d932",
+   "size": 306828
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-G-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-M-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_acai-P-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-G-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-M-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_creme-P-v1.jpg",
+   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
+   "size": 108235
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-morango-v1.jpg",
+   "sha": "bd2a38b551a10eda59b89002dd2bbc8370726ada",
+   "size": 78736
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-acai-v1.jpg",
+   "sha": "7084114c3b80b77dbb7a859c1142634668468080",
+   "size": 69011
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v1.jpg",
+   "sha": "82d46968cdd0fcf482991fb47961941c86864e71",
+   "size": 73680
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-v1.jpg",
+   "sha": "cd9533a6710446a1732a6cae5f73614c93551d9f",
+   "size": 75396
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-v1.jpg",
+   "sha": "92c11d4490e5e014a5f556a2c015ba81ce354560",
+   "size": 71367
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-v1.jpg",
+   "sha": "75d63238729bfcbbaf61e60a1f3a5c833e1c82a8",
+   "size": 71630
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "3ae408dc05c53b9362f35ac13bf7a37f49d4611b",
+   "size": 51436
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "0eb4dc74fc2878e39455821d3eec975db79d7f78",
+   "size": 74123
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "33fb19a0108af6e3b9ed233ec78e115820ea6f7f",
+   "size": 260139
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "2b0b654f9a57a5c76dffdc5413bcaee64f24ba02",
+   "size": 45158
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "1ed77a51c20123e49ce6a45c943a0fa2ced8b2fe",
+   "size": 230021
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "0216c01884854b8fd591a5380033a1f524bf9cc7",
+   "size": 144212
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "be520a48f86f257070555ddbf1fba093c43bf4e9",
+   "size": 188076
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "902fe60507691232a3a86d05f1fdc433e3895ec1",
+   "size": 696
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "fc5c3c9b4fd4840492dab22bc5c11d439bed1179",
+   "size": 1196
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "97aff3157e8f983f3f41e25e01ae1c7f874ac662",
+   "size": 205895
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "a1e2b543c2bf0481dcfd292d7f1d10ad79cb3cff",
+   "size": 721
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "3bb659d0f686741a74d00a83aba38dbbdb82c7ff",
+   "size": 1042
+  }
+ ]
+}
