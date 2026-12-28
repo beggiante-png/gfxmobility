@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Brucutu BBQ · Churrasqueiros para o seu evento</title>
+<meta name="description" content="Brucutu BBQ: churrasqueiros para eventos em Espera Feliz - MG, Irupi - ES e região. Pacotes Prata, Ouro e Diamante. Agende pelo site.">
+<meta name="theme-color" content="#0c0a0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icone-192.png">
+<link rel="apple-touch-icon" href="icone-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c0a0a;--coal:#161111;--coal2:#201817;--line:#34261f;--red:#c8141b;--red2:#e2262d;--fire:#ff6a1f;--gold:#f2b63d;--cream:#f4e8d2;--mut:#bba98f;--ok:#2fbf71;--bad:#ff5252;--hf:Anton,Impact,"Arial Narrow",sans-serif;--sf:Oswald,"Arial Narrow",sans-serif;--bf:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--cream);font:16px/1.55 var(--bf);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1120px,100% - 32px);margin:0 auto}
+.fire-bg{background:radial-gradient(900px 420px at 50% -80px,rgba(255,106,31,.28),transparent 70%),radial-gradient(700px 360px at 85% 30%,rgba(200,20,27,.22),transparent 70%),var(--ink)}
+header.top{position:sticky;top:0;z-index:30;background:rgba(12,10,10,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--hf);font-size:22px;letter-spacing:.04em;text-transform:uppercase}
+.brand img{width:42px;height:42px;border-radius:50%}
+.brand b{color:var(--red2);font-weight:400}
+nav{margin-left:auto;display:flex;gap:22px;font-family:var(--sf);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+nav a{color:var(--mut)}nav a:hover{color:var(--cream)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font-family:var(--sf);font-weight:700;font-size:17px;letter-spacing:.07em;text-transform:uppercase;padding:14px 26px;border-radius:10px;color:#fff;background:linear-gradient(180deg,var(--red2),var(--red));box-shadow:0 8px 24px rgba(200,20,27,.35);transition:transform .15s,filter .15s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:2px solid var(--line);box-shadow:none;color:var(--cream)}
+.btn.sm{padding:10px 16px;font-size:14px}
+.btn.wa{background:linear-gradient(180deg,#2bd16d,#1ca653);box-shadow:0 8px 24px rgba(31,170,85,.28)}
+.btn[disabled]{opacity:.55;cursor:wait}
+@media(max-width:700px){nav{display:none}header.top .btn{margin-left:auto}}
+/* hero */
+.hero{padding:44px 0 64px;text-align:center;position:relative}
+.hero .logo{width:min(280px,64vw);margin:0 auto 22px;filter:drop-shadow(0 14px 40px rgba(255,90,20,.35))}
+.hero h1{font-family:var(--hf);font-weight:400;font-size:clamp(40px,8.4vw,86px);line-height:1;text-transform:uppercase;letter-spacing:.015em}
+.hero h1 em{font-style:normal;color:var(--red2)}
+.hero p{max-width:560px;margin:16px auto 0;color:var(--mut);font-size:18px}
+.hero .where{display:inline-flex;gap:8px;align-items:center;margin-top:18px;padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-weight:600;font-size:14px;background:var(--coal)}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.strip{background:var(--red);color:#fff;font-family:var(--hf);text-transform:uppercase;letter-spacing:.08em;font-size:18px;overflow:hidden;white-space:nowrap}
+.strip div{display:inline-block;padding:11px 0;animation:mq 26s linear infinite}
+.strip span{margin:0 22px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.strip div{animation:none}}
+section.sec{padding:72px 0}
+.kick{font-family:var(--sf);color:var(--fire);letter-spacing:.2em;text-transform:uppercase;font-weight:600;font-size:14px}
+h2.t{font-family:var(--hf);font-weight:400;font-size:clamp(32px,6vw,54px);line-height:1.05;text-transform:uppercase;margin:6px 0 10px}
+.lead{color:var(--mut);max-width:620px}
+/* pacotes */
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+@media(max-width:860px){.pk{grid-template-columns:1fr}}
+.card{position:relative;background:linear-gradient(180deg,var(--coal2),var(--coal));border:1px solid var(--line);border-radius:18px;padding:26px 24px 24px;display:flex;flex-direction:column;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:var(--tier)}
+.card.prata{--tier:linear-gradient(90deg,#c9ced6,#8d949f)}
+.card.ouro{--tier:linear-gradient(90deg,#ffd96a,#d49a1c)}
+.card.diamante{--tier:linear-gradient(90deg,#7de3ff,#4a8dff 60%,#b186ff)}
+.card .badge{align-self:flex-start;font-family:var(--sf);font-weight:700;letter-spacing:.14em;font-size:12px;text-transform:uppercase;padding:5px 11px;border-radius:99px;background:rgba(255,255,255,.08);color:var(--cream)}
+.card.ouro .badge{background:rgba(242,182,61,.16);color:var(--gold)}
+.card.diamante .badge{background:rgba(110,180,255,.16);color:#9fd0ff}
+.card h3{font-family:var(--hf);font-weight:400;font-size:44px;text-transform:uppercase;line-height:1;margin:14px 0 6px;background:var(--tier);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card .sub{color:var(--mut);font-size:15px;margin-bottom:14px}
+.card ul{list-style:none;display:grid;gap:9px;margin-bottom:18px}
+.card li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.card li svg{flex:none;margin-top:3px;color:var(--fire)}
+.card .price{margin-top:auto;font-family:var(--sf);font-size:15px;color:var(--mut);letter-spacing:.04em;margin-bottom:12px}
+.card .price b{color:var(--cream);font-size:22px}
+.card.pop{border-color:rgba(242,182,61,.5);box-shadow:0 0 0 1px rgba(242,182,61,.25),0 20px 50px rgba(0,0,0,.4)}
+.pop-tag{position:absolute;top:14px;right:-34px;transform:rotate(38deg);background:var(--gold);color:#201400;font-family:var(--sf);font-weight:700;font-size:12px;letter-spacing:.12em;padding:4px 40px}
+/* como funciona */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:var(--coal);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step i{font-style:normal;font-family:var(--hf);font-size:38px;color:var(--red2);line-height:1}
+.step h4{font-family:var(--sf);font-size:19px;text-transform:uppercase;letter-spacing:.05em;margin:8px 0 4px}
+.step p{color:var(--mut);font-size:15px}
+/* agendamento */
+.book{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin-top:30px;align-items:start}
+@media(max-width:900px){.book{grid-template-columns:1fr}}
+.panel{background:var(--coal);border:1px solid var(--line);border-radius:18px;padding:22px}
+.panel h3{font-family:var(--sf);font-size:20px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:14px}
+.pk-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+.pk-pick label{cursor:pointer}
+.pk-pick input{position:absolute;opacity:0;pointer-events:none}
+.pk-pick span{display:block;text-align:center;padding:14px 6px;border:2px solid var(--line);border-radius:12px;font-family:var(--hf);font-size:21px;text-transform:uppercase;letter-spacing:.04em;background:var(--coal2);transition:.15s}
+.pk-pick input:checked+span{border-color:var(--red2);background:rgba(200,20,27,.16);box-shadow:0 0 0 3px rgba(226,38,45,.18)}
+.pk-pick input:focus-visible+span{outline:3px solid var(--gold)}
+.cal-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.cal-h b{font-family:var(--sf);font-size:19px;text-transform:uppercase;letter-spacing:.06em}
+.cal-h button{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:var(--coal2);color:var(--cream);font-size:20px;cursor:pointer}
+.cal-h button:disabled{opacity:.3;cursor:default}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}
+.cal small{color:var(--mut);font-size:12px;font-weight:600;padding:4px 0}
+.cal button{aspect-ratio:1;border-radius:10px;border:1px solid var(--line);background:var(--coal2);color:var(--cream);font:600 15px var(--bf);cursor:pointer}
+.cal button:hover:not(:disabled){border-color:var(--fire)}
+.cal button:disabled{opacity:.28;cursor:default;text-decoration:line-through}
+.cal button.busy{opacity:1;background:repeating-linear-gradient(135deg,#2a1414,#2a1414 6px,#331919 6px,#331919 12px);color:#a97b7b;text-decoration:line-through}
+.cal button.sel{background:linear-gradient(180deg,var(--red2),var(--red));border-color:var(--red2);color:#fff}
+.cal i{visibility:hidden}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px;color:var(--mut)}
+.legend s{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;text-decoration:none}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld label{font-family:var(--sf);font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);font-weight:600}
+.fld input,.fld select,.fld textarea{width:100%;background:var(--coal2);border:1px solid var(--line);border-radius:10px;color:var(--cream);padding:13px 14px;font:500 16px var(--bf)}
+.fld textarea{min-height:84px;resize:vertical}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--fire);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+.sum{background:var(--coal2);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;margin:6px 0 16px;font-size:15px;color:var(--mut)}
+.sum b{color:var(--cream)}
+.err{color:var(--bad);font-size:14px;min-height:20px;margin-bottom:8px}
+.hp{position:absolute;left:-9999px;opacity:0}
+.done{display:none;text-align:center;padding:10px 4px}
+.done .ck{width:64px;height:64px;margin:0 auto 12px;border-radius:50%;background:rgba(47,191,113,.15);display:grid;place-items:center;color:var(--ok)}
+.done h3{font-family:var(--hf);font-weight:400;font-size:30px;text-transform:uppercase;letter-spacing:0;margin-bottom:6px}
+.done p{color:var(--mut);margin-bottom:16px}
+/* contato */
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+.contact a{display:flex;gap:14px;align-items:center;background:var(--coal);border:1px solid var(--line);border-radius:16px;padding:18px}
+.contact a:hover{border-color:var(--fire)}
+.contact svg{flex:none;color:var(--fire)}
+.contact small{display:block;color:var(--mut);font-family:var(--sf);text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.contact b{font-size:16px}
+footer{border-top:1px solid var(--line);padding:26px 0 90px;text-align:center;color:var(--mut);font-size:14px}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none}
+@media(max-width:700px){.sticky{display:block}.sticky .btn{width:100%}}
+.sticky.hide{display:none!important}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#topo"><img src="fotos/logo.png" alt="Brucutu BBQ" width="42" height="42"><span>Brucutu <b>BBQ</b></span></a>
+  <nav aria-label="Seções"><a href="#pacotes">Pacotes</a><a href="#como">Como funciona</a><a href="#agendar">Agendar</a><a href="#contato">Contato</a></nav>
+  <a class="btn sm" href="#agendar">Agendar</a>
+</div></header>
+
+<main id="topo">
+<section class="hero fire-bg"><div class="wrap">
+  <img class="logo" src="fotos/logo.png" alt="Brucutu BBQ, churrasqueiros" width="280" height="280">
+  <h1>Sabor e qualidade<br>em cada <em>evento</em></h1>
+  <p>Churrasqueiros de verdade para o seu aniversário, confraternização ou festa. Escolha o pacote, reserve a data e deixe o fogo com a gente.</p>
+  <div class="where"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>Espera Feliz - MG · Irupi - ES e região</div>
+  <div class="cta"><a class="btn" href="#agendar">Agendar meu evento</a><a class="btn ghost" href="#pacotes">Ver os pacotes</a></div>
+</div></section>
+<div class="strip" aria-hidden="true"><div><span>Churrasco</span>🔥<span>Eventos</span>🔥<span>Prata · Ouro · Diamante</span>🔥<span>Sabor e qualidade</span>🔥<span>Churrasco</span>🔥<span>Eventos</span>🔥<span>Prata · Ouro · Diamante</span>🔥<span>Sabor e qualidade</span>🔥</div></div>
+
+<section class="sec" id="pacotes"><div class="wrap">
+  <span class="kick">Nossos serviços</span>
+  <h2 class="t">Escolha o seu pacote</h2>
+  <p class="lead">Três formas de ter o churrasco do jeito que o seu evento pede. Valores e disponibilidade combinados direto com a gente.</p>
+  <div class="pk" id="pkgrid"></div>
+</div></section>
+
+<section class="sec" id="como" style="background:linear-gradient(180deg,transparent,rgba(32,24,23,.6),transparent)"><div class="wrap">
+  <span class="kick">Simples assim</span>
+  <h2 class="t">Como funciona</h2>
+  <div class="steps">
+    <div class="step"><i>1</i><h4>Escolha o pacote</h4><p>Prata, Ouro ou Diamante: veja o que cada um leva.</p></div>
+    <div class="step"><i>2</i><h4>Reserve a data</h4><p>Veja no calendário os dias livres e envie o seu pedido de agendamento.</p></div>
+    <div class="step"><i>3</i><h4>Confirmamos com você</h4><p>Entramos em contato pelo WhatsApp para fechar valores e detalhes.</p></div>
+  </div>
+</div></section>
+
+<section class="sec fire-bg" id="agendar"><div class="wrap">
+  <span class="kick">Agendamento</span>
+  <h2 class="t">Reserve a data do seu evento</h2>
+  <p class="lead">Preencha os dados abaixo. É um pedido de reserva: confirmamos com você pelo WhatsApp.</p>
+  <form id="bk" class="book" novalidate autocomplete="off">
+    <div class="panel">
+      <h3>1 · Pacote</h3>
+      <div class="pk-pick" id="pkpick"></div>
+      <h3>2 · Data do evento</h3>
+      <div class="cal-h"><button type="button" id="prev" aria-label="Mês anterior">‹</button><b id="mes"></b><button type="button" id="next" aria-label="Próximo mês">›</button></div>
+      <div class="cal" id="cal" role="grid" aria-label="Calendário"></div>
+      <div class="legend"><span><s style="background:var(--coal2);border:1px solid var(--line)"></s>Livre</span><span><s style="background:#331919"></s>Ocupado</span><span><s style="background:var(--red2)"></s>Escolhido</span></div>
+    </div>
+    <div class="panel">
+      <h3>3 · Seus dados</h3>
+      <div class="fld"><label for="nome">Nome</label><input id="nome" required maxlength="80" placeholder="Seu nome completo" autocomplete="name"></div>
+      <div class="fld"><label for="zap">WhatsApp</label><input id="zap" required inputmode="tel" maxlength="20" placeholder="(00) 90000-0000" autocomplete="tel"></div>
+      <div class="row2">
+        <div class="fld"><label for="hora">Horário de início</label><select id="hora"></select></div>
+        <div class="fld"><label for="conv">Nº de convidados</label><input id="conv" type="number" min="1" max="2000" inputmode="numeric" placeholder="Ex.: 60"></div>
+      </div>
+      <div class="fld"><label for="cid">Cidade</label><select id="cid"><option>Espera Feliz - MG</option><option>Irupi - ES</option><option>Outra cidade da região</option></select></div>
+      <div class="fld"><label for="loc">Local do evento</label><input id="loc" maxlength="140" placeholder="Endereço ou nome do local"></div>
+      <div class="fld"><label for="obs">Observações</label><textarea id="obs" maxlength="300" placeholder="Algo que a gente precisa saber? Ex.: tipo de evento, horário da refeição…"></textarea></div>
+      <input class="hp" id="site" tabindex="-1" aria-hidden="true">
+      <div class="sum" id="sum">Escolha o pacote e a data para ver o resumo.</div>
+      <div class="err" id="err" role="alert"></div>
+      <button class="btn" type="submit" id="go" style="width:100%">Enviar pedido de agendamento</button>
+    </div>
+  </form>
+  <div class="panel done" id="done" style="margin-top:22px">
+    <div class="ck"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h3>Pedido enviado!</h3>
+    <p id="donetxt"></p>
+    <a class="btn wa" id="donewa" href="#" target="_blank" rel="noopener noreferrer">Confirmar pelo WhatsApp</a>
+    <p style="margin:14px 0 0;font-size:14px"><a href="#agendar" id="again" style="text-decoration:underline">Fazer outro agendamento</a></p>
+  </div>
+</div></section>
+
+<section class="sec" id="contato"><div class="wrap">
+  <span class="kick">Fale com a gente</span>
+  <h2 class="t">Contato</h2>
+  <div class="contact">
+    <a href="https://wa.me/5528999580728?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20churrasco%20para%20o%20meu%20evento." target="_blank" rel="noopener noreferrer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 0 1-13.4 7.8L3 21l1.3-4.4A9 9 0 1 1 21 12z"/></svg><div><small>WhatsApp</small><b>(28) 99958-0728</b></div></a>
+    <a href="https://www.instagram.com/brucutubbq/" target="_blank" rel="noopener noreferrer"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><div><small>Instagram</small><b>@brucutubbq</b></div></a>
+    <a href="#agendar"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Atendemos em</small><b>Espera Feliz - MG · Irupi - ES e região</b></div></a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Brucutu BBQ · Sabor e qualidade em cada evento 🔥</div></footer>
+<div class="sticky" id="sticky"><a class="btn" href="#agendar">Agendar meu evento</a></div>
+
+<script>
+(function(){
+var C={u:"https://hkqicvssabntmaoifyau.supabase.co",k:"sb_publishable_iqgTbGd-MkhvwLTQidXimA_WH6ThyPG"},WA="5528999580728";
+var DEF=[
+ {n:"Prata",d:"Churrasco feito no local pela nossa equipe.",tag:"Essencial",items:["Equipe de churrasqueiros","Carnes assadas na hora, no seu evento","Atendimento durante o churrasco"]},
+ {n:"Ouro",d:"Churrasco e geleia de abacaxi.",tag:"Mais pedido",items:["Tudo do pacote Prata","Geleia de abacaxi para acompanhar","Mais sabor para o seu churrasco"]},
+ {n:"Diamante",d:"O serviço completo, do começo ao fim.",tag:"Completo",items:["Tudo do pacote Ouro","Serviço completo para o seu evento","Você só aproveita a festa"]}
+];
+var pk=DEF.map(function(x){return{n:x.n,d:x.d,tag:x.tag,items:x.items,price:0}});
+var $=function(i){return document.getElementById(i)};
+function H(){return{apikey:C.k,"Content-Type":"application/json"}}
+var chk='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function brl(v){return"R$ "+Number(v).toFixed(2).replace(".",",")}
+function renderPk(){
+  $("pkgrid").innerHTML=pk.map(function(p,i){var cls=["prata","ouro","diamante"][i]||"prata";
+    return'<article class="card '+cls+(i===1?' pop':'')+'">'+(i===1?'<div class="pop-tag">MAIS PEDIDO</div>':'')+'<span class="badge">'+esc(p.tag)+'</span><h3>'+esc(p.n)+'</h3><div class="sub">'+esc(p.d)+'</div><ul>'+p.items.map(function(t){return'<li>'+chk+'<span>'+esc(t)+'</span></li>'}).join("")+'</ul><div class="price">'+(p.price>0?'A partir de <b>'+brl(p.price)+'</b>':'<b>Consulte valores</b>')+'</div><a class="btn'+(i===1?'':' ghost')+'" href="#agendar" data-pk="'+i+'">Escolher '+esc(p.n)+'</a></article>'}).join("");
+  $("pkpick").innerHTML=pk.map(function(p,i){return'<label><input type="radio" name="pk" value="'+i+'"><span>'+esc(p.n)+'</span></label>'}).join("");
+  [].forEach.call(document.querySelectorAll("[data-pk]"),function(a){a.addEventListener("click",function(){var r=document.querySelector('input[name=pk][value="'+a.dataset.pk+'"]');if(r){r.checked=true;sum()}})});
+  [].forEach.call(document.querySelectorAll("input[name=pk]"),function(r){r.addEventListener("change",sum)});
+}
+renderPk();
+// pacotes do painel (preço e descrição que o dono altera)
+fetch(C.u+"/rest/v1/rpc/brc_store_public",{method:"POST",headers:H(),body:"{}"}).then(function(r){return r.ok?r.json():null}).then(function(j){
+  if(!j||!Array.isArray(j.products))return;
+  j.products.forEach(function(p){var n=String(p.name||"").trim().toLowerCase();for(var i=0;i<pk.length;i++){if(pk[i].n.toLowerCase()===n){if(p.description)pk[i].d=String(p.description).slice(0,160);var v=Number(p.price)||0;pk[i].price=v;pk[i].avail=p.available!==false}}});
+  var sel=(document.querySelector("input[name=pk]:checked")||{}).value;renderPk();if(sel!=null){var r=document.querySelector('input[name=pk][value="'+sel+'"]');if(r)r.checked=true}sum()
+}).catch(function(){});
+// horários
+var hs="";for(var h=7;h<=22;h++){["00","30"].forEach(function(m){if(h===22&&m==="30")return;var t=("0"+h).slice(-2)+":"+m;hs+='<option value="'+t+'"'+(t==="11:00"?" selected":"")+'>'+t.replace(":","h").replace("h00","h")+'</option>'})}
+$("hora").innerHTML=hs;
+// calendário
+var MES=["Janeiro","Fevereiro","Março","Abril","Maio","Junho","Julho","Agosto","Setembro","Outubro","Novembro","Dezembro"];
+var today=new Date();today.setHours(0,0,0,0);
+var MIN=new Date(today);MIN.setDate(MIN.getDate()+2);var MAXD=new Date(today);MAXD.setDate(MAXD.getDate()+365);
+var view=new Date(MIN.getFullYear(),MIN.getMonth(),1),sel=null,busy={cap:1,count:{}};
+function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
+function loadBusy(){var from=ymd(today);fetch(C.u+"/rest/v1/rpc/brc_busy",{method:"POST",headers:H(),body:JSON.stringify({p_from:from})}).then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||!j.itens)return;var c={};j.itens.forEach(function(x){c[x.d]=(c[x.d]||0)+1});busy={cap:j.cap||1,count:c};cal()}).catch(function(){})}
+function isBusy(k){return (busy.count[k]||0)>=busy.cap}
+function cal(){
+  $("mes").textContent=MES[view.getMonth()]+" "+view.getFullYear();
+  $("prev").disabled=view<=new Date(MIN.getFullYear(),MIN.getMonth(),1);
+  $("next").disabled=view>=new Date(MAXD.getFullYear(),MAXD.getMonth(),1);
+  var h="";["D","S","T","Q","Q","S","S"].forEach(function(d){h+="<small>"+d+"</small>"});
+  var first=new Date(view.getFullYear(),view.getMonth(),1).getDay(),n=new Date(view.getFullYear(),view.getMonth()+1,0).getDate();
+  for(var i=0;i<first;i++)h+="<i></i>";
+  for(var d=1;d<=n;d++){var dt=new Date(view.getFullYear(),view.getMonth(),d),k=ymd(dt),out=dt<MIN||dt>MAXD,b=!out&&isBusy(k);
+    h+='<button type="button" data-d="'+k+'"'+(out||b?" disabled":"")+' class="'+(b?"busy ":"")+(sel===k?"sel":"")+'"'+(b?' title="Data ocupada"':'')+'>'+d+'</button>'}
+  $("cal").innerHTML=h;
+  [].forEach.call($("cal").querySelectorAll("button:not(:disabled)"),function(b){b.addEventListener("click",function(){sel=b.dataset.d;cal();sum()})});
+}
+$("prev").addEventListener("click",function(){view=new Date(view.getFullYear(),view.getMonth()-1,1);cal()});
+$("next").addEventListener("click",function(){view=new Date(view.getFullYear(),view.getMonth()+1,1);cal()});
+cal();loadBusy();setInterval(loadBusy,60000);
+function fdate(k){var p=k.split("-");return p[2]+"/"+p[1]+"/"+p[0]}
+function picked(){var r=document.querySelector("input[name=pk]:checked");return r?pk[+r.value]:null}
+function sum(){var p=picked();$("sum").innerHTML=(p||sel)?("<b>Pacote:</b> "+(p?esc(p.n):"escolha um")+" · <b>Data:</b> "+(sel?fdate(sel):"escolha no calendário")+" · <b>Início:</b> "+$("hora").value.replace(":","h")):"Escolha o pacote e a data para ver o resumo."}
+$("hora").addEventListener("change",sum);
+var zap=$("zap");zap.addEventListener("input",function(){var v=zap.value.replace(/\D/g,"").slice(0,11);zap.value=v.length>6?"("+v.slice(0,2)+") "+v.slice(2,7)+"-"+v.slice(7):v.length>2?"("+v.slice(0,2)+") "+v.slice(2):v});
+document.querySelectorAll(".card .btn,.sticky .btn,header .btn").forEach(function(){});
+// envio
+var sending=false,last=null;
+$("bk").addEventListener("submit",function(e){
+  e.preventDefault();if(sending)return;$("err").textContent="";
+  if($("site").value)return;
+  var p=picked(),nome=$("nome").value.trim(),w=$("zap").value.replace(/\D/g,"");
+  if(!p){return fail("Escolha o pacote (Prata, Ouro ou Diamante).")}
+  if(!sel){return fail("Escolha a data do evento no calendário.")}
+  if(nome.length<3){return fail("Informe o seu nome.")}
+  if(w.length<10){return fail("Informe o seu WhatsApp com DDD.")}
+  var conv=parseInt($("conv").value,10)||0,hora=$("hora").value,cid=$("cid").value,loc=$("loc").value.trim(),obs=$("obs").value.trim();
+  var msg=["Quero agendar um evento com a Brucutu BBQ.","Pacote: "+p.n,"Data: "+fdate(sel)+" às "+hora.replace(":","h"),conv?"Convidados: "+conv:"","Cidade: "+cid+(loc?" · Local: "+loc:""),"Cliente: "+nome+" ("+$("zap").value+")",obs?"Obs.: "+obs:""].filter(Boolean).join("\n");
+  var row={kind:"agendamento",data:{mensagem:msg.slice(0,4000),pagina:location.href.slice(0,300),dia:sel,hora:hora,minutos:0,servicos:[p.n].concat(conv?[conv+" convidados"]:[]),nome:nome.slice(0,80),whatsapp:$("zap").value.slice(0,20),obs:obs.slice(0,300),pacote:p.n,convidados:conv,cidade:cid,local:loc.slice(0,140)}};
+  sending=true;$("go").disabled=true;$("go").textContent="Enviando…";
+  var h=H();h.Prefer="return=minimal";
+  fetch(C.u+"/rest/v1/brc_inbox",{method:"POST",headers:h,body:JSON.stringify(row)}).then(function(r){
+    if(!r.ok)return r.text().then(function(t){throw new Error(t)});
+    last={p:p,msg:msg,dia:sel};busy.count[sel]=(busy.count[sel]||0)+1;
+    $("bk").style.display="none";$("done").style.display="block";
+    $("donetxt").textContent="Recebemos o seu pedido para "+fdate(sel)+" (pacote "+p.n+"). Vamos falar com você pelo WhatsApp para confirmar a data, os valores e os detalhes.";
+    $("donewa").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Olá! Acabei de enviar um pedido de agendamento pelo site.\n\n"+msg);
+    $("done").scrollIntoView({behavior:"smooth",block:"center"});
+  }).catch(function(){fail("Não foi possível enviar agora. Tente de novo ou fale com a gente pelo WhatsApp.")}).then(function(){sending=false;$("go").disabled=false;$("go").textContent="Enviar pedido de agendamento"});
+});
+function fail(t){$("err").textContent=t;return false}
+$("again").addEventListener("click",function(){$("done").style.display="none";$("bk").style.display="";sel=null;cal();sum();loadBusy()});
+// botão fixo: aparece depois do topo e some quando o formulário está na tela
+var inForm=false,hasBox=("IntersectionObserver" in window);
+function stk(){var on=window.scrollY>520&&!inForm&&$("done").style.display!=="block";$("sticky").classList.toggle("hide",!on)}
+if(hasBox){new IntersectionObserver(function(es){es.forEach(function(e){inForm=e.isIntersecting;stk()})},{threshold:.05}).observe($("agendar"))}
+window.addEventListener("scroll",stk,{passive:true});$("sticky").classList.add("hide");
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){});
+})();
+</script>
+</body>
+</html>

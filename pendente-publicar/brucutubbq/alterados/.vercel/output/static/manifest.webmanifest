@@ -1,0 +1,31 @@
+{
+ "name": "Brucutu BBQ",
+ "short_name": "Brucutu BBQ",
+ "description": "Brucutu BBQ: churrasqueiros para o seu evento: pacotes Prata, Ouro e Diamante. Espera Feliz - MG, Irupi - ES e região. Agende pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#0c0a0a",
+ "theme_color": "#0c0a0a",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
