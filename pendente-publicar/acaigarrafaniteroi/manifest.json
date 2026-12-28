@@ -103,6 +103,16 @@
    "size": 139059
   },
   {
+   "file": ".vercel/output/static/fotos/p_nutella-amendoim-500.jpg",
+   "sha": "b5bb442ab7f17147cd4062ffbca4bc8cc9923114",
+   "size": 121114
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-morango-500.jpg",
+   "sha": "6161562f5cad0a0fa94d237696da69328f27b785",
+   "size": 107336
+  },
+  {
    "file": ".vercel/output/static/fotos/p_nutella-negresco-500.jpg",
    "sha": "6f1dbbeb42b5d70b8f6d1829cf35524c5e78a0b5",
    "size": 131486
@@ -164,8 +174,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b366931d19a23e6137e79b3463fc2d48d3ce7b32",
-   "size": 203429
+   "sha": "b971447208306dc1afdf6e5475d86176475cea1c",
+   "size": 203491
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -179,8 +189,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "ffce789a29b606e38ce9b3058416c9d471fc92af",
-   "size": 206043
+   "sha": "d07f9d272f17eb6b524399fa37b5fc573b3fe604",
+   "size": 206074
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
