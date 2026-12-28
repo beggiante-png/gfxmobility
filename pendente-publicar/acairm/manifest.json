@@ -28,62 +28,62 @@
    "size": 306828
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-G-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_acai-G-v3.jpg",
+   "sha": "81a5006eace26178c7e52d5bf89d2e41e3ff7777",
+   "size": 153129
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-M-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_acai-M-v3.jpg",
+   "sha": "cecc7d6713e949bbd7d09f737551f356adb402f8",
+   "size": 123357
   },
   {
-   "file": ".vercel/output/static/fotos/p_acai-P-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_acai-P-v3.jpg",
+   "sha": "521edc28e7193aa2b1e18923e57c981afd7d96c9",
+   "size": 106843
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-G-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_creme-G-v3.jpg",
+   "sha": "f90e1ab3018b519af7a60add37621214ea22bf0b",
+   "size": 163630
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-M-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_creme-M-v3.jpg",
+   "sha": "e9cba76bf98225c60bb95241d07511e0483aa728",
+   "size": 122929
   },
   {
-   "file": ".vercel/output/static/fotos/p_creme-P-v2.jpg",
-   "sha": "0ed946fd34506815af20d27bef3e73e0821106ad",
-   "size": 108235
+   "file": ".vercel/output/static/fotos/p_creme-P-v3.jpg",
+   "sha": "cbb9eb07177626ce87796e01ca295cd403701411",
+   "size": 98572
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-morango-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-morango-v3.jpg",
    "sha": "1667118e1c321f311f28bdb76956935e95c17b13",
    "size": 103938
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-acai-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-acai-v3.jpg",
    "sha": "5fff8e0f98e0fa306020ac16eb581e56303e3455",
    "size": 101603
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v3.jpg",
    "sha": "3c1309bdc352346f773f26bbd40b0b8f76f4a04a",
    "size": 100260
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-ninho-v3.jpg",
    "sha": "b3c618a1b5d016047ce08912a3367a09feda46f6",
    "size": 103491
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-nutella-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-nutella-v3.jpg",
    "sha": "800c5947308993277d1c60a73fff3691b5aca3b1",
    "size": 104808
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-tradicional-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-tradicional-v3.jpg",
    "sha": "19bd82b65c6abbb379d86b3826daa0323e93b429",
    "size": 96807
   },
@@ -119,7 +119,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "f80d50ab7f4e1136068c3788905cf960ad9bffb5",
+   "sha": "424a5d7da4f0c062861c826499f417d254f05ebf",
    "size": 188076
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "419bbacea613a6c57af5fe25cb5519887bb12d23",
+   "sha": "f97cb802e95db2df6755dd03c03d93f4182e6c96",
    "size": 205895
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "c6a9af5d7c49e158cfaea38aca86d6e1cdd81920",
+   "sha": "733ba2e559bd4658fd978eb5900df36e5eeb5e35",
    "size": 1042
   }
  ]

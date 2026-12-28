@@ -62,9 +62,9 @@ def _quadrado(c):
 def foto(chave,f):
     if chave in _BOT:   # folha das garrafinhas enviada pelo dono: todas no mesmo enquadramento
         c=Image.open(H+'/fontes/gt_%d.png'%list(_BOT).index(chave)).convert('RGB').crop((20,25,480,485))
-    else:   # açaí/creme no copo: foto do cardápio impresso
-        c=Image.open(H+'/fontes/cardapio.jpg').convert('RGB').crop((620,1432,1284,2027))
-    n_='p_%s-v2.jpg'%chave;save(n_,_quadrado(c).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    else:   # açaí/creme no copo: folha enviada pelo dono (P, M e G na mesma escala)
+        c=Image.open(H+'/fontes/ct_%d.png'%['acai-P','acai-M','acai-G','creme-P','creme-M','creme-G'].index(chave)).convert('RGB').crop((0,68,400,468))
+    n_='p_%s-v3.jpg'%chave;save(n_,_quadrado(c).resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -118,7 +118,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('rma-v29','rma-v30').replace('rma-v1','rma-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('rma-v29','rma-v31').replace('rma-v1','rma-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
