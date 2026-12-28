@@ -83,6 +83,11 @@
    "size": 123127
   },
   {
+   "file": ".vercel/output/static/fotos/p_morango-negresco.jpg",
+   "sha": "e2be085d8b3f0e82c801670b020dc3e27b7c178a",
+   "size": 124310
+  },
+  {
    "file": ".vercel/output/static/fotos/p_negresco-500.jpg",
    "sha": "5f7a22ecf643eab3358e86dcfbf6dabe08e8584e",
    "size": 111143
@@ -113,9 +118,19 @@
    "size": 121114
   },
   {
+   "file": ".vercel/output/static/fotos/p_nutella-amendoim.jpg",
+   "sha": "59521ed92eecb120f392735df85de347aa1fa496",
+   "size": 132352
+  },
+  {
    "file": ".vercel/output/static/fotos/p_nutella-morango-500.jpg",
    "sha": "6161562f5cad0a0fa94d237696da69328f27b785",
    "size": 107336
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-morango.jpg",
+   "sha": "20e580bb0e6e6960a2ee701da3787afc9691ab65",
+   "size": 130419
   },
   {
    "file": ".vercel/output/static/fotos/p_nutella-negresco-500.jpg",
@@ -129,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/p_nutella-ninho.jpg",
-   "sha": "4977f982acf10c2f1d7bbe3a1f909978e190f87b",
-   "size": 119733
+   "sha": "a4b236902f71d9d884e019738804390c6cf7571f",
+   "size": 126759
   },
   {
    "file": ".vercel/output/static/fotos/p_ovomaltine-500.jpg",
@@ -179,8 +194,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b7bec22125ae2670e4c80604c8419f8276c5ec22",
-   "size": 203517
+   "sha": "ae2aa9381b7d53cea9ba3d30b842174b145667a9",
+   "size": 203587
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -194,8 +209,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "56b3de6ba3858f3563cd1a6c07581ab61a57ded2",
-   "size": 206087
+   "sha": "ab148d31ab6771b805fb50d0daa73d3d7e102e78",
+   "size": 206122
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
