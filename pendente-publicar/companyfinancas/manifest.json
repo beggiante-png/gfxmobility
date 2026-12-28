@@ -18,6 +18,11 @@
    "size": 5309
   },
   {
+   "file": "img/l/acaiaura.jpg",
+   "sha": "d1fe75b6dcb894d6514afd41ea98dae9517177f3",
+   "size": 5651
+  },
+  {
    "file": "img/l/acaiblack.jpg",
    "sha": "96e40ea0160e5e7c9a16dbe44e7a73e8b2d53b16",
    "size": 6305
@@ -28,9 +33,24 @@
    "size": 6564
   },
   {
+   "file": "img/l/acaiboradeacai.jpg",
+   "sha": "c69cf27ff2d48554cdead6575c1d1d543904fe20",
+   "size": 5975
+  },
+  {
+   "file": "img/l/acaicore.jpg",
+   "sha": "fe3db736694ae87ad253e09b78549b9f96b9ae93",
+   "size": 5995
+  },
+  {
    "file": "img/l/acaidajos.jpg",
    "sha": "c4e9bb202c3a5923cc6355e6affd37cb06a846fc",
    "size": 7094
+  },
+  {
+   "file": "img/l/acaidalo.jpg",
+   "sha": "b51f04710f5345f752ca403e2c71b0fa7521d743",
+   "size": 6605
   },
   {
    "file": "img/l/acaidamik.jpg",
@@ -43,9 +63,29 @@
    "size": 6235
   },
   {
+   "file": "img/l/acaidelas.jpg",
+   "sha": "3ee10b0a6a46994026efb9cb271dc3278a3d0359",
+   "size": 6705
+  },
+  {
+   "file": "img/l/acaidocarvalho.jpg",
+   "sha": "97347d4cb56b45705ee9282cea9ed968ea7adf0d",
+   "size": 7105
+  },
+  {
+   "file": "img/l/acaidodan.jpg",
+   "sha": "d490fa45611fb1f3f22e96f53e29654bff3eb6ea",
+   "size": 7413
+  },
+  {
    "file": "img/l/acaidoetonnovo.jpg",
    "sha": "ac3abb2be6307fe442c5e3eddb41bb195176a62b",
    "size": 6172
+  },
+  {
+   "file": "img/l/acaidog.jpg",
+   "sha": "689c36f41fc8a1cbfb27dc335d3d44479e2b0e66",
+   "size": 7036
   },
   {
    "file": "img/l/acaidomike.jpg",
@@ -68,6 +108,11 @@
    "size": 7035
   },
   {
+   "file": "img/l/acaidovale.jpg",
+   "sha": "f5845bd29b0fa298463d60b066b2a90c28487dcd",
+   "size": 6535
+  },
+  {
    "file": "img/l/acaidozezim.jpg",
    "sha": "a6024056615af5ea2339b3630af6940381fb844b",
    "size": 5507
@@ -88,9 +133,19 @@
    "size": 5256
   },
   {
+   "file": "img/l/acaiesther.jpg",
+   "sha": "a8671ba2a0c5953bb71aea555d176027048f72ec",
+   "size": 3406
+  },
+  {
    "file": "img/l/acaifavorito.jpg",
    "sha": "75b0e0538030ba41900da5fd3be0115832de01a7",
    "size": 6956
+  },
+  {
+   "file": "img/l/acaiflow.jpg",
+   "sha": "d4620198392003d476b29c72202407a6e2d850a3",
+   "size": 5062
   },
   {
    "file": "img/l/acaifrost.jpg",
@@ -108,9 +163,59 @@
    "size": 6148
   },
   {
+   "file": "img/l/acaigarrafagourmet.jpg",
+   "sha": "ebdb866f5e535ef75e51b15647c536f945c524f8",
+   "size": 6772
+  },
+  {
+   "file": "img/l/acaigarrafaniteroi.jpg",
+   "sha": "cd92eb24e3a0fe3e1fca79d96a32706eb54f21e1",
+   "size": 6553
+  },
+  {
    "file": "img/l/acaigarrafapvh.jpg",
    "sha": "87cebf621631d66e346d4ef3af5169b39d8e8c3c",
    "size": 4696
+  },
+  {
+   "file": "img/l/acaigarrafarj.jpg",
+   "sha": "d809c173b142bc355d60f9ca8df1a7c6121b06ea",
+   "size": 6410
+  },
+  {
+   "file": "img/l/acaigarrafascp.jpg",
+   "sha": "3cd611caacdb01b5cf63e027c5048240a2e11df0",
+   "size": 4768
+  },
+  {
+   "file": "img/l/acaigarrafinha.jpg",
+   "sha": "08ad84aee47fd700baf0faecc9a6b1622784869e",
+   "size": 6627
+  },
+  {
+   "file": "img/l/acaigarrafinhafg.jpg",
+   "sha": "71ce5d763b6e8eaf8cc68f5b8b0bb0b16dc3f017",
+   "size": 5423
+  },
+  {
+   "file": "img/l/acaigarrafinhapb.jpg",
+   "sha": "514ea3f9a8207bfdf1d04c00928d9f3f58fd4dc1",
+   "size": 6517
+  },
+  {
+   "file": "img/l/acaigarrafinhasp.jpg",
+   "sha": "2f2efe3803e3c13cb7443f686bb85928eb5871b6",
+   "size": 5482
+  },
+  {
+   "file": "img/l/acaigvgourmet.jpg",
+   "sha": "19c1d42c9e5c3fde75ea0bcb7c934621cc8a0c35",
+   "size": 5326
+  },
+  {
+   "file": "img/l/acaihm.jpg",
+   "sha": "7666f392d8cd60d95afe0d3b0c1ee3aa2f9e80ef",
+   "size": 6394
   },
   {
    "file": "img/l/acaiimperio.jpg",
@@ -126,6 +231,11 @@
    "file": "img/l/acainogole.jpg",
    "sha": "4c9ba6cfff6d465e6fc15b4b17d69d2447a02c28",
    "size": 6344
+  },
+  {
+   "file": "img/l/acaipedeumacai.jpg",
+   "sha": "59ac6cdb61ac2b483b6def09f361307ac3208992",
+   "size": 6990
   },
   {
    "file": "img/l/acaipurosabor.jpg",
@@ -158,6 +268,11 @@
    "size": 5546
   },
   {
+   "file": "img/l/brisagelada.jpg",
+   "sha": "9169c6172960b36f77853ce0467a7d67a88898ff",
+   "size": 7349
+  },
+  {
    "file": "img/l/cardapiorecantodolanche.jpg",
    "sha": "2708bba7660870b99523da1660cc58d91ea6efa9",
    "size": 5947
@@ -183,9 +298,24 @@
    "size": 5429
   },
   {
+   "file": "img/l/gourmetdadrica.jpg",
+   "sha": "e06edf1a63bdaf9915dca54a5a372400c70c78e1",
+   "size": 6240
+  },
+  {
    "file": "img/l/impactusfitness.jpg",
    "sha": "4507c3b15432b671654c2a0e6551d8051b96d2cb",
    "size": 4441
+  },
+  {
+   "file": "img/l/jequiacai.jpg",
+   "sha": "56074541eba39a313487c86a45ed74d22776d715",
+   "size": 5844
+  },
+  {
+   "file": "img/l/jujuka.jpg",
+   "sha": "c7c2ae176b57becb962ba4257698c16d321ee59f",
+   "size": 5967
   },
   {
    "file": "img/l/kennygbarber.jpg",
@@ -211,6 +341,11 @@
    "file": "img/l/madrepizzaria.jpg",
    "sha": "cd5ff05ffb7930cbe24c1eae87f031dd0bef753b",
    "size": 5245
+  },
+  {
+   "file": "img/l/meuacainagarrafa.jpg",
+   "sha": "0e798819d76fb056ab1354d24b2f78e9823d4cce",
+   "size": 6747
   },
   {
    "file": "img/l/oticaesperafeliz.jpg",
@@ -243,6 +378,11 @@
    "size": 4819
   },
   {
+   "file": "img/l/shakedoneni.jpg",
+   "sha": "116e4b53c3c08fb1b413fef79573a1c312b8c54b",
+   "size": 3748
+  },
+  {
    "file": "img/l/sheikdapraia.jpg",
    "sha": "ae158849b3a88eab54aa27b077b5e75e4a769ad4",
    "size": 6566
@@ -253,9 +393,19 @@
    "size": 5990
   },
   {
+   "file": "img/l/vittaacai.jpg",
+   "sha": "1d539dd523ef662aa634f833237e7d3e1e90065d",
+   "size": 6267
+  },
+  {
+   "file": "img/l/vmbrownies.jpg",
+   "sha": "9be5ffcec949f51a25433526ae8a617f214fd7de",
+   "size": 4863
+  },
+  {
    "file": "index.html",
-   "sha": "69cc9152d2d636ee6e81a12b2fd66be5bcecd102",
-   "size": 37719
+   "sha": "ab4eb5389e7355d3b482c94bc06387ea524997e8",
+   "size": 40107
   },
   {
    "file": "manifest.webmanifest",

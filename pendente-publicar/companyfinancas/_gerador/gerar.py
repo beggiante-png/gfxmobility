@@ -40,9 +40,23 @@ open(OUT+'index.html','w',encoding='utf8').write(t)
 # SQL dos contatos (Administration)
 CONH={'sheikdapraia':('47 99741-8463','sheik.dapraia'),'demanda':('75 99230-0098','de.manda26'),'acaidotubarao':('69 99390-6216','acaidotubarao01'),'dualdrone':('','dualdrones')}
 def q(x):return "'"+str(x).replace("'","''")+"'"
+# WhatsApp e Instagram de cada site, lidos do próprio site (painel.html e index.html), para os que não estão em CONH
+def _contato(d):
+    w=i=''
+    a=R+d+'/alterados/.vercel/output/static/'
+    try:
+        t=open(a+'painel.html',encoding='utf8',errors='ignore').read();m=re.search(r'id="mvp-store">\{.*?"wa": ?"(\d{12,13})"',t,re.S)
+        if m:
+            n=m.group(1);n=n[2:] if n.startswith('55') else n;w=(n[:2]+' '+n[2:7]+'-'+n[7:]) if len(n)==11 else (n[:2]+' '+n[2:6]+'-'+n[6:])
+    except Exception:pass
+    try:
+        t=open(a+'index.html',encoding='utf8',errors='ignore').read(200000);m=re.search(r'instagram\.com/([A-Za-z0-9_.]+)',t)
+        if m and m.group(1).lower() not in ('p','explore','accounts'):i=m.group(1)
+    except Exception:pass
+    return w,i
 rows=[]
 for s in sites:
-    w,i=CONH.get(s['k'],('',''));rows.append("(%s,%s,%s,%s)"%(q(s['k']),q(s['n']),q(w) if w else 'null',q(i) if i else 'null'))
+    w,i=CONH.get(s['k']) or _contato(s['k']);rows.append("(%s,%s,%s,%s)"%(q(s['k']),q(s['n']),q(w) if w else 'null',q(i) if i else 'null'))
 open(R+'companyfinancas/banco_contatos.sql','w',encoding='utf8').write('''-- Company Transformation · Finanças: aba Administration (contatos dos clientes). Só o dono acessa.
 create table if not exists public.ctf_contatos (
   id bigserial primary key,
@@ -59,7 +73,7 @@ create policy ctf_all on public.ctf_contatos for all to authenticated using (pub
 revoke all on public.ctf_contatos from anon;
 insert into public.ctf_contatos (site,nome,wa,ig) values
 '''+',\n'.join(rows)+'''
-on conflict (site) do nothing;
+on conflict (site) do update set wa=coalesce(public.ctf_contatos.wa,excluded.wa), ig=coalesce(public.ctf_contatos.ig,excluded.ig);
 ''')
 # ícone
 def icon(s):
