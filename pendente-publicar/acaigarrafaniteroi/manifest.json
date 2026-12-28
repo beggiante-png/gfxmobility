@@ -58,6 +58,11 @@
    "size": 83552
   },
   {
+   "file": ".vercel/output/static/fotos/p_negresco-500.jpg",
+   "sha": "84bd5cfdf536b96b931f68986694606c7f0492a6",
+   "size": 120124
+  },
+  {
    "file": ".vercel/output/static/fotos/p_negresco.jpg",
    "sha": "4cf466205bd4e2d3bf527bf2fc89406707fc4d13",
    "size": 153271
@@ -73,9 +78,19 @@
    "size": 131161
   },
   {
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500.jpg",
+   "sha": "64613e4b598743f1d88144a408104ad9a51d96db",
+   "size": 130318
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ovomaltine.jpg",
    "sha": "9af27d8281d56ed18d01d772d4624054950eccb3",
    "size": 138565
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-500.jpg",
+   "sha": "1ff9a47e53aa3e1e2e427c38572e424c6989f6a1",
+   "size": 133139
   },
   {
    "file": ".vercel/output/static/fotos/p_tradicional.jpg",
@@ -109,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "a6b56d0e498a10b8d6591a406936884d23d778ca",
-   "size": 185296
+   "sha": "3d30220ffa8a855bf2b719e107bd0e9c261a0e5e",
+   "size": 203313
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -124,8 +139,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "bd41dcfaf4e1cffed4d02f4d383bfe28b96d7afa",
-   "size": 201195
+   "sha": "a8885e7336ef7db3a54f70fb9256378c6de5d969",
+   "size": 205985
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",

@@ -41,16 +41,18 @@ SABS=[('tradicional','Tradicional','Leite Ninho e leite condensado.',C1),('ovoma
  ('morango-negresco','Creme de Morango + Negresco','Creme de morango, Negresco, '+B_+'.',C2),('nutella-ninho','Nutella + Creme de Ninho','Creme de Nutella, creme de Ninho, '+B_+'.',C2),
  ('nutella-morango','Nutella + Creme de Morango','Creme de morango, Nutella, '+B_+'.',C2),('nutella-amendoim','Nutella + Creme de Amendoim','Creme de amendoim, Nutella, '+B_+'.',C2),
  ('ninho-morango','Creme de Ninho + Creme de Morango','Creme de Ninho, creme de morango, '+B_+'.',C2)]
-OPT=[{'id':'tam','name':'Tamanho','min':1,'max':1,'choices':[{'id':'t300','name':'300 ml','price':0},{'id':'t500','name':'500 ml (+ R$ 5,00)','price':5}]}]
-PROD=[dict(k=k,n=n,p=15.0,c=c,d='Açaí na garrafa. Ingredientes: '+d[0].lower()+d[1:] if d[0]=='C' else 'Açaí na garrafa. Ingredientes: '+d,o=OPT,av=True) for k,n,d,c in SABS]
+def _desc(d):return 'Açaí na garrafa. Ingredientes: '+(d[0].lower()+d[1:] if d[0]=='C' else d)
+C3='Garrafa 300 ml · R$ 15,00';C5='Garrafa 500 ml · R$ 20,00'
+PROD=[dict(k=k,n=n+' · 300 ml',p=15.0,c=C3,d=_desc(d),o=[],av=True) for k,n,d,c in SABS]+[dict(k=k+'-500',n=n+' · 500 ml',p=20.0,c=C5,d=_desc(d),o=[],av=True) for k,n,d,c in SABS]
 # fotos do dono (4:5, 1408x1760) das garrafas de 300 ml: (topo, base, esquerda, direita) da garrafa
-BOX={'tradicional':(365,1560,465,940),'ovomaltine':(270,1530,490,930),'negresco':(395,1450,450,960),'creme-ninho':(490,1745,340,795),'creme-nutella':(335,1500,390,905),'creme-morango':(335,1515,400,905),'creme-amendoim':(517,1775,321,827),'nutella-negresco':(395,1560,465,945),'ninho-negresco':(310,1560,440,960)}
+BOX={'tradicional-500':(105,1655,325,915),'ovomaltine-500':(165,1790,375,935),'negresco-500':(175,1730,360,930),'tradicional':(365,1560,465,940),'ovomaltine':(270,1530,490,930),'negresco':(395,1450,450,960),'creme-ninho':(490,1745,340,795),'creme-nutella':(335,1500,390,905),'creme-morango':(335,1515,400,905),'creme-amendoim':(517,1775,321,827),'nutella-negresco':(395,1560,465,945),'ninho-negresco':(310,1560,440,960)}
 def _pp(k,n):
     i=k%(2*n);return i if i<n else 2*n-1-i
 def foto(chave,f):
     import os
     import numpy as np
-    src=H+'/fontes/foto_%s.jpg'%chave
+    src=H+'/fontes/foto_%s.jpg'%chave.replace('-500','_500')
+    if chave.endswith('-500') and not os.path.exists(src):src=H+'/fontes/foto_%s.jpg'%chave[:-4];chave=chave[:-4]
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     im=Image.open(src).convert('RGB');W_,H_=im.size;t,b,l,r=BOX[chave];S=min(int((b-t)/0.88),H_);cy=(t+b)//2
     top=max(0,min(H_-S,cy-S//2));a=np.array(im)[top:top+S];pad=(S-W_)//2
