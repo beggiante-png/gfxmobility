@@ -31,8 +31,8 @@ def _topo():
     W_=1800;arr=np.array(nv);px=(W_-w)//2;pad=np.pad(arr,((0,0),(px,W_-w-px),(0,0)),mode='edge');bl=np.array(Image.fromarray(pad).filter(_IF.GaussianBlur(40))).astype(float)
     wt=np.zeros(W_);wt[:px]=1;wt[px+w:]=1
     for i in range(60):wt[px+i]=max(wt[px+i],1-i/60);wt[px+w-1-i]=max(wt[px+w-1-i],1-i/60)
-    o=Image.fromarray((pad*(1-wt[None,:,None])+bl*wt[None,:,None]).astype(np.uint8));o.save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
-_topo()
+    o=Image.fromarray((pad*(1-wt[None,:,None])+bl*wt[None,:,None]).astype(np.uint8));o.save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,1013),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio do RM Açaí (cardápio impresso + arte das novidades)
@@ -83,7 +83,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí no copo, cremes e a novidade: açaí na garrafa. Monte o seu e peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sabor e praticidade para você!</h2>'),
       ('<span>Loja delivery</span>','<span>Paulista - PE</span>'),('Loja delivery','Paulista - PE'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 açaí grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O RM Açaí serve açaí no copo, cremes de Ninho com Nutella e de Cupuaçu e, agora, açaí na garrafa. Você escolhe as frutas, a cobertura e os acompanhamentos. Atendemos de terça a domingo, das 12h às 22h, na Rua Beco da Galega, 1046, Aurora, Paulista - PE. Aceitamos cartões e Pix. Peça o seu!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
@@ -118,7 +118,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('rma-v29','rma-v31').replace('rma-v1','rma-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('rma-v29','rma-v32').replace('rma-v1','rma-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
