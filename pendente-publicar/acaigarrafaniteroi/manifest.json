@@ -88,6 +88,11 @@
    "size": 153271
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-negresco-500.jpg",
+   "sha": "a9ede8e8ae89bf4ff0a406cf380d4f13e73e4b7d",
+   "size": 116910
+  },
+  {
    "file": ".vercel/output/static/fotos/p_ninho-negresco.jpg",
    "sha": "57bdef2a8ece3fc01d22763f685e9e3da90e1e3d",
    "size": 139059
@@ -149,8 +154,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4a817a1a197f0a5279094f2304b8c1fe6a916c56",
-   "size": 203353
+   "sha": "2300c8456fb414d77126649e46baef42526027f7",
+   "size": 203361
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -164,8 +169,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "4b819e17f4e14209d407b6c50065f3575d4a68e7",
-   "size": 206005
+   "sha": "32f6d911b527920b1904f31df091a81b5b41ac53",
+   "size": 206009
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
