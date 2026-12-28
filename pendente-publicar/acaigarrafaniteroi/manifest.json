@@ -33,6 +33,11 @@
    "size": 396775
   },
   {
+   "file": ".vercel/output/static/fotos/p_creme-amendoim-500.jpg",
+   "sha": "f1414c98a64e3d5128ebb518b5d49bdcd562cc50",
+   "size": 117738
+  },
+  {
    "file": ".vercel/output/static/fotos/p_creme-amendoim.jpg",
    "sha": "0c531ad102817152d0721604af03d91c3c6976a0",
    "size": 120281
@@ -88,6 +93,11 @@
    "size": 139059
   },
   {
+   "file": ".vercel/output/static/fotos/p_nutella-negresco-500.jpg",
+   "sha": "6f1dbbeb42b5d70b8f6d1829cf35524c5e78a0b5",
+   "size": 131486
+  },
+  {
    "file": ".vercel/output/static/fotos/p_nutella-negresco.jpg",
    "sha": "7c08e274a2254a03747b4a4cec377778407d5fe8",
    "size": 131161
@@ -139,8 +149,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0862d5474affb587efc0b20546296499ede4a335",
-   "size": 203337
+   "sha": "4a817a1a197f0a5279094f2304b8c1fe6a916c56",
+   "size": 203353
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -154,8 +164,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "ab78d3ac3f22ea38e4fdd965f6a41be88bdc098a",
-   "size": 205997
+   "sha": "4b819e17f4e14209d407b6c50065f3575d4a68e7",
+   "size": 206005
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
