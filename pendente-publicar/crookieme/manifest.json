@@ -1,0 +1,141 @@
+{
+ "name": "crookieme",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "25f51f587c5dc1907748f71727d8b6af4304bfd8",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "25f51f587c5dc1907748f71727d8b6af4304bfd8",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "212ba84d44e2b36f00d46dca87c8eb9e8e76451c",
+   "size": 79850
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "d4426814e176c25dea124cf9019a9bfced9e1449",
+   "size": 67595
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "3d831b437a1ee64aa54f1bd65f589efd95da14a6",
+   "size": 202681
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_alpino-black-v1.jpg",
+   "sha": "ad673b93f46d63742cd0321c9fb5cca25cdd95b6",
+   "size": 48519
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_classico-v1.jpg",
+   "sha": "42161765b8e43d194babd4cf55fea019c0c882f5",
+   "size": 43790
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_kinder-bueno-v1.jpg",
+   "sha": "593b81aa3944a702c95049eadaf8db7f258421b4",
+   "size": 48821
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_kit-kat-v1.jpg",
+   "sha": "e7010a854188f3c115374aa938199c8caa175ce7",
+   "size": 50697
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "378f08cd33aa2940e4a8e13c681fbde970d88c0b",
+   "size": 41696
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-v1.jpg",
+   "sha": "1668112805b651978d12cb676f2c294759607419",
+   "size": 48871
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_oreo-crush-v1.jpg",
+   "sha": "ef81ed811e77f406a6fe725d20dee9f08b387411",
+   "size": 50754
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ouro-branco-v1.jpg",
+   "sha": "c06a00d77de785fa7b41c7fd874ce87f6d620c60",
+   "size": 48680
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pistache-v1.jpg",
+   "sha": "ebe43ca59bb09523e1308b17124b281e24eb2a3a",
+   "size": 51447
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_red-velvet-v1.jpg",
+   "sha": "09953b6da53e970ca73cd9ade1321814e27de85c",
+   "size": 50532
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "b147dea7d56f3aff74724991343c8cfeff7fdd8d",
+   "size": 58783
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "7e6eee06b54bd57e076d5b03eaf9c3e8b8351a66",
+   "size": 133239
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "f0645dc4955c6d7c6460e338dce4469dd408cd21",
+   "size": 32710
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "5e16768fd183eca80e4d5bbe051bf875334d2703",
+   "size": 154544
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "709de5f3fa5c15c231d7bdcb2a69f3c66ea3a795",
+   "size": 98065
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "a3dd49eb408beb82ec9f0faff18407c8995f4b83",
+   "size": 175705
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "6e9f3fad0724969d4f55e464207104b12b47dcc1",
+   "size": 756
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "757ee3980b416a785aec85499ff7566d56b21847",
+   "size": 1197
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "7fb8ec41b3c8b5244f3686300fed733151512c5e",
+   "size": 196151
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "677344d3f31eb83e7e7e45b7a44d132039bf1cf6",
+   "size": 724
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "c086cbb2e6a02503d0fc69d2d25d5310d3f049de",
+   "size": 1041
+  }
+ ]
+}

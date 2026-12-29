@@ -1,0 +1,31 @@
+{
+ "name": "Crookie Me",
+ "short_name": "Crookie Me",
+ "description": "Crookie Me: cookies artesanais assados na hora: Nutella, Oreo Crush, Ouro Branco, Kit Kat, Kinder Bueno, Alpino Black e Pistache. Henrique Jorge, Fortaleza - CE. Quarta a domingo, a partir das 15h. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#2b0d17",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
