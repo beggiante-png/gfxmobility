@@ -38,9 +38,29 @@
    "size": 108875
   },
   {
+   "file": ".vercel/output/static/fotos/p_maracuja-v1.jpg",
+   "sha": "ed2a2b522962269f0e4b15bb7101988485636540",
+   "size": 202908
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-v1.jpg",
+   "sha": "42ad336b765a9669189a10521f713aa0e97b326e",
+   "size": 213069
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-condensado-v1.jpg",
+   "sha": "2359984dfbf2792d5de2194998c47fbd3024dfce",
+   "size": 209988
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "41c013c63b3d98b6e99637a9045a233f899e7eb1",
    "size": 156807
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "e1e325b23eb4eb88f621d356e20ca542f93b8e1d",
+   "size": 354628
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -59,8 +79,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "1049ea893407c202235d48d8fbe30220c1fba7e1",
-   "size": 169696
+   "sha": "7e37b36b7c98c0534a7a287ed4933cf26e15c73f",
+   "size": 170048
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -74,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "64f45cc4048a21009075d74a38572adf8e5795f2",
-   "size": 194102
+   "sha": "6aa3c0c167e03649d05768239f2ca79a0e682155",
+   "size": 194130
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
