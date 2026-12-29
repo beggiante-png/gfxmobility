@@ -294,8 +294,13 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "cd4e08641d34a20c524f0e8a0c0fbda9ac152165",
+   "sha": "2fac734810f90148a9cfc69d18035a3bdb771940",
    "size": 1042
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_promo_cz159-v1.jpg",
+   "sha": "5400be4cc2b232169cba35cc97894ca14ca52f5c",
+   "size": 211915
   }
  ]
 }
