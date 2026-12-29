@@ -1,0 +1,101 @@
+{
+ "name": "berninis",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "ad3c0958e0a2ebd061cde0bfd52521e2a7329990",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "ad3c0958e0a2ebd061cde0bfd52521e2a7329990",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "9e6fc441124afee62431d78afa2dc27d12e596e2",
+   "size": 79846
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "6e95fdcfb6445a289fc7edd00efa8b38460271a8",
+   "size": 67742
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "e6a30eb049307252aa3fb145f52ebe927cf4f03e",
+   "size": 230586
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_leite-condensado-v1.jpg",
+   "sha": "b56fa10434d5f1dca81a05320a536ad6e25eb4c8",
+   "size": 131703
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "bc53678bee4f3db2ac7caf4179ca83f4473345b0",
+   "size": 41427
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja-v1.jpg",
+   "sha": "d34db013498e3bfca428bb3c00ee5ba412c72103",
+   "size": 136853
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "0805b1f1fc065858f395d1925f05ea5f957a373d",
+   "size": 62138
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "2b0c7ac2fdb94c4cd2d1a5d078d99a3a01f678f4",
+   "size": 36204
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "d8f54f30e8546b2cb8538d040f6ce953cce4da14",
+   "size": 177624
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "457ff4dc74181f9b07c1a25a3eccc88dec1dedf7",
+   "size": 115685
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "8232cf38b218d74ac1e428205d8d110f0bb447c4",
+   "size": 167197
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "8a576005c7d08f2dfa6f8c38b09a568903fb9fa8",
+   "size": 667
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "8c71faf51bed398d5fc1422cc4902796898fd66a",
+   "size": 1198
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "c93c88bb7d850557b5eeda20f2f33f705bc1cca9",
+   "size": 193282
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "9547b9e296ac7f4fc594ca000ae2741aaf584a8a",
+   "size": 727
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "509173d1bbbf3e4936e4346beffc2d5bcae62f75",
+   "size": 1041
+  }
+ ]
+}
