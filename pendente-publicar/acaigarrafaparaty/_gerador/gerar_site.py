@@ -59,7 +59,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((720,1280),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -114,7 +114,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('apt-v29','apt-v4').replace('apt-v29','apt-v3').replace('apt-v29','apt-v3').replace('apt-v1','apt-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('apt-v29','apt-v5').replace('apt-v29','apt-v3').replace('apt-v29','apt-v3').replace('apt-v1','apt-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
