@@ -33,9 +33,29 @@
    "size": 335803
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-v1.jpg",
-   "sha": "fc847db2e35574b0f8bf9173d109c9c1a22c58f2",
-   "size": 97874
+   "file": ".vercel/output/static/fotos/p_g-leite-condensado-v2.jpg",
+   "sha": "73345a7139fdd8d446afcbe1d376997aeddfa2b9",
+   "size": 148309
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-limao-v2.jpg",
+   "sha": "c5f1ec740d9aa80974c98fd9cbfc3ebf046b6b36",
+   "size": 156521
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-maracuja-v2.jpg",
+   "sha": "b564732c130e00159768e7e9263989503c0adbb2",
+   "size": 155843
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-morango-v2.jpg",
+   "sha": "fb346b64f22648cdad27de28b7196b70692b9ac0",
+   "size": 152723
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-ninho-v2.jpg",
+   "sha": "30ceec945dfcd24d0f3ade0a2d7488b1fa1ebd79",
+   "size": 149569
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -46,6 +66,11 @@
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "bbbfe195004853dba7340e21f0708be4b63cc260",
    "size": 98925
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "cdc82c668bfb9df4919ea2534b60dcc2e61be40e",
+   "size": 282173
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -64,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "6007050a497e906acb32952d8cc0f66daa27e31b",
-   "size": 177709
+   "sha": "3378880e507a0f5425a437b51bf2911f759d8cd8",
+   "size": 178008
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "f8a81f1547f897b7998cb7cc0649c83e21977467",
-   "size": 199192
+   "sha": "dfc8920395a4d78f5d1e4d475e56c127a3b46fb5",
+   "size": 199237
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -89,7 +114,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "6c66ba3b6711d8d9b19eac3ce34c18c0c26e40b6",
+   "sha": "27e750ba3729ed0037f6f3d4b658b596543add36",
    "size": 1041
   }
  ]
