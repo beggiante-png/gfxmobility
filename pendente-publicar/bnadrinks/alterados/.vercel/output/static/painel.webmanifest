@@ -1,0 +1,32 @@
+{
+  "name": "Painel BNA Drinks",
+  "short_name": "Painel BNA Drinks",
+  "description": "Pedidos, cardápio e avisos de novos pedidos do BNA Drinks.",
+  "lang": "pt-BR",
+  "start_url": "/painel.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f1e3",
+  "theme_color": "#5a4108",
+  "icons": [
+    {
+      "src": "/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
