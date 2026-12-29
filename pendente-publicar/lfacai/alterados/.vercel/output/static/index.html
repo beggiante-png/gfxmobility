@@ -137,7 +137,7 @@ var s=d.createElement("style");s.textContent=".lf-eta{display:block;font-size:12
 (function(){var U="https://hkqicvssabntmaoifyau.supabase.co",K="sb_publishable_iqgTbGd-MkhvwLTQidXimA_WH6ThyPG",PR=null;
 function slug(c){return"cat-"+String(c||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
 function chips(){return document.querySelector(".bt-chips")}
-function fix(){if(!PR)return;var box=chips();
+function fix(){document.querySelectorAll('.bt-grid .rv:not(.in)').forEach(function(c){c.classList.add('in')});if(!PR)return;var box=chips();
 PR.forEach(function(p){var id=String(p.id),sl=slug(p.category);if(!p.category)return;
 var cards=document.querySelectorAll('article[data-item] [data-add="'+id+'"]');
 cards.forEach(function(b){var card=b.closest("article[data-item]");if(card&&card.dataset.cat!==sl)card.dataset.cat=sl});
