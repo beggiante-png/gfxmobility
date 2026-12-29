@@ -50,15 +50,19 @@ _topo()
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio da BNA Drinks (arte do dono): garrafa de 500 ml, R$ 25,00 cada
 CG='Açaí na garrafa · 500 ml'
-SAB=[('ninho-nutella','Ninho com Nutella','Açaí na garrafa de 500 ml com creme de Ninho e Nutella.'),('morango-nutella','Morango com Nutella','Açaí na garrafa de 500 ml com creme de morango e Nutella.'),('maracuja-nutella','Maracujá com Nutella','Açaí na garrafa de 500 ml com creme de maracujá e Nutella.'),('napolitano','Napolitano','Açaí na garrafa de 500 ml com maracujá, morango e Nutella.')]
+SAB=[('ninho-nutella','Ninho com Nutella','Açaí na garrafa de 500 ml com creme de Ninho e Nutella.'),('morango-nutella','Morango com Nutella','Açaí na garrafa de 500 ml com creme de morango e Nutella.'),('maracuja-nutella','Maracujá com Nutella','Açaí na garrafa de 500 ml com creme de maracujá e Nutella.'),('napolitano','Napolitano','Açaí na garrafa de 500 ml com maracujá, morango e Nutella.'),('ninho-morango','Ninho com Morango','Açaí na garrafa de 500 ml com creme de Ninho e morango.')]
 PROD=[dict(k=k,n=n+' · 500 ml',p=25.0,c=CG,d=d,o=[],av=True) for k,n,d in SAB]
-_TH={'ninho-nutella':(695,862),'morango-nutella':(875,1040),'maracuja-nutella':(1055,1220),'napolitano':(1235,1400)}
 def foto(chave,f):
+    # fotos aprovadas pelo dono (folha de 500 ml): quadro vertical completado nas laterais com o próprio fundo, para o card quadrado
     import numpy as np
     from PIL import ImageFilter as _IF
-    y0,y1=_TH[chave];c=Image.open(H+'/fontes/cardapio.jpg').convert('RGB').crop((70,y0,152,y1-4));w,h=c.size
-    c=c.resize((w*4,h*4),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=80,threshold=2));w,h=c.size;T=int(h*1.06)
-    bg=Image.new('RGB',(T,T),(1,1,1));bg.paste(c,((T-w)//2,(T-h)//2));n_='p_%s-v1.jpg'%chave;save(n_,bg.resize((900,900),Image.LANCZOS),90);return 'fotos/'+n_
+    c=Image.open(H+'/fontes/gb_%d.png'%['ninho-nutella','morango-nutella','maracuja-nutella','napolitano','ninho-morango'].index(chave)).convert('RGB')
+    w,h=c.size;T=h;arr=np.array(c);px=(T-w)//2
+    pad=np.pad(arr,((0,0),(px,T-w-px),(0,0)),mode='edge');bl=np.array(Image.fromarray(pad).filter(_IF.GaussianBlur(30))).astype(float)
+    wt=np.zeros(T);wt[:px]=1;wt[px+w:]=1
+    for i in range(50):wt[px+i]=max(wt[px+i],1-i/50);wt[px+w-1-i]=max(wt[px+w-1-i],1-i/50)
+    out=Image.fromarray((pad*(1-wt[None,:,None])+bl*wt[None,:,None]).astype(np.uint8)).resize((900,900),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=50,threshold=2))
+    n_='p_%s-v2.jpg'%chave;save(n_,out,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -66,7 +70,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafa de 500 ml em 4 sabores com Nutella, por R$ 25,00. Entrega grátis em Medianeira - PR. Peça pelo site.'
+DESC='açaí na garrafa de 500 ml em 5 sabores, por R$ 25,00. Entrega grátis em Medianeira - PR. Peça pelo site.'
 HORA='Consulte pelo WhatsApp'
 def tema(s):
     for a,b_ in [('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#a67c12;--secondary:#f2c94c;--bg:#0c0a08;--text:#f6ecd2;--surface:#181410;'),('--on-secondary:#ffffff','--on-secondary:#1a1206'),
@@ -82,12 +86,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Entrega grátis · Medianeira - PR'),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Açaí na garrafa com sabor de verdade'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 500 ml em 4 sabores com Nutella. Entrega grátis. Peça pelo site.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 500 ml em 5 sabores. Entrega grátis. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Açaí na garrafa com sabor de verdade</h2>'),
       ('<span>Loja delivery</span>','<span>Medianeira - PR · Entrega grátis</span>'),('Loja delivery','Medianeira - PR · Entrega grátis'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A BNA Drinks serve açaí na garrafa de 500 ml, em quatro sabores com Nutella: Ninho com Nutella, Morango com Nutella, Maracujá com Nutella e Napolitano (maracujá, morango e Nutella). Cada garrafa custa R$ 25,00 e a entrega é grátis em Medianeira - PR. Peça a sua!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A BNA Drinks serve açaí na garrafa de 500 ml, em cinco sabores: Ninho com Nutella, Morango com Nutella, Maracujá com Nutella, Napolitano (maracujá, morango e Nutella) e Ninho com Morango. Cada garrafa custa R$ 25,00 e a entrega é grátis em Medianeira - PR. Peça a sua!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return tema(s)
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -120,7 +124,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p))
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('bna-v29','bna-v32').replace('bna-v1','bna-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('bna-v29','bna-v30').replace('bna-v29','bna-v32').replace('bna-v1','bna-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)

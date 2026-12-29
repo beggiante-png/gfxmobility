@@ -1,7 +1,7 @@
 {
  "name": "BNA Drinks",
  "short_name": "BNA Drinks",
- "description": "BNA Drinks: açaí na garrafa de 500 ml em 4 sabores com Nutella, por R$ 25,00. Entrega grátis em Medianeira - PR. Peça pelo site.",
+ "description": "BNA Drinks: açaí na garrafa de 500 ml em 5 sabores, por R$ 25,00. Entrega grátis em Medianeira - PR. Peça pelo site.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
