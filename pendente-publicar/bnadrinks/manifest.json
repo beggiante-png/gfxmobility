@@ -33,29 +33,29 @@
    "size": 100550
   },
   {
-   "file": ".vercel/output/static/fotos/p_maracuja-nutella-v2.jpg",
-   "sha": "baac07a177491ae25d9a39a0eb1d80be9be3aa08",
-   "size": 121213
+   "file": ".vercel/output/static/fotos/p_maracuja-nutella-v3.jpg",
+   "sha": "8b32bfee0ec3e21a22b8f36894aefe17f47c03c6",
+   "size": 177076
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-nutella-v2.jpg",
-   "sha": "ce3cb86fbb362a8d0d0e45da0ffd45fdcc3a9ab1",
-   "size": 118916
+   "file": ".vercel/output/static/fotos/p_morango-nutella-v3.jpg",
+   "sha": "5b1580f750c92943bbb4cf22042b5e1476628605",
+   "size": 173598
   },
   {
-   "file": ".vercel/output/static/fotos/p_napolitano-v2.jpg",
-   "sha": "72684f963bb524ae7a5c91de9afbdfdeca314c2d",
-   "size": 120395
+   "file": ".vercel/output/static/fotos/p_napolitano-v3.jpg",
+   "sha": "54263c9f99b63e115b6894dfa8994a93bcfe2294",
+   "size": 176057
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-morango-v2.jpg",
-   "sha": "b22c9646165bbe25e6ce53a1d08b5ca172fb16ea",
-   "size": 115867
+   "file": ".vercel/output/static/fotos/p_ninho-morango-v3.jpg",
+   "sha": "57fac0891bc2b994232ed89174106aad9bf30bec",
+   "size": 168487
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-nutella-v2.jpg",
-   "sha": "272e04e516bddd6d1f4f33588f5886637e9b28c8",
-   "size": 113729
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-v3.jpg",
+   "sha": "070e3201dc8f00718cb1347e2031eed20be63c9e",
+   "size": 164743
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -84,8 +84,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "7174fdc042637c383411477e0f7f208df7e346d8",
-   "size": 170817
+   "sha": "217240230329b0cd6e9f5bdbacdb44f831f31626",
+   "size": 171025
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,7 +99,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "79c304b26579e75e6d0e001352ecbb6c7dac99c6",
+   "sha": "6dfd64d2e35efffbef77d83d5e202ca7b1fde584",
    "size": 194696
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "56b08d0d2316283a4478273151288703bda27268",
+   "sha": "7b1be89b303bf0a3bf08d018a0b5f56db336c631",
    "size": 1042
   }
  ]
