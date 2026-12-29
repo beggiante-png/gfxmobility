@@ -1,0 +1,32 @@
+{
+  "name": "Painel Amazônia Mousse",
+  "short_name": "Painel Amazônia Mousse",
+  "description": "Pedidos, cardápio e avisos de novos pedidos do Amazônia Mousse.",
+  "lang": "pt-BR",
+  "start_url": "/painel.html",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef5e8",
+  "theme_color": "#0f3f18",
+  "icons": [
+    {
+      "src": "/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

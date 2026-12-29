@@ -1,0 +1,31 @@
+{
+ "name": "Amazônia Mousse",
+ "short_name": "Amazônia Mousse",
+ "description": "Amazônia Mousse: mousses cremosos na garrafinha, com frutas naturais, em 6 sabores. Belém - PA. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#06210f",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "name": "amazoniamousse",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "f9c464bab854bbe82f303fdc10487d760ac20801",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "f9c464bab854bbe82f303fdc10487d760ac20801",
+   "size": 350
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "6c59d85fcf47c087a4226670dda7385573907379",
+   "size": 156222
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "cadb03a0d77a33b662a18fff2e10740ba4ab5c23",
+   "size": 439219
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_limao-v1.jpg",
+   "sha": "280d0f240854cb4e86dacbe79a4be1ef11f4f498",
+   "size": 114134
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "2b9a8c2571fbce89d94b405ccfe7dcb14fd2a873",
+   "size": 94374
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-nutella-v1.jpg",
+   "sha": "450093539821fe6a7c2591fc17ead92958deb368",
+   "size": 122641
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-v1.jpg",
+   "sha": "62932373a2bf147c50dacb66c513977df17bb7e6",
+   "size": 119550
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-nutella-v1.jpg",
+   "sha": "3bada7f081398815f7f91cb7a29f5536a241b762",
+   "size": 119260
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-v1.jpg",
+   "sha": "2ec53411454d8f43d6f786d517fcc909989a0acd",
+   "size": 114623
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-v1.jpg",
+   "sha": "9ee2db8cc89532e7eef700884cb020b5f0c53c41",
+   "size": 120474
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "2af77be16db942f16efce0a450c748cd31fc296e",
+   "size": 135679
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "78dec80a22baba0a4fad55962d5fed7cdf8f0017",
+   "size": 459159
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "d183653bf1cf37e9a807b85b5287ae558e6e06c4",
+   "size": 60231
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "0b6e69f3825264db5b285bf10818a8ecb8f5c642",
+   "size": 333639
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "6790c62c94c2e0a744e25d0e3565e05be38fe887",
+   "size": 203205
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "7f712fb440fdca1407f92daec8ee2acd633f899f",
+   "size": 171550
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "33e09253c5ec257b52346c6aa45cef15f83a737b",
+   "size": 668
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "0ebe4906765ec6eb7a585e10fd9f430d8d63c872",
+   "size": 1203
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "28f05d550692e6e9f9ee01e70ee9d802af77eb54",
+   "size": 194880
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "df6161e718d469d24e5ed1f780131ae265a652bb",
+   "size": 742
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "5f78159e8644b9cd634beeea9fbba67510d65f65",
+   "size": 1042
+  }
+ ]
+}
