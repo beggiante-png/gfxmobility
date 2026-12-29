@@ -137,15 +137,16 @@ var s=d.createElement("style");s.textContent=".lf-eta{display:block;font-size:12
 (function(){var U="https://hkqicvssabntmaoifyau.supabase.co",K="sb_publishable_iqgTbGd-MkhvwLTQidXimA_WH6ThyPG",PR=null;
 function slug(c){return"cat-"+String(c||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
 function chips(){return document.querySelector(".bt-chips")}
+function ordena(){var g=document.querySelector('.bt-grid');if(!g)return;var cs=[].filter.call(g.children,function(c){return c.matches&&c.matches('article[data-item]')}),ord=[],gr={};cs.forEach(function(c){var k=c.dataset.cat||'';if(!gr[k]){gr[k]=[];ord.push(k)}gr[k].push(c)});var want=[];ord.forEach(function(k){want=want.concat(gr[k])});if(want.every(function(c,i){return c===cs[i]}))return;want.forEach(function(c){g.appendChild(c)})}
 function fix(){document.querySelectorAll('.bt-grid .rv:not(.in)').forEach(function(c){c.classList.add('in')});if(!PR)return;var box=chips();
 PR.forEach(function(p){var id=String(p.id),sl=slug(p.category);if(!p.category)return;
 var cards=document.querySelectorAll('article[data-item] [data-add="'+id+'"]');
-cards.forEach(function(b){var card=b.closest("article[data-item]");if(!card)return;if(card.dataset.cat!==sl)card.dataset.cat=sl;var o=[].filter.call(document.querySelectorAll('article[data-item]'),function(x){return x!==card&&x.dataset.cat===sl&&x.parentNode===card.parentNode});if(o.length&&o[o.length-1].nextElementSibling!==card)o[o.length-1].after(card)});
+cards.forEach(function(b){var card=b.closest("article[data-item]");if(card&&card.dataset.cat!==sl)card.dataset.cat=sl});
 if(box&&cards.length&&!box.querySelector('[data-filter="'+sl+'"]')){var btn=document.createElement("button");btn.type="button";btn.dataset.filter=sl;btn.setAttribute("aria-pressed","false");btn.textContent=p.category;btn.dataset.lf="1";
 btn.addEventListener("click",function(){box.querySelectorAll("[data-filter]").forEach(function(x){x.setAttribute("aria-pressed",x===btn?"true":"false")});
 document.querySelectorAll("[data-item]").forEach(function(c){c.hidden=c.dataset.cat!==sl});
 document.querySelectorAll("[data-group]").forEach(function(g){g.hidden=!g.querySelector("[data-item]:not([hidden])")})});
-box.appendChild(btn)}})}
+box.appendChild(btn)}});ordena()}
 function load(){fetch(U+"/rest/v1/rpc/lfa_store_public",{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:"{}"}).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&Array.isArray(j.products)){PR=j.products;fix();setTimeout(fix,600);setTimeout(fix,2000)}}).catch(function(){})}
 var g=document.querySelector(".bt-grid");if(g&&window.MutationObserver)new MutationObserver(fix).observe(g,{childList:true});
 load();setInterval(function(){if(!document.hidden)load()},60000)})();</script></body></html>
