@@ -1,0 +1,96 @@
+{
+ "name": "acaigarrafaparaty",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "f5be45a23ab526d9898045f558a9212337843480",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "f5be45a23ab526d9898045f558a9212337843480",
+   "size": 358
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "092307be4f6dc626dce1fdfb809855e2b5b00e3d",
+   "size": 117858
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "2cba52cd6a5589e5600a4f59f58bc4a07cd81e60",
+   "size": 111077
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "97550db1d91936af9ba72481cf5041a9370107c1",
+   "size": 335803
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-maracuja-v1.jpg",
+   "sha": "fc847db2e35574b0f8bf9173d109c9c1a22c58f2",
+   "size": 97874
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "be62cf778c5aa4d9b475246abff476506942d2f1",
+   "size": 69958
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "bbbfe195004853dba7340e21f0708be4b63cc260",
+   "size": 98925
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "3d518e2bef768ccdd828fad6eff1996e53e1e70c",
+   "size": 51173
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "3635173e5e58040764c78cc0199c9cf29c8b4ff8",
+   "size": 255451
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "6ef03ac67472ad210e68abdb56392ebc031a4147",
+   "size": 160983
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "6007050a497e906acb32952d8cc0f66daa27e31b",
+   "size": 177709
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "4012dbe1a27ed477af13d7308e6168c471232f0c",
+   "size": 761
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "9998bde8982c97b110e2f569483bb0e4f703fb42",
+   "size": 1211
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "f8a81f1547f897b7998cb7cc0649c83e21977467",
+   "size": 199192
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "b41cc2b293c46ee3759d8719426e7adbd138557a",
+   "size": 766
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "6c66ba3b6711d8d9b19eac3ce34c18c0c26e40b6",
+   "size": 1041
+  }
+ ]
+}
