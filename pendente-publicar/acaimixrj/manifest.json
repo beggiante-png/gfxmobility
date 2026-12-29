@@ -38,9 +38,44 @@
    "size": 88469
   },
   {
+   "file": ".vercel/output/static/fotos/p_mousse-maracuja-v1.jpg",
+   "sha": "f37f4f385f36bcb909885f3ca0db3e1569b7f1a8",
+   "size": 162044
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-morango-acai-v1.jpg",
+   "sha": "81e9e06b736c69f242906bc6e1f8943c9acf162b",
+   "size": 155361
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-morango-v1.jpg",
+   "sha": "6d52fe4dc09a6d4ba7d0be41f4f4400c73bed4b9",
+   "size": 151206
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-v1.jpg",
+   "sha": "40c25216e955721243f4e247f25b6bfa4dcbb65f",
+   "size": 162594
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-v1.jpg",
+   "sha": "a31a211174fe2d46712bde3047e4c07c10e6a46c",
+   "size": 169500
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-v1.jpg",
+   "sha": "6e4dc5a401c38ade8669a08f09c12370596f7040",
+   "size": 172512
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "f9340239710d9cb44853f5cae8427d0c0ef2cc3a",
    "size": 126550
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "fb49ced84f7ec77c994440769c89108d656ed2fd",
+   "size": 411191
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -59,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b7a343bf5bb102e1625225b11fad8243c500057f",
-   "size": 170873
+   "sha": "9bdfa05321c69f7c074be79d5c5863baabc7e34b",
+   "size": 172535
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -74,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "f50e67be456edcedc3b68ea33bc47886bebdefdd",
-   "size": 194665
+   "sha": "ab74e2ee1267d703fbd12331ed98cc20447b048e",
+   "size": 195180
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -84,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "e1e94ea1672a9d41738406f59e755232b975d4d6",
-   "size": 1042
+   "sha": "5d4bb5268fe75ac841980b43c8abacd1eb1325f9",
+   "size": 1041
   }
  ]
 }
