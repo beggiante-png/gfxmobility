@@ -53,44 +53,14 @@
    "size": 131317
   },
   {
-   "file": ".vercel/output/static/fotos/p_mousse-maracuja-v1.jpg",
-   "sha": "f37f4f385f36bcb909885f3ca0db3e1569b7f1a8",
-   "size": 162044
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_mousse-morango-acai-v1.jpg",
-   "sha": "81e9e06b736c69f242906bc6e1f8943c9acf162b",
-   "size": 155361
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_mousse-morango-v1.jpg",
-   "sha": "6d52fe4dc09a6d4ba7d0be41f4f4400c73bed4b9",
-   "size": 151206
-  },
-  {
    "file": ".vercel/output/static/fotos/p_natural-300-v1.jpg",
    "sha": "aaed452a292dae99bd823148cd57db698acee681",
    "size": 128164
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-v1.jpg",
-   "sha": "40c25216e955721243f4e247f25b6bfa4dcbb65f",
-   "size": 162594
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_nutella-v1.jpg",
-   "sha": "a31a211174fe2d46712bde3047e4c07c10e6a46c",
-   "size": 169500
-  },
-  {
    "file": ".vercel/output/static/fotos/p_oreo-300-v1.jpg",
    "sha": "fa5ac3a23d550b79f64204fe08a0c535bba1d74e",
    "size": 136658
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_tradicional-v1.jpg",
-   "sha": "6e4dc5a401c38ade8669a08f09c12370596f7040",
-   "size": 172512
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -119,13 +89,13 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b1027f1e83c814c036ba1e0e0c7ab34bf153bbef",
-   "size": 179472
+   "sha": "896a15fdc410db9f15f2859df4763675f5e84589",
+   "size": 171401
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
-   "sha": "54d645ef859c5335dd97d2ca8141c4d69b831431",
-   "size": 771
+   "sha": "fc8fb7a2c82238f70f9a98e112a36cd3419b2286",
+   "size": 749
   },
   {
    "file": ".vercel/output/static/painel-sw.js",
@@ -134,8 +104,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5a94a8e33ec5ec2fa2d74c1bbb13df7d6ac9a355",
-   "size": 197541
+   "sha": "5affb5287be7a97658cb2251dddd051dcb21cdc2",
+   "size": 194767
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -144,7 +114,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "67b6b616374cc91368e41f3a502070be83e306ec",
+   "sha": "ecb1d356b682e9212764f9384c2556aff1e0ef43",
    "size": 1041
   }
  ]

@@ -37,7 +37,7 @@ SAB=[('mousse-morango','Mousse de Morango','Mousse cremoso de morango, feito com
 # tabela de preços de 300 ml (do dono): Natural 15; Leite Condensado c/ Leite em Pó, Mousse de Maracujá e Mousse de Morango 16; Oreo 17
 C3='Açaí na garrafa · 300 ml'
 S3=[('natural-300','Açaí Natural','Açaí natural, cremoso e cheio de sabor.',15.0),('condensado-300','Açaí com Leite Condensado e Leite em Pó','Açaí cremoso com leite condensado e leite em pó.',16.0),('maracuja-300','Açaí com Mousse de Maracujá','Açaí cremoso com mousse de maracujá.',16.0),('morango-300','Açaí com Mousse de Morango','Açaí cremoso com mousse de morango.',16.0),('oreo-300','Açaí com Oreo','Açaí cremoso com Oreo.',17.0)]
-PROD=[dict(k=k,n=n+' · 300 ml',p=pr,c=C3,d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,d,pr in S3]+[dict(k=k,n=n+' · 500 ml',p=18.0,c=CG,d=d+' Garrafa de 500 ml.',o=[],av=True) for k,n,d in SAB]
+PROD=[dict(k=k,n=n+' · 300 ml',p=pr,c=C3,d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,d,pr in S3]   # itens de 500 ml removidos por enquanto (SAB guardado para voltar depois)
 _F3={'natural-300':'tradicional','maracuja-300':'mousse-maracuja','morango-300':'mousse-morango-acai'}
 def foto(chave,f):
     if chave.endswith('-300'):   # folha de 300 ml enviada pelo dono
@@ -56,7 +56,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafa de 300 ml (a partir de R$ 15,00) e de 500 ml (R$ 18,00), com mousse de morango, mousse de maracujá, Oreo, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.'
+DESC='açaí na garrafa de 300 ml, de R$ 15,00 a R$ 17,00, com mousse de morango, mousse de maracujá, Oreo, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.'
 HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -64,12 +64,12 @@ def textos(s):
       ('Delivery · Seg a sex 13h–23h, sáb e dom 13h–22h','Delivery · '+HORA),
       ('Seg a sex 13h–23h · Sáb e dom 13h–22h',HORA),
       ('Nosso sabor adoçando sua vida.','Sabor que refresca!'),
-      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 500 ml, com variedade de sabores. Escolha o seu e peça pelo site.'),
+      ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 300 ml, com variedade de sabores. Escolha o seu e peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sabor que refresca!</h2>'),
       ('<span>Loja delivery</span>','<span>Anchieta - RJ</span>'),('Loja delivery','Anchieta - RJ'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí Mix serve açaí de qualidade na garrafa de 300 ml (a partir de R$ 15,00) e de 500 ml (R$ 18,00), com variedade de sabores: mousse de morango, açaí tradicional, açaí com mousse de morango, com mousse de maracujá, com Ninho e com Nutella. Atendemos em Anchieta, no Rio de Janeiro, todos os dias das 13h às 22h. Peça o seu!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí Mix serve açaí de qualidade na garrafa de 300 ml, de R$ 15,00 a R$ 17,00, com variedade de sabores: mousse de morango, açaí tradicional, açaí com mousse de morango, com mousse de maracujá, com Ninho e com Nutella. Atendemos em Anchieta, no Rio de Janeiro, todos os dias das 13h às 22h. Peça o seu!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -103,7 +103,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('amx-v29','amx-v4').replace('amx-v1','amx-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('amx-v29','amx-v5').replace('amx-v1','amx-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)

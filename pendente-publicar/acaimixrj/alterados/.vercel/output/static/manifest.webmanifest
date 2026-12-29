@@ -1,7 +1,7 @@
 {
  "name": "Açaí Mix",
  "short_name": "Açaí Mix",
- "description": "Açaí Mix: açaí na garrafa de 300 ml (a partir de R$ 15,00) e de 500 ml (R$ 18,00), com mousse de morango, mousse de maracujá, Oreo, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.",
+ "description": "Açaí Mix: açaí na garrafa de 300 ml, de R$ 15,00 a R$ 17,00, com mousse de morango, mousse de maracujá, Oreo, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
