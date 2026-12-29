@@ -176,7 +176,7 @@ def pilulalogo(im,cx,y):
     f=F(38);d=ImageDraw.Draw(im);t='Açaí Mix';w=d.textlength(t,font=f)+90+70
     shadow(im,(cx-w/2,y,cx+w/2,y+110),55,8,10,110);d=ImageDraw.Draw(im);d.rounded_rectangle((cx-w/2,y,cx+w/2,y+110),55,fill=(255,255,255,240))
     im.alpha_composite(L,(int(cx-w/2+14),y+10));d.text((cx-w/2+120,y+34),t,font=f,fill=(70,30,20))
-def slot(im,cy,label='SEU @ OU WHATSAPP AQUI',w=780,h=120):
+def slot(im,cy,label='@rj.acaimix',w=540,h=110):
     sticker_slot(im,cy,label,h,w)
 
 # ---------- 1) POST DE FEED 1080x1350
@@ -198,5 +198,5 @@ y=txt(im,'COM CARDÁPIO DIGITAL!',W/2,y,72,YEL)
 pilulalogo(im,W/2,y+30)
 celular(im,640,y+210,360)
 itens(im,70,y+260,[('Pedido direto','no WhatsApp da loja'),('Cardápio com fotos','e preços sempre atualizados'),('Painel do dono','para mudar tudo sozinho'),('Aviso de pedido novo','direto no celular')],170,40)
-sticker_slot(im,1740,'SEU @ OU WHATSAPP AQUI',130,780)
+sticker_slot(im,1740,'@rj.acaimix',120,560)
 save(im,'story-acai-mix.jpg')
