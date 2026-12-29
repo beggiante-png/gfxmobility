@@ -29,13 +29,22 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,844),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner3.jpg').convert('RGB').resize((1800,855),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 CG='Açaí na garrafa · 500 ml'
 SAB=[('mousse-morango','Mousse de Morango','Mousse cremoso de morango, feito com frutas.'),('mousse-morango-acai','Açaí com Mousse de Morango','Açaí cremoso com mousse de morango.'),('mousse-maracuja','Açaí com Mousse de Maracujá','Açaí cremoso com mousse de maracujá.'),('ninho','Açaí com Ninho','Açaí cremoso com leite Ninho.'),('nutella','Açaí com Nutella','Açaí cremoso com Nutella.'),('tradicional','Açaí Tradicional','Açaí tradicional, cremoso e cheio de sabor.')]
-PROD=[dict(k=k,n=n+' · 500 ml',p=18.0,c=CG,d=d+' Garrafa de 500 ml.',o=[],av=True) for k,n,d in SAB]
+# tabela de preços de 300 ml (do dono): Natural 15; Leite Condensado c/ Leite em Pó, Mousse de Maracujá e Mousse de Morango 16; Oreo 17
+C3='Açaí na garrafa · 300 ml'
+S3=[('natural-300','Açaí Natural','Açaí natural, cremoso e cheio de sabor.',15.0),('condensado-300','Açaí com Leite Condensado e Leite em Pó','Açaí cremoso com leite condensado e leite em pó.',16.0),('maracuja-300','Açaí com Mousse de Maracujá','Açaí cremoso com mousse de maracujá.',16.0),('morango-300','Açaí com Mousse de Morango','Açaí cremoso com mousse de morango.',16.0),('oreo-300','Açaí com Oreo','Açaí cremoso com Oreo.',17.0)]
+PROD=[dict(k=k,n=n+' · 300 ml',p=pr,c=C3,d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,d,pr in S3]+[dict(k=k,n=n+' · 500 ml',p=18.0,c=CG,d=d+' Garrafa de 500 ml.',o=[],av=True) for k,n,d in SAB]
+_F3={'natural-300':'tradicional','maracuja-300':'mousse-maracuja','morango-300':'mousse-morango-acai'}
 def foto(chave,f):
+    if chave.endswith('-300'):   # folha de 300 ml enviada pelo dono
+        from PIL import ImageFilter as _IF3
+        c3=Image.open(H+'/fontes/t3_%s.png'%chave[:-4]).convert('RGB');w3,h3=c3.size;ww3=int(h3*9/16);x03=(w3-ww3)//2
+        c3=c3.crop((x03,0,x03+ww3,h3)).resize((700,1240),Image.LANCZOS).filter(_IF3.UnsharpMask(radius=2,percent=60,threshold=2))
+        n3='p_%s-v1.jpg'%chave;save(n3,c3,92);return 'fotos/'+n3
     # fotos aprovadas pelo dono (folha dos 6 sabores): cada garrafa inteira, mesmo enquadramento, card em pé (9:16)
     from PIL import ImageFilter as _IF
     c=Image.open(H+'/fontes/t_%s.png'%chave).convert('RGB').resize((700,1240),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
@@ -47,7 +56,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafa de 500 ml, por R$ 18,00, com mousse de morango, mousse de maracujá, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.'
+DESC='açaí na garrafa de 300 ml (a partir de R$ 15,00) e de 500 ml (R$ 18,00), com mousse de morango, mousse de maracujá, Oreo, Ninho ou Nutella. Anchieta - Rio de Janeiro. Todos os dias das 13h às 22h. Peça pelo site.'
 HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -60,7 +69,7 @@ def textos(s):
       ('<span>Loja delivery</span>','<span>Anchieta - RJ</span>'),('Loja delivery','Anchieta - RJ'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí Mix serve açaí de qualidade na garrafa de 500 ml, com variedade de sabores: mousse de morango, açaí tradicional, açaí com mousse de morango, com mousse de maracujá, com Ninho e com Nutella. Cada garrafa custa R$ 18,00. Atendemos em Anchieta, no Rio de Janeiro, todos os dias das 13h às 22h. Peça o seu!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí Mix serve açaí de qualidade na garrafa de 300 ml (a partir de R$ 15,00) e de 500 ml (R$ 18,00), com variedade de sabores: mousse de morango, açaí tradicional, açaí com mousse de morango, com mousse de maracujá, com Ninho e com Nutella. Atendemos em Anchieta, no Rio de Janeiro, todos os dias das 13h às 22h. Peça o seu!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -80,7 +89,7 @@ s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div 
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
 s=prefixo(textos(s));s=s.replace('amx-v1','amx-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','2000/938').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:700/1240!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=s.replace('2048/1152','2288/1088').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:700/1240!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
@@ -94,7 +103,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('amx-v29','amx-v2').replace('amx-v1','amx-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('amx-v29','amx-v4').replace('amx-v1','amx-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
