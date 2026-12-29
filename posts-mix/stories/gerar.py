@@ -63,38 +63,39 @@ def banner(im,y):
 def lg(im,cx,y,s):
     L=Image.open(FO+'logo.png').convert('RGBA').resize((s,s),Image.LANCZOS);im.alpha_composite(L,(int(cx-s/2),int(y)))
 PH=lambda k:'p_%s-v1.jpg'%k
-NOMES=[('tradicional','Tradicional'),('mousse-morango-acai','Mousse de Morango'),('mousse-maracuja','Mousse de Maracujá'),('ninho','Ninho'),('nutella','Nutella'),('mousse-morango','Só mousse de morango')]
+NOMES=[('natural-300','Natural','R$ 15,00'),('condensado-300','Leite condensado','R$ 16,00'),('maracuja-300','Mousse de maracujá','R$ 16,00'),('morango-300','Mousse de morango','R$ 16,00'),('oreo-300','Oreo','R$ 17,00')]
 
 # 1 — agora temos cardápio digital
 im=bg3(1);y=txt(im,'AGORA TEMOS',W/2,230,84,GOLD);y=txt(im,'CARDÁPIO',W/2,y+4,140,WH);y=txt(im,'DIGITAL!',W/2,y,160,GOLD)
 y=banner(im,y+60);y=pill(im,W/2,y+70,'Acesse pelo link da bio',50,TEAL);arrow(im,W/2,y+12,y+90);sticker_slot(im,y+190)
 foot(im);save(im,'story-1-cardapio-digital.jpg')
 # 2 — sabor que refresca
-im=bg3(2);lg(im,W/2,150,340);y=txt(im,'SABOR QUE',W/2,520,100,WH);y=txt(im,'REFRESCA!',W/2,y,150,GOLD);y=txt(im,'açaí na garrafa de 500 ml',W/2,y+10,46,WH,'SemiBold')
-for i,k in enumerate(['mousse-morango-acai','nutella','mousse-maracuja']):tall(im,PH(k),50+i*340,y+50,310,560)
+im=bg3(2);lg(im,W/2,150,340);y=txt(im,'SABOR QUE',W/2,520,100,WH);y=txt(im,'REFRESCA!',W/2,y,150,GOLD);y=txt(im,'açaí na garrafa de 300 ml',W/2,y+10,46,WH,'SemiBold')
+for i,k in enumerate(['morango-300','oreo-300','maracuja-300']):tall(im,PH(k),50+i*340,y+50,310,560)
 y=y+50+560+50;y=pill(im,W/2,y,'Peça pelo link da bio',50,TEAL);arrow(im,W/2,y+12,y+90);sticker_slot(im,y+190,LINK,130,720)
 foot(im);save(im,'story-2-sabor-que-refresca.jpg')
-# 3 — todos os sabores, R$ 18
-im=bg3(3);y=txt(im,'AÇAÍ NA GARRAFA',W/2,230,92,GOLD);y=pill(im,W/2,y+12,'500 ml · R$ 18,00',58,TEAL)
-for i,(k,n) in enumerate(NOMES):
-    x=50+(i%3)*340;yy=y+40+(i//3)*640;tall(im,PH(k),x,yy,310,540);txt(im,n,x+155,yy+556,28,WH,'ExtraBold')
+# 3 — todos os sabores, com preços
+im=bg3(3);y=txt(im,'AÇAÍ NA GARRAFA',W/2,230,92,GOLD);y=pill(im,W/2,y+12,'garrafa de 300 ml',54,TEAL)
+pos=[(50,0),(390,0),(730,0),(220,1),(560,1)]
+for (k,n,pr),(x,r) in zip(NOMES,pos):
+    yy=y+40+r*610;tall(im,PH(k),x,yy,310,470);txt(im,n,x+155,yy+486,27,WH,'ExtraBold');pill(im,x+155,yy+528,pr,36,GOLD,CH,22,10)
 foot(im);save(im,'story-3-todos-os-sabores.jpg')
 # 4 — mousse de morango (destaque)
 im=bg3(4);y=txt(im,'AÇAÍ COM',W/2,230,100,WH);y=txt(im,'MOUSSE DE MORANGO',W/2,y,72,GOLD)
-tall(im,PH('mousse-morango-acai'),230,y+40,620,1060,60,GOLD,10);y=y+40+1060+40
-y=pill(im,W/2,y,'500 ml · R$ 18,00',64,TEAL)
+tall(im,PH('morango-300'),230,y+40,620,1060,60,GOLD,10);y=y+40+1060+40
+y=pill(im,W/2,y,'300 ml · R$ 16,00',64,TEAL)
 foot(im);save(im,'story-4-mousse-de-morango.jpg')
 # 5 — mousse de maracujá
 im=bg3(5);y=txt(im,'AÇAÍ COM',W/2,230,100,WH);y=txt(im,'MOUSSE DE MARACUJÁ',W/2,y,68,GOLD)
-tall(im,PH('mousse-maracuja'),230,y+40,620,1060,60,GOLD,10);y=y+40+1060+40
-y=pill(im,W/2,y,'500 ml · R$ 18,00',64,TEAL)
+tall(im,PH('maracuja-300'),230,y+40,620,1060,60,GOLD,10);y=y+40+1060+40
+y=pill(im,W/2,y,'300 ml · R$ 16,00',64,TEAL)
 foot(im);save(im,'story-5-mousse-de-maracuja.jpg')
-# 6 — ninho e nutella
-im=bg3(6);y=txt(im,'CREMOSO',W/2,230,130,GOLD);y=txt(im,'DO SEU JEITO',W/2,y,90,WH)
-tall(im,PH('ninho'),60,y+50,450,790,50,GOLD,9);tall(im,PH('nutella'),570,y+50,450,790,50,GOLD,9)
-txt(im,'com Ninho',285,y+860,50,WH);txt(im,'com Nutella',795,y+860,50,WH)
-y=y+50+790+130;y=pill(im,W/2,y,'Peça pelo link da bio',50,TEAL)
-foot(im);save(im,'story-6-ninho-e-nutella.jpg')
+# 6 — natural e oreo
+im=bg3(6);y=txt(im,'DO CLÁSSICO',W/2,230,100,WH);y=txt(im,'AO OREO',W/2,y,150,GOLD)
+tall(im,PH('natural-300'),60,y+50,450,790,50,GOLD,9);tall(im,PH('oreo-300'),570,y+50,450,790,50,GOLD,9)
+txt(im,'Natural',285,y+860,48,WH);txt(im,'com Oreo',795,y+860,48,WH);pill(im,285,y+930,'R$ 15,00',44,GOLD,CH,26,12);pill(im,795,y+930,'R$ 17,00',44,GOLD,CH,26,12)
+y=y+50+790+210;y=pill(im,W/2,y,'Peça pelo link da bio',50,TEAL)
+foot(im);save(im,'story-6-natural-e-oreo.jpg')
 # 7 — estamos abertos
 im=bg3(7);y=txt(im,'ESTAMOS',W/2,280,120,WH);y=txt(im,'ABERTOS!',W/2,y,190,GOLD)
 lg(im,W/2,y+30,500);y=y+30+500+40;y=txt(im,'todos os dias, das 13h às 22h',W/2,y,48,WH,'SemiBold')
@@ -110,16 +111,16 @@ for t_,sz,fw,dy,col in (('Amanhã voltamos às 13h!',60,'ExtraBold',32,(95,30,12
 foot(im);save(im,'story-8-estamos-encerrando.jpg')
 # 9 — já fez o pedido
 im=bg3(9);y=txt(im,'JÁ FEZ O SEU',W/2,260,100,WH);y=txt(im,'PEDIDO HOJE?',W/2,y,120,GOLD);y=txt(im,'açaí gelado na garrafinha',W/2,y+10,44,WH,'SemiBold')
-for i,k in enumerate(['mousse-morango-acai','ninho','mousse-maracuja']):tall(im,PH(k),50+i*340,y+50,310,560)
+for i,k in enumerate(['morango-300','natural-300','maracuja-300']):tall(im,PH(k),50+i*340,y+50,310,560)
 y=y+50+560+50;y=pill(im,W/2,y,'Peça pelo link da bio',54,TEAL);arrow(im,W/2,y+12,y+85);sticker_slot(im,y+185,LINK,130,720)
 foot(im);save(im,'story-9-ja-fez-seu-pedido.jpg')
 # 10 — como pedir
 im=bg3(10);y=txt(im,'COMO PEDIR',W/2,260,130,GOLD);y=txt(im,'é fácil e rapidinho',W/2,y,48,WH,'SemiBold');yy=y+60
 def caixa(im,y,h,x0=70,x1=1010):
     shadow(im,(x0,y,x1,y+h),50,10,14,110);d=ImageDraw.Draw(im);d.rounded_rectangle((x0,y,x1,y+h),50,fill=(255,255,255,240));return d
-for n_,(a,b_) in enumerate([('Acesse o link da bio','Cardápio digital sempre atualizado'),('Escolha o seu sabor','Garrafa de 500 ml por R$ 18,00'),('Envie pelo WhatsApp','Seu pedido chega prontinho pra gente')]):
+for n_,(a,b_) in enumerate([('Acesse o link da bio','Cardápio digital sempre atualizado'),('Escolha o seu sabor','Garrafa de 300 ml, de R$ 15 a R$ 17'),('Envie pelo WhatsApp','Seu pedido chega prontinho pra gente')]):
     d=caixa(im,yy,170);d.ellipse((100,yy+25,220,yy+145),fill=TEAL);f1=F(70);d.text((160-d.textlength(str(n_+1),font=f1)/2,yy+38),str(n_+1),font=f1,fill=WH)
     d.text((255,yy+30),a,font=F(46),fill=(60,20,80));d.text((255,yy+102),b_,font=F(30,'SemiBold'),fill=(120,80,130));yy+=200
 sticker_slot(im,yy+90)
-for i,k in enumerate(['tradicional','mousse-maracuja','nutella']):tall(im,PH(k),60+i*335,yy+190,300,520,32)
+for i,k in enumerate(['natural-300','maracuja-300','oreo-300']):tall(im,PH(k),60+i*335,yy+190,300,520,32)
 foot(im);save(im,'story-10-como-pedir.jpg')
