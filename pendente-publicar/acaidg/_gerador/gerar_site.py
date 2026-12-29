@@ -59,12 +59,10 @@ def foto(chave,f):
     k,t=chave.rsplit('-',1)
     if t=='500':
         c=Image.open(H+'/fontes/f5_%s.png'%k).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2;c=c.crop((x0,0,x0+ww,h)).resize((720,1280),Image.LANCZOS)
-    else:
-        a,b=_R3[k];y0,y1=548,830;hh=y1-y0;ww=int(hh*9/16);cx=(a+b)//2;x0=cx-ww//2;x1=x0+ww
-        if x1>1284:x0,x1=1284-ww,1284
-        c=Image.open(H+'/fontes/cardapio.jpg').convert('RGB').crop((x0,y0,x1,y1)).resize((720,1280),Image.LANCZOS)
+    else:   # 300 ml: fotos reais da folha de 300 ml, na mesma escala da de 500 ml (a garrafa aparece ~25% menor)
+        c=Image.open(H+'/fontes/f3_%s.png'%k).convert('RGB').resize((720,1280),Image.LANCZOS)
     c=c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -119,7 +117,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dgc-v29','dgc-v30').replace('dgc-v29','dgc-v32').replace('dgc-v1','dgc-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dgc-v29','dgc-v31').replace('dgc-v29','dgc-v32').replace('dgc-v1','dgc-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
