@@ -1,0 +1,131 @@
+{
+ "name": "browniedoarthur",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "cc134afc323fd0ad6bc7c1c22d6c28579ab47463",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "cc134afc323fd0ad6bc7c1c22d6c28579ab47463",
+   "size": 351
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "b2ae0f1d030593df9062aed08ffe32425e2fd95d",
+   "size": 110664
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "12bcf68dbb21a46735334ad543b2e896d8d9b058",
+   "size": 102766
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "123de6bf8ccf8142916a1ad116b1a8e4eaa580f3",
+   "size": 296715
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_bombom-v1.jpg",
+   "sha": "cf5989af72d0d7c20accd88fe4c4d82decf2a1b8",
+   "size": 152868
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cookie-v1.jpg",
+   "sha": "9f71c361f5374d8e4d10abf990d0347fac72dcbc",
+   "size": 243652
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "516cf0500e34788e131ad182f864d982b7de6e1e",
+   "size": 64668
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mini-recheado-v1.jpg",
+   "sha": "a3e38883b45073704c4b93e58f9ee343a06418c9",
+   "size": 195802
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mini-tradicional-v1.jpg",
+   "sha": "089d5c0e74326f21208aaff534997a18a4440c96",
+   "size": 213171
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_palito-v1.jpg",
+   "sha": "e9b7dabbd2a8f1d95ef466c9c6f2a174676e52e9",
+   "size": 165847
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_recheado-v1.jpg",
+   "sha": "eb7b6db4bbb4499321cf3b511da498eca3d447cd",
+   "size": 182715
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-v1.jpg",
+   "sha": "525379ee6b45944edfc63701ec8802a26c8472b1",
+   "size": 190132
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "5295eadf4f181588d4e2dead7ca25e9792cb0fa6",
+   "size": 91392
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "0f75d6c8d429ae0b2debd42f18d842d2aea574c2",
+   "size": 384565
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "f56b33cc35b6cb163d648408858b74f2cc44b134",
+   "size": 44076
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "e341272ea3949d4d0150083ba8fcf7c485ecef82",
+   "size": 223765
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "a1d7c89cab251680ed81996afb88f2aae5f54316",
+   "size": 140538
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "4b2525c1b7e35920e5a272378672db2886193a63",
+   "size": 173754
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "6a937a60cbb3713cd2faf685fb40b0690d0336b0",
+   "size": 717
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "f9638525b5aea52eea752839e25eb7b456c44e98",
+   "size": 1204
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "c1a183b08d8d841e29562b3b53b3a2f9eb9cdff8",
+   "size": 195735
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "8e56d19815e84b554b8139cc5faad701a496bfc5",
+   "size": 745
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "f939186f9c98ee9afcbb14c930d1930ea906df84",
+   "size": 1041
+  }
+ ]
+}
