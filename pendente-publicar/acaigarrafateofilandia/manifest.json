@@ -1,0 +1,111 @@
+{
+ "name": "acaigarrafateofilandia",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "862f583c42271ba0a421feda68bf9d6a6f6d5450",
+   "size": 364
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "862f583c42271ba0a421feda68bf9d6a6f6d5450",
+   "size": 364
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "b23b1596fe94391a903faa3a0a7e7161eba4f2eb",
+   "size": 123156
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "b58e74c595896cf2c03f1daeabfa5a25e9f1a9c5",
+   "size": 117260
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "9a9e79b779a540cb9651a4f5da2740c0495e3603",
+   "size": 355303
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-creme-ninho-v1.jpg",
+   "sha": "cc485cd36f27d7119c333f383f53a9bdec636ecd",
+   "size": 202553
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-leite-condensado-v1.jpg",
+   "sha": "33071b3aae46b45dcddd901e7fddc396e0f3eb4c",
+   "size": 189903
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-v1.jpg",
+   "sha": "c66a368650e16fe47187a70fef929af0ffef2e22",
+   "size": 212223
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "484c5e281a99745cb513f78dd196f0d2c3866364",
+   "size": 74692
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "bf38dc2ae773e814563b6ac717673879149c2176",
+   "size": 105019
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "f6b589663ce85a3aeba205423f8e46c194ed75e0",
+   "size": 341988
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "3a4f153e85cf225ebb851f1034278fded2284ae6",
+   "size": 52709
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "25d81206b32248261647f8110ee0a46b0bb02fa8",
+   "size": 267927
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "1585d5dd6ae32998f18edf7b7b202d8b6ee9b1bd",
+   "size": 167902
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "b3f5a909424eb06db4373e10cbc038d2a461d70a",
+   "size": 169025
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "be6e410cb180d9aa6bc855aac9f1539d38c52ad9",
+   "size": 778
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "9c855340918918aa04af0771dea110949ba5e122",
+   "size": 1217
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "d82c5aba746d5a706f2ada7645853d0e1ce55b28",
+   "size": 193982
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "e403858f044daa9523362dd6ab3e54726eb168d0",
+   "size": 784
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "615ba3a3273d936d4297e350ca262196c5ddff73",
+   "size": 1041
+  }
+ ]
+}
