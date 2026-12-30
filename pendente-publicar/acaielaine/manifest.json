@@ -48,11 +48,6 @@
    "size": 115492
   },
   {
-   "file": ".vercel/output/static/fotos/p_gan-v2.jpg",
-   "sha": "4366d4665f1448bdb3f8ec8bf09a81b4c3b22867",
-   "size": 77403
-  },
-  {
    "file": ".vercel/output/static/fotos/p_gar.jpg",
    "sha": "5f7dd69a7a5d4fbae34cef286dde2a221a14a3b7",
    "size": 31619
@@ -129,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "5f109a6e286ccec192a20c0969fcab46f470bbf6",
-   "size": 187056
+   "sha": "9a65448260407ca0b36cc4ba03f17dc724369828",
+   "size": 185798
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -144,8 +139,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5503dc8949d17f85aafe81431c4681cc6056b6f5",
-   "size": 198319
+   "sha": "616a480dbaf36ea871697f9414d09f2d8ea8d688",
+   "size": 197884
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -154,7 +149,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "8ae88cb5bc827db71a0c9c14b3704ccc343b37d0",
+   "sha": "718c1ad6244f515328c5213a4380e13c48d12877",
    "size": 1042
   }
  ]
