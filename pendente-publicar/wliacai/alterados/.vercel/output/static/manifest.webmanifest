@@ -1,0 +1,31 @@
+{
+ "name": "WLI Açaí",
+ "short_name": "WLI Açaí",
+ "description": "WLI Açaí: açaí e cupuaçu no copo, de 200 ml a 1 litro, e açaí na garrafa. Vila Sônia, São Paulo - SP. Terça a domingo, das 14h às 20h. Delivery ou retirada. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
