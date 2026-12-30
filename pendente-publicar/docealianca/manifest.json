@@ -33,39 +33,39 @@
    "size": 412406
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-300-v1.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-300-v2.jpg",
    "sha": "720c38b177bde9b139f05a1de5f1a2e8eeded39b",
    "size": 57660
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-500-v1.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-500-v2.jpg",
    "sha": "77f8961d951cd3bdaa1f12b41cd2fe61b83695c6",
    "size": 63338
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-creme-morango-v1.jpg",
-   "sha": "3e781322b801340e62db481db1b757c7e33a9f47",
-   "size": 74859
+   "file": ".vercel/output/static/fotos/p_g-creme-morango-v2.jpg",
+   "sha": "ccb9f6860ad7c2e7037907479d04538f83107521",
+   "size": 150860
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-creme-ninho-v1.jpg",
-   "sha": "930190e23258ff7abb5e976e665e3a341a741198",
-   "size": 75679
+   "file": ".vercel/output/static/fotos/p_g-creme-ninho-v2.jpg",
+   "sha": "9cad3b6a8c34a7de76341c81e1c6c280849a7e21",
+   "size": 147974
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-leite-condensado-v1.jpg",
-   "sha": "e095ec2e711df458860ecab6ac42144bb73f0350",
-   "size": 75024
+   "file": ".vercel/output/static/fotos/p_g-leite-condensado-v2.jpg",
+   "sha": "b89fe1f8fca416d4e3997c703743e8e7a87c9ec3",
+   "size": 141124
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-leite-em-po-v1.jpg",
-   "sha": "13e5017c3ed1bf17cd6340b9f5c57c6f9f048182",
-   "size": 74384
+   "file": ".vercel/output/static/fotos/p_g-leite-em-po-v2.jpg",
+   "sha": "22c32bfd4291935fba093c62ee87e465cddf3f1e",
+   "size": 149581
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-puro-v1.jpg",
-   "sha": "c3ad1fd5d891eb78cb3c84aa580a17ac9b61c4dc",
-   "size": 65888
+   "file": ".vercel/output/static/fotos/p_g-puro-v2.jpg",
+   "sha": "552d5048c18363382a67ab459ea6bd0036e41a61",
+   "size": 141524
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -78,9 +78,9 @@
    "size": 124017
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "bcaf4b9ab5c7d5c5475d8c3796116e73908e2a44",
-   "size": 184678
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "01dc17e41a5babc7554a4274ab617ec9ec1a0f07",
+   "size": 295747
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -99,7 +99,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "89e38a7c4a42d8dbea51f4d49d4428a1acafdcfe",
+   "sha": "fd32a08849093ef043474bac953a7ed83f7a4543",
    "size": 179813
   },
   {
@@ -114,7 +114,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "cdf3714810b5ff09dc39651e20d33839ae99a450",
+   "sha": "6e285a63d3569a2c03d4a246383e727f3b1b97aa",
    "size": 199354
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "d476f910850df8806338b6d566a925866c1a2b0a",
+   "sha": "d0184c07e6f057175c05f80e3d194915fecfe69a",
    "size": 1041
   }
  ]
