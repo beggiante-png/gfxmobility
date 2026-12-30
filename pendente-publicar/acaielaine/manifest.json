@@ -63,9 +63,9 @@
    "size": 81389
   },
   {
-   "file": ".vercel/output/static/fotos/p_gmal.jpg",
-   "sha": "3ac6f13e5160b1bd6d48bc8a1418da5340d09c8d",
-   "size": 63129
+   "file": ".vercel/output/static/fotos/p_gmal-v2.jpg",
+   "sha": "3a7af755592744c519ec5e08fedb6fd6320dfbbb",
+   "size": 116609
   },
   {
    "file": ".vercel/output/static/fotos/p_gmar-v2.jpg",
@@ -124,8 +124,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "9a65448260407ca0b36cc4ba03f17dc724369828",
-   "size": 185798
+   "sha": "a703974eee8bbe0d6892f662d351eae0a4797fc9",
+   "size": 185804
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -139,8 +139,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "616a480dbaf36ea871697f9414d09f2d8ea8d688",
-   "size": 197884
+   "sha": "99f25fa723553955e5d28f9a326edf05dffcaba9",
+   "size": 197887
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -149,7 +149,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "718c1ad6244f515328c5213a4380e13c48d12877",
+   "sha": "cbfe10e5571d7238b035cde39760c58838010ff5",
    "size": 1042
   }
  ]
