@@ -28,14 +28,44 @@
    "size": 123154
   },
   {
+   "file": ".vercel/output/static/fotos/p_cmar-v2.jpg",
+   "sha": "91e113a09972e564cfb78183efdbfd9fe5cb7385",
+   "size": 113845
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cmor-v2.jpg",
+   "sha": "221ec03321138f0863bfa301a450d7fbf7bd733a",
+   "size": 122714
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cninho-v2.jpg",
+   "sha": "44936eff75332a9f690dfa2d0352058c8c09c7d6",
+   "size": 103507
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cpac-v2.jpg",
+   "sha": "3b02f8549537839aa2230b9a9a5eca50cb84c766",
+   "size": 115492
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_gan-v2.jpg",
+   "sha": "4366d4665f1448bdb3f8ec8bf09a81b4c3b22867",
+   "size": 77403
+  },
+  {
    "file": ".vercel/output/static/fotos/p_gar.jpg",
    "sha": "5f7dd69a7a5d4fbae34cef286dde2a221a14a3b7",
    "size": 31619
   },
   {
-   "file": ".vercel/output/static/fotos/p_gcho.jpg",
-   "sha": "1a5dabb121d3fd008794b9b243b57b872eb2fee8",
-   "size": 57139
+   "file": ".vercel/output/static/fotos/p_gcho-v2.jpg",
+   "sha": "3c97210a7381c05d0bd94bb9fd9a887d28be0b9b",
+   "size": 85797
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_glt-v2.jpg",
+   "sha": "6764aec7c75dd640135cbc5ae0dbb5531fdcc3c7",
+   "size": 81389
   },
   {
    "file": ".vercel/output/static/fotos/p_gmal.jpg",
@@ -43,44 +73,44 @@
    "size": 63129
   },
   {
-   "file": ".vercel/output/static/fotos/p_gmar.jpg",
-   "sha": "0784bdb620ca25832de7c53ff53d8a15807361de",
-   "size": 50577
+   "file": ".vercel/output/static/fotos/p_gmar-v2.jpg",
+   "sha": "ef408bb666383d7628514c08fd0aef27fcfa9c6a",
+   "size": 85813
   },
   {
-   "file": ".vercel/output/static/fotos/p_gmor.jpg",
-   "sha": "143ec7486dcc841327672aa04dfec846f73d4c54",
-   "size": 105525
+   "file": ".vercel/output/static/fotos/p_gmor-v2.jpg",
+   "sha": "09bd5581f8966aa3c4d5cf10a10f16cfce521037",
+   "size": 85003
   },
   {
-   "file": ".vercel/output/static/fotos/p_gnin.jpg",
-   "sha": "4b6f8ae2afb10ba749e7dbae5614249c300a7964",
-   "size": 46795
+   "file": ".vercel/output/static/fotos/p_gnin-v2.jpg",
+   "sha": "e9b54070a8be21a2f2677e679bb8de958fc86ed4",
+   "size": 80374
   },
   {
-   "file": ".vercel/output/static/fotos/p_gnn.jpg",
-   "sha": "f39b8a9905e4a1c1a573eddacddc10da76a26cca",
-   "size": 62406
+   "file": ".vercel/output/static/fotos/p_gnn-v2.jpg",
+   "sha": "8f7f748459abc7c74fb5ebe3e9c6e50b1e2dba00",
+   "size": 77843
   },
   {
-   "file": ".vercel/output/static/fotos/p_gnut.jpg",
-   "sha": "9f3896bc9d2658263d87922be077f799919ed868",
-   "size": 95873
+   "file": ".vercel/output/static/fotos/p_gnut-v2.jpg",
+   "sha": "c0b105595e0b8eda6581cb85401d152ae048f161",
+   "size": 80005
   },
   {
-   "file": ".vercel/output/static/fotos/p_gpac.jpg",
-   "sha": "571e9c54ae92f04d4531ecd83bf0ba928bc8a9a5",
-   "size": 56779
-  },
-  {
-   "file": ".vercel/output/static/fotos/p_trunfado.jpg",
-   "sha": "8cd0f92e37c4b8eba26bf32a7982101dce41aace",
-   "size": 83044
+   "file": ".vercel/output/static/fotos/p_gpac-v2.jpg",
+   "sha": "4cb7fc7a7e982d0c0ca44ed2f9b0340a6ca26b1c",
+   "size": 85527
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "fdbfd79e6b9a4c43c057e9277117e6e77f789051",
    "size": 43882
+  },
+  {
+   "file": ".vercel/output/static/fotos/t_topo4.jpg",
+   "sha": "6989746bb732ef6965e045066c2699bcca76a785",
+   "size": 352280
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -99,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "6111f9a1ed005fe471d6c7efd2fecdb2f928ed98",
-   "size": 180971
+   "sha": "5f109a6e286ccec192a20c0969fcab46f470bbf6",
+   "size": 187056
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -114,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "ff230b6a9cde8b30f514586478c90e8b786f8d52",
-   "size": 196478
+   "sha": "5503dc8949d17f85aafe81431c4681cc6056b6f5",
+   "size": 198319
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -124,13 +154,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "3522aca6a27ccb04ce9e8d57f7f98daadecfe132",
+   "sha": "8ae88cb5bc827db71a0c9c14b3704ccc343b37d0",
    "size": 1042
-  },
-  {
-   "file": ".vercel/output/static/fotos/t_topo3.jpg",
-   "sha": "1c418615097b1a588cfdb4c30817421881a252d6",
-   "size": 186488
   }
  ]
 }
