@@ -61,8 +61,8 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='a melhor batida de açaí da cidade, na garrafa de 500 ml, por R$ 18,00: leite condensado, mousse de maracujá e creme de ninho. Teofilândia - BA. Peça pelo site.'
-HORA='Consulte o horário pelo WhatsApp'
+DESC='a melhor batida de açaí da cidade, na garrafa de 500 ml, por R$ 18,00: leite condensado, mousse de maracujá e creme de ninho. Teofilândia - BA. Todos os dias das 13h às 22h. Peça pelo site.'
+HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
       ('nosso sabor adoçando sua vida. Açaí gourmet na garrafa de 500 ml, gelado e cremoso. Peça pelo site, com delivery.',DESC),
@@ -93,7 +93,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('teo-v1','teo-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('teo-v2','teo-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2288/1088').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -108,7 +108,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('teo-v29','teo-v1').replace('teo-v29','teo-v3').replace('teo-v29','teo-v3').replace('teo-v1','teo-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('teo-v29','teo-v2').replace('teo-v29','teo-v3').replace('teo-v29','teo-v3').replace('teo-v1','teo-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
