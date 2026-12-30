@@ -33,9 +33,9 @@
    "size": 449935
   },
   {
-   "file": ".vercel/output/static/fotos/p_banana-v1.jpg",
-   "sha": "ac050b1730618f52bddaef597dd305c27d322dca",
-   "size": 73218
+   "file": ".vercel/output/static/fotos/p_banana-v2.jpg",
+   "sha": "55d510244ce07482ce7957ddcb1fe3d541298688",
+   "size": 103523
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -43,14 +43,14 @@
    "size": 98046
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-v1.jpg",
-   "sha": "e9849805a9fb45c20139e1dfdd413bb9164211ea",
-   "size": 72349
+   "file": ".vercel/output/static/fotos/p_morango-v2.jpg",
+   "sha": "ad2673f25bc3fee03d82770a4dc84bddf94bafa8",
+   "size": 109603
   },
   {
-   "file": ".vercel/output/static/fotos/p_tradicional-v1.jpg",
-   "sha": "7413d4e9bd7554b71ae396bf37720e7a86f8417b",
-   "size": 63564
+   "file": ".vercel/output/static/fotos/p_tradicional-v2.jpg",
+   "sha": "d4dce689e4738c7dfb462cdc6da06136201c64a9",
+   "size": 108261
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -58,9 +58,9 @@
    "size": 141970
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "d52e2a6a9a671d67920ddf807fa0d15381f4e5b3",
-   "size": 200756
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "67abc3d811de28937f2e4f665cba283f36961be0",
+   "size": 403400
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -79,8 +79,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "cd4a0add1ba98c578e787523afa3f1e0bb5f8a2d",
-   "size": 168554
+   "sha": "9ce4d599597b117ff5bb4de8299c1a6fe6a3d233",
+   "size": 168547
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,7 +94,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "6b7107070b5390ed5fcbcf162557e54dd18fa6ed",
+   "sha": "6c8c26fdb8b037ce25c3b0f3963ade5006b90432",
    "size": 193807
   },
   {
@@ -104,7 +104,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "6f4ffae650bd35fb90d6ad43f832f645a549a6da",
+   "sha": "85cd75b29a76deb5abddf90db6e33cb7570157c5",
    "size": 1041
   }
  ]

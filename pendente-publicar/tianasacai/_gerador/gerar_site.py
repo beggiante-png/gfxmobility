@@ -29,7 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,855),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,1012),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 C3='Açaí na garrafa · 300 ml'
@@ -38,8 +38,8 @@ S3=[('tradicional','Açaí Tradicional','Açaí tradicional, cremoso e cheio de 
 PROD=[dict(k=k,n=n+' · 300 ml',p=18.0,c=C3,d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,d in S3]
 def foto(chave,f):
     from PIL import ImageFilter as _IF
-    c=Image.open(H+'/fontes/t_%s.png'%chave).convert('RGB').resize((700,1240),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    c=Image.open(H+'/fontes/t_%s.png'%chave).convert('RGB');_w,_h=c.size;c=c.crop(((_w-_h)//2,0,(_w-_h)//2+_h,_h)).resize((800,800),Image.LANCZOS).filter(_IF.UnsharpMask(radius=1.5,percent=50,threshold=2))
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['k']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -58,7 +58,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí cremoso na garrafa de 300 ml: tradicional, com banana e com morango. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Açaí cremoso na garrafa</h2>'),
       ('<span>Loja delivery</span>','<span>Rio de Janeiro - RJ</span>'),('Loja delivery','Rio de Janeiro - RJ'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Tiana’s Açaiteria serve açaí cremoso na garrafa de 300 ml, por R$ 18,00, nos sabores tradicional, com banana e com morango. Muito sabor em cada garrafa! Atendemos todos os dias, das 13h às 22h, com delivery, no Rio de Janeiro. Peça pelo site.</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
@@ -80,7 +80,7 @@ s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div 
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
 s=prefixo(textos(s));s=s.replace('tia-v1','tia-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','2288/1088').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:700/1240!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:1!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
@@ -94,7 +94,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('tia-v29','tia-v5').replace('tia-v1','tia-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('tia-v29','tia-v6').replace('tia-v1','tia-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
