@@ -34,28 +34,28 @@
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-1000-v2.jpg",
-   "sha": "5c76f55a20afc6b640a3984d764223fd114ef487",
-   "size": 244429
+   "sha": "df12fde737571d63c00f2fbfc51a76d91ab32e30",
+   "size": 208979
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-200-v2.jpg",
-   "sha": "5140eb55ad5f478f0badfd710cde3d2b5ec47ac0",
-   "size": 139416
+   "sha": "388577e606193d2dcb4609d50aeeed26c0dcb6b5",
+   "size": 119985
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-300-v2.jpg",
-   "sha": "7c77aebb60fd38912e96b683272496a18a8b4f8d",
-   "size": 159879
+   "sha": "b5839af2fe4fc1e8fe10275e9fde8d4c36d38600",
+   "size": 113965
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-400-v2.jpg",
-   "sha": "22a87cad334fe0e9111cb9ac7b729ab9bc4782f4",
-   "size": 175089
+   "sha": "5b6745f4aa4c7b803c5c6ac54a30a382e816298e",
+   "size": 139984
   },
   {
    "file": ".vercel/output/static/fotos/p_copo-500-v2.jpg",
-   "sha": "ac9eebbc637fd0c1ce7fcec81a5ee14b9b73d5af",
-   "size": 195507
+   "sha": "d3dfb0f0ad3903a661974c5cc7df58feafebee50",
+   "size": 193950
   },
   {
    "file": ".vercel/output/static/fotos/p_g-maracuja-v2.jpg",
@@ -89,8 +89,8 @@
   },
   {
    "file": ".vercel/output/static/fotos/topo-v2.jpg",
-   "sha": "7c0e89bede4fbf14624d09ed5b32462b985dace5",
-   "size": 435974
+   "sha": "f91b643807f782a744537d9f76540a3f25d7b218",
+   "size": 392719
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -109,7 +109,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "3278fc012bf8c2011163c2cbb5cf73a74e58e79a",
+   "sha": "ea192432bcaf1fcb5885f1e17033694705e50aab",
    "size": 182787
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "b5a20fe650b04331c5051ab2f2c37f6dcf950950",
+   "sha": "a37b692ba833eac88ab1d9f45b6c7e66d34e5dfd",
    "size": 1041
   }
  ]
