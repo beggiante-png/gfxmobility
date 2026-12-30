@@ -41,7 +41,7 @@ def _topo():
     d.text((110,600),'AÇAÍ NA GARRAFA',font=fn('InterDisplay-Black.otf',92),fill=GOLD)
     d.text((112,712),'300 ml e 500 ml',font=fn('Inter-ExtraBold.otf',56),fill=CRE)
     d.text((112,800),'Sabor, cremosidade e qualidade em cada garrafa!',font=fn('Inter-Medium.otf',34),fill=(222,205,245))
-    B.convert('RGB').save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+    Image.open(H+'/fontes/banner_real.jpg').convert('RGB').resize((1800,856),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=90,optimize=True)
 _topo()
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
@@ -81,7 +81,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 300 ml e 500 ml, em vários sabores. Escolha o seu e peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sabor, cremosidade e qualidade em cada garrafa!</h2>'),
       ('<span>Loja delivery</span>','<span>Colatina - ES</span>'),('Loja delivery','Colatina - ES'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí D&amp;G serve açaí na garrafa 100% sabor, em Colatina - ES. Escolha entre as garrafas de 300 ml e de 500 ml, em sabores como tradicional, morango, musse de maracujá, creme de Ninho, creme de paçoca, Nutella e Ovomaltine. Faça o seu pedido no conforto da sua casa!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
@@ -102,7 +102,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('dgc-v1','dgc-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('dgc-v1','dgc-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2288/1088!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2288/1088!important}}</style>',1)
 s=s.replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -117,7 +117,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dgc-v29','dgc-v31').replace('dgc-v29','dgc-v32').replace('dgc-v1','dgc-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dgc-v29','dgc-v33').replace('dgc-v29','dgc-v33').replace('dgc-v1','dgc-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
