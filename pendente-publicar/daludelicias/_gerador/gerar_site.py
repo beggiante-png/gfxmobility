@@ -38,9 +38,10 @@ def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':
 CA='Açaí na garrafa';CM='Mousse na garrafa'
 GAR=[('g-acai-maracuja','Açaí com Maracujá','Açaí na garrafa com maracujá.',CA),('g-acai-ninho-nutella','Açaí com Ninho e Nutella','Açaí na garrafa com creme de ninho e Nutella.',CA),('g-acai-morango','Açaí com Morango','Açaí na garrafa com morango.',CA),('g-acai-leite-condensado','Açaí com Leite Condensado','Açaí na garrafa com leite condensado.',CA),('g-acai-pacoca','Açaí com Paçoca','Açaí na garrafa com paçoca.',CA),('g-mousse-maracuja','Mousse de Maracujá','Mousse de maracujá cremoso, na garrafa.',CM),('g-mousse-morango','Mousse de Morango','Mousse de morango cremoso, na garrafa.',CM),('g-mousse-limao-avela','Mousse de Limão com Avelã','Mousse de limão com creme de avelã, na garrafa.',CM)]
 PROD=[dict(k=k,n=n,p=18.0,c=c,d=d,o=[],av=True) for k,n,d,c in GAR]
-# shakes no copo (fotos do dono); preço R$ 20,00 PROVISÓRIO, tamanho e descrição por confirmar
+# shakes no copo (fotos do dono); preços do dono: 300 ml R$ 18,90 e 400 ml R$ 22,90
 CS='Shakes no copo'
-PROD+=[dict(k='c-nuteludo',n='Nuteludo',p=20.0,c=CS,d='Açaí com Nutella e crocante por cima.',o=[],av=True),dict(k='c-nutelinho',n='Nutelinho',p=20.0,c=CS,d='Nutella com creme de ninho e açaí.',o=[],av=True),dict(k='c-super-ninho',n='Super Ninho',p=20.0,c=CS,d='Creme de ninho com açaí e ninho por cima.',o=[],av=True)]
+SH=[('c-nuteludo','Nutelludo','Açaí com Nutella e crocante por cima.'),('c-nutelinho','Nutelinho','Nutella com creme de ninho e açaí.'),('c-super-ninho','Super Ninho','Creme de ninho com açaí e ninho por cima.')]
+PROD+=[dict(k=k,n=n+' · %d ml'%ml,p=pr,c=CS,d=d+' Copo de %d ml.'%ml,o=[],av=True) for ml,pr in ((300,18.9),(400,22.9)) for k,n,d in SH]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -96,7 +97,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('dlu-v4','dlu-v4');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('dlu-v5','dlu-v5');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -111,7 +112,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dlu-v49','dlu-v4').replace('dlu-v49','dlu-v4').replace('dlu-v49','dlu-v4').replace('dlu-v4','dlu-v4');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dlu-v59','dlu-v5').replace('dlu-v59','dlu-v5').replace('dlu-v59','dlu-v5').replace('dlu-v5','dlu-v5');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
