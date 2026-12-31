@@ -33,59 +33,59 @@
    "size": 501402
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-casadinho-v1.jpg",
-   "sha": "e42d0aa0fd87d4420bc1d4411d5f4e9a30a40520",
-   "size": 160363
+   "file": ".vercel/output/static/fotos/p_g-casadinho-v2.jpg",
+   "sha": "0576891bd5109b7af728cf761398b8f247b8da90",
+   "size": 173174
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-leitinho-zero-v1.jpg",
-   "sha": "fa0e8b2422df4a7c5b3556168faeb31f3a3b9494",
-   "size": 137243
+   "file": ".vercel/output/static/fotos/p_g-leitinho-zero-v2.jpg",
+   "sha": "95194d1e19f2bfa13df423d883c4eb9a91fff516",
+   "size": 141929
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-geleia-v1.jpg",
-   "sha": "8def68b7837d2d8b9da26bf11e335e952e55f0ea",
-   "size": 168454
+   "file": ".vercel/output/static/fotos/p_g-maracuja-geleia-v2.jpg",
+   "sha": "c32d49df0fc5be8ec35e79271627e8b3b83f47d7",
+   "size": 183150
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-nutella-v1.jpg",
-   "sha": "5a4e3db37965203097e4612c1c79ac04ba168c49",
-   "size": 173336
+   "file": ".vercel/output/static/fotos/p_g-maracuja-nutella-v2.jpg",
+   "sha": "101aef575a56950d056f5c789ff7b2a95e655cdf",
+   "size": 183493
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-zero-v1.jpg",
-   "sha": "db152d9bd6741fa806438c4cf523ff49a052877c",
-   "size": 160601
+   "file": ".vercel/output/static/fotos/p_g-maracuja-zero-v2.jpg",
+   "sha": "03227cde01cfbdd0a88b212473ca56cd7180d565",
+   "size": 160985
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-morango-geleia-v1.jpg",
-   "sha": "8f00348b8da040fdd0cb0626cf0462228e1daa42",
-   "size": 177020
+   "file": ".vercel/output/static/fotos/p_g-morango-geleia-v2.jpg",
+   "sha": "0c7f9312a754f6e044d11b5b7406609ea374fcc3",
+   "size": 181375
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v1.jpg",
-   "sha": "3011d791fdeed71a90b267cd5ffad793287aef73",
-   "size": 169509
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v2.jpg",
+   "sha": "c790eea2cc7fd95e67e2dfb518e6db0f01a60690",
+   "size": 175137
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-v1.jpg",
-   "sha": "6d486895ad16bc7d842fe9afe695224f2bdeb13a",
-   "size": 154686
+   "file": ".vercel/output/static/fotos/p_g-ninho-v2.jpg",
+   "sha": "6de47b3964fb031b24e23486f99b4c7ee3b315c2",
+   "size": 164861
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-pacoca-v1.jpg",
-   "sha": "567f15e47270cb16f0da3d5a9c311efdc98c3622",
-   "size": 160363
+   "file": ".vercel/output/static/fotos/p_g-pacoca-v2.jpg",
+   "sha": "b16255b3a6b1358f70bcf80d603830254060ba63",
+   "size": 172859
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-whey-acai-v1.jpg",
-   "sha": "dca3ada8be24afecd675bf235903c036d619d6d1",
-   "size": 133428
+   "file": ".vercel/output/static/fotos/p_g-whey-acai-v2.jpg",
+   "sha": "6e8cd80db294874441d85722ede2ab75dbc397b4",
+   "size": 137820
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-whey-maracuja-v1.jpg",
-   "sha": "525028272e503e5b28f2e5c84de67abec861e0be",
-   "size": 147433
+   "file": ".vercel/output/static/fotos/p_g-whey-maracuja-v2.jpg",
+   "sha": "2aab0a800070ffb676bb4f4ca1cc1d5a2b9777b9",
+   "size": 150831
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -119,7 +119,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "fcd014285898a5d8408489b1581a7506192bad74",
+   "sha": "1729b269a2181016eb304536b21fefafa67968fd",
    "size": 179764
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5d5d8fa2402ad0809ce5d11abea7bfd0127cda2c",
+   "sha": "aeea0f238f2dc4b0a4ba16d38bd1a2c3502993f7",
    "size": 197609
   },
   {
@@ -144,7 +144,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "37dbaac0699d049de455fc87fb8d239428298ac4",
+   "sha": "dc7ee1a91f01c865b774a5410dfa0db132f4f767",
    "size": 1041
   }
  ]
