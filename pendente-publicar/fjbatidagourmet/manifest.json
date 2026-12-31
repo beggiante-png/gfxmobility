@@ -33,22 +33,22 @@
    "size": 392405
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-combo-v2.jpg",
-   "sha": "5228491ec0a14cec89652011848611eb01558801",
-   "size": 211075
+   "file": ".vercel/output/static/fotos/p_g-combo-v3.jpg",
+   "sha": "8abe73f441ed0c422fe4f196be96718d08a8e234",
+   "size": 434105
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-limao-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-limao-v3.jpg",
    "sha": "f34ec9a7a8baec37781730e678c0d1434611d632",
    "size": 243848
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-maracuja-v3.jpg",
    "sha": "be375a45aca06fe303932e0767b3519d99cd4e2f",
    "size": 228738
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-morango-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-morango-v3.jpg",
    "sha": "5cd6d22448816c806b9c49df56a5700e68dd44ec",
    "size": 258891
   },
@@ -84,7 +84,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "87672ac47932b394f8008db5b32bfb457acbad18",
+   "sha": "b4e69047d6c2282c1328df96a8336b92371d5f65",
    "size": 170406
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "26d63cb6243902edef3433e6c87c33292b9ee7cf",
+   "sha": "467d644d39909bcd0de7e398ac4bbaab7f4c2a90",
    "size": 194547
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "674c99b627b02ff69678e9b0d693e759f178f0cc",
+   "sha": "3350724e6e18b90ce6f7453beee8aa5c5051f3da",
    "size": 1042
   }
  ]
