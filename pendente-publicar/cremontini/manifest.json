@@ -1,0 +1,151 @@
+{
+ "name": "cremontini",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "72c5a9812ee3247c7faa7bd91347453e1c67f44b",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "72c5a9812ee3247c7faa7bd91347453e1c67f44b",
+   "size": 344
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "5d1a754638041aec711fb802423190995f028a58",
+   "size": 179673
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "a643c7374b3420962284b2779d0e091aea8e8cb7",
+   "size": 185791
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "3a248f3e37c8a1b46b73b4358fc847c76f996137",
+   "size": 501402
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-casadinho-v1.jpg",
+   "sha": "e42d0aa0fd87d4420bc1d4411d5f4e9a30a40520",
+   "size": 160363
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-leitinho-zero-v1.jpg",
+   "sha": "fa0e8b2422df4a7c5b3556168faeb31f3a3b9494",
+   "size": 137243
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-maracuja-geleia-v1.jpg",
+   "sha": "8def68b7837d2d8b9da26bf11e335e952e55f0ea",
+   "size": 168454
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-maracuja-nutella-v1.jpg",
+   "sha": "5a4e3db37965203097e4612c1c79ac04ba168c49",
+   "size": 173336
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-maracuja-zero-v1.jpg",
+   "sha": "db152d9bd6741fa806438c4cf523ff49a052877c",
+   "size": 160601
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-morango-geleia-v1.jpg",
+   "sha": "8f00348b8da040fdd0cb0626cf0462228e1daa42",
+   "size": 177020
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-nutella-v1.jpg",
+   "sha": "3011d791fdeed71a90b267cd5ffad793287aef73",
+   "size": 169509
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-v1.jpg",
+   "sha": "6d486895ad16bc7d842fe9afe695224f2bdeb13a",
+   "size": 154686
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-pacoca-v1.jpg",
+   "sha": "567f15e47270cb16f0da3d5a9c311efdc98c3622",
+   "size": 160363
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-whey-acai-v1.jpg",
+   "sha": "dca3ada8be24afecd675bf235903c036d619d6d1",
+   "size": 133428
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-whey-maracuja-v1.jpg",
+   "sha": "525028272e503e5b28f2e5c84de67abec861e0be",
+   "size": 147433
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "d3732e0b339c25870037b7288c64a3f3c6fc50ce",
+   "size": 112052
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "6f178f18016bc66a29af9272071f7be74e2b6e85",
+   "size": 163448
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "af69fda3b2216ce0bedce8724f2cdccfc17829d7",
+   "size": 464796
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "b2f4186287542c3e27f281c008c24151fe3330aa",
+   "size": 66907
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "f8187fd7473685603d06d7a99f0e6bd98a738746",
+   "size": 381124
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "348f92b1381b001a25d24690816ae3c6b58c79b4",
+   "size": 231284
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "fcd014285898a5d8408489b1581a7506192bad74",
+   "size": 179764
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "7d573ed047cdb41457bbe95476c6ec39a7ca4400",
+   "size": 755
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "e07a89da1a73d53c3681781fa54c03e5629f0716",
+   "size": 1197
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "5d5d8fa2402ad0809ce5d11abea7bfd0127cda2c",
+   "size": 197609
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "a9a2da43af31a2e4a21304346f91893a8f206179",
+   "size": 724
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "37dbaac0699d049de455fc87fb8d239428298ac4",
+   "size": 1041
+  }
+ ]
+}
