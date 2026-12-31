@@ -33,6 +33,21 @@
    "size": 268651
   },
   {
+   "file": ".vercel/output/static/fotos/p_c-nutelinho-v1.jpg",
+   "sha": "038cef28c441d85467d944e86b4e080d2a2acf49",
+   "size": 343544
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c-nuteludo-v1.jpg",
+   "sha": "44153189b69a6ad5a57f411f6c882f3183c824f5",
+   "size": 351414
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c-super-ninho-v1.jpg",
+   "sha": "1adfc861c90330db57acceb6e553b5072b0babb8",
+   "size": 304104
+  },
+  {
    "file": ".vercel/output/static/fotos/p_g-acai-leite-condensado-v1.jpg",
    "sha": "16b169906f96af48e0b6610e8ff8313320bf596d",
    "size": 188884
@@ -83,9 +98,9 @@
    "size": 77915
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "3d36904f252313b0aba77b8711a90cc4b4fab667",
-   "size": 194396
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "e40e4ac9c888cd60ff02be8b13417bbeb377c213",
+   "size": 414730
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -104,8 +119,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "ff27a5c54ea15f604d478bcc186a03b6f88df086",
-   "size": 174664
+   "sha": "4e53f623b2a4c00c0dccd257da351788373db458",
+   "size": 178095
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -119,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "a2977eff1c3d11f4d7ea8759a1814a269ff2e306",
-   "size": 195780
+   "sha": "f839e84eb1b608fc7d86afa1f614412dd3b0ce7c",
+   "size": 196945
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -129,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "0080aeccc689dce0350b7f43a3f5e12866d47bbd",
-   "size": 1041
+   "sha": "77e922106ad85834d78c29bb3da36f0431aa66d5",
+   "size": 1042
   }
  ]
 }

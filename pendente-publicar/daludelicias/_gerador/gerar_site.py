@@ -29,7 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
@@ -38,6 +38,9 @@ def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':
 CA='Açaí na garrafa';CM='Mousse na garrafa'
 GAR=[('g-acai-maracuja','Açaí com Maracujá','Açaí na garrafa com maracujá.',CA),('g-acai-ninho-nutella','Açaí com Ninho e Nutella','Açaí na garrafa com creme de ninho e Nutella.',CA),('g-acai-morango','Açaí com Morango','Açaí na garrafa com morango.',CA),('g-acai-leite-condensado','Açaí com Leite Condensado','Açaí na garrafa com leite condensado.',CA),('g-acai-pacoca','Açaí com Paçoca','Açaí na garrafa com paçoca.',CA),('g-mousse-maracuja','Mousse de Maracujá','Mousse de maracujá cremoso, na garrafa.',CM),('g-mousse-morango','Mousse de Morango','Mousse de morango cremoso, na garrafa.',CM),('g-mousse-limao-avela','Mousse de Limão com Avelã','Mousse de limão com creme de avelã, na garrafa.',CM)]
 PROD=[dict(k=k,n=n,p=18.0,c=c,d=d,o=[],av=True) for k,n,d,c in GAR]
+# shakes no copo (fotos do dono); preço R$ 20,00 PROVISÓRIO, tamanho e descrição por confirmar
+CS='Shakes no copo'
+PROD+=[dict(k='c-nuteludo',n='Nuteludo',p=20.0,c=CS,d='Açaí com Nutella e crocante por cima.',o=[],av=True),dict(k='c-nutelinho',n='Nutelinho',p=20.0,c=CS,d='Nutella com creme de ninho e açaí.',o=[],av=True),dict(k='c-super-ninho',n='Super Ninho',p=20.0,c=CS,d='Creme de ninho com açaí e ninho por cima.',o=[],av=True)]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -72,7 +75,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Shakes, açaí e mousses irresistíveis na garrafa. Delivery no Xique-Xique, em Caruaru. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Sabor e cremosidade</h2>'),
       ('<span>Loja delivery</span>','<span>Xique-Xique, Caruaru - PE</span>'),('Loja delivery','Xique-Xique, Caruaru - PE'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Dalu Delícias é uma experiência de sabor e cremosidade: shakes, açaí e mousses irresistíveis na garrafa, como açaí com maracujá, com ninho e Nutella, com morango, com leite condensado e com paçoca, e mousses de maracujá, morango e limão com avelã. Delivery no bairro Xique-Xique, em Caruaru, Pernambuco. Funcionamos de terça a sexta, das 13h às 21h, e aos sábados e domingos, das 11h às 21h. Segundas-feiras fechado. Peça a sua Dalu pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
@@ -93,7 +96,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('dlu-v1','dlu-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('dlu-v3','dlu-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -108,7 +111,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dlu-v29','dlu-v1').replace('dlu-v29','dlu-v3').replace('dlu-v29','dlu-v3').replace('dlu-v1','dlu-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dlu-v39','dlu-v3').replace('dlu-v39','dlu-v3').replace('dlu-v39','dlu-v3').replace('dlu-v3','dlu-v3');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
