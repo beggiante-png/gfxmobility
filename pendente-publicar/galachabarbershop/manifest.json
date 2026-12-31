@@ -1,211 +1,216 @@
 {
-  "name": "galachabarbershop",
-  "project": "prj_Abhwmxwh3Y9UxAtNCtEXdIAa4JMY",
-  "files": [
-    {
-      "file": "img/apple-touch-icon.png",
-      "sha": "e5e6f9fca10c0f201868443b2c3961634e1f344e",
-      "size": 38503
-    },
-    {
-      "file": "img/bg.jpg",
-      "sha": "e1270e5495aaf6853cb109622b1d4961822c86a1",
-      "size": 66145
-    },
-    {
-      "file": "img/cortes/jaca-curtinho.jpg",
-      "sha": "ed7657451ce8279990166a7bbbf1f5013ee67742",
-      "size": 71693
-    },
-    {
-      "file": "img/g01.jpg",
-      "sha": "cbc119b970682b40d1cb15ab9b1cdaf62ad94313",
-      "size": 91986
-    },
-    {
-      "file": "img/g02.jpg",
-      "sha": "54749ce324dcd868b7d34016f8fd8c1584459d35",
-      "size": 111113
-    },
-    {
-      "file": "img/g03.jpg",
-      "sha": "d8931a5c24fbe9aedf3bc5bf731f1b7086fe5e48",
-      "size": 111747
-    },
-    {
-      "file": "img/g04.jpg",
-      "sha": "c8e72f7ae5f15c696f926c9afd7f65e1708661f1",
-      "size": 138867
-    },
-    {
-      "file": "img/g05.jpg",
-      "sha": "d4920efd8363fd97e54a521a264c89cc783890c0",
-      "size": 190131
-    },
-    {
-      "file": "img/g06.jpg",
-      "sha": "a83f95f11bd9e355f0aea1acad17b486048dcad1",
-      "size": 162875
-    },
-    {
-      "file": "img/g07.jpg",
-      "sha": "2b275cb587966dfb1f5683e6ff48c80785bfea80",
-      "size": 119880
-    },
-    {
-      "file": "img/g08.jpg",
-      "sha": "7c6e13646925dc0ab0b47c025f7d9a47449854e6",
-      "size": 153758
-    },
-    {
-      "file": "img/g09.jpg",
-      "sha": "8f0718b2fbba62d23fd52cc2b1f0c33bd0d1adaf",
-      "size": 138312
-    },
-    {
-      "file": "img/icon-192.png",
-      "sha": "95a09fc0cc5795be096b144736a9553500f7e3a2",
-      "size": 42731
-    },
-    {
-      "file": "img/og.jpg",
-      "sha": "9229dadcf9f30fade1d7cf4d1a0a269409531c3f",
-      "size": 124302
-    },
-    {
-      "file": "img/perfil.jpg",
-      "sha": "fc5c8ff1e066427edfba9ef44ba8964f3b34faf7",
-      "size": 44926
-    },
-    {
-      "file": "img/a01.jpg",
-      "sha": "a65c9939c5dd25ea60cc910ccd8d988c66b6b04a",
-      "size": 82971
-    },
-    {
-      "file": "img/a02.jpg",
-      "sha": "bb3f22ce635b308fe7921e55d7a2eb16a904f438",
-      "size": 78185
-    },
-    {
-      "file": "img/a03.jpg",
-      "sha": "0be55ff3ef78cbc9fe8557b1dc9004a04c8d89c6",
-      "size": 86540
-    },
-    {
-      "file": "img/a04.jpg",
-      "sha": "076cbe7c8d0a44aaa52a942eefebf6f7d3dbdb6e",
-      "size": 101169
-    },
-    {
-      "file": "img/a05.jpg",
-      "sha": "7595c23ff46b1df25b13c68fcdc3d7e10f9f78d7",
-      "size": 100510
-    },
-    {
-      "file": "img/a06.jpg",
-      "sha": "c4a1f26fdc72d9a79dfba432c98c82ea0afc4ff8",
-      "size": 64799
-    },
-    {
-      "file": "img/a07.jpg",
-      "sha": "8c9f782c0c11199ea6ae93d22c64a7d6c06dc0a2",
-      "size": 82562
-    },
-    {
-      "file": "img/a08.jpg",
-      "sha": "1d76f11f5953a6e56ac4e013d9afb33290bbed49",
-      "size": 92042
-    },
-    {
-      "file": "img/a09.jpg",
-      "sha": "8589d30b5e36ab8bd6a658498ba62d81a59adc7a",
-      "size": 96272
-    },
-    {
-      "file": "img/b01.jpg",
-      "sha": "5c8ce0c48cfba9fc129546d839c086a0390d3e50",
-      "size": 154188
-    },
-    {
-      "file": "img/b02.jpg",
-      "sha": "9b921db3dd84b5e20beda69ec50a418806bd9764",
-      "size": 123040
-    },
-    {
-      "file": "img/b03.jpg",
-      "sha": "f68dce6f25979b39aae9ae0d010919f0ce97da6c",
-      "size": 132322
-    },
-    {
-      "file": "img/b04.jpg",
-      "sha": "c4f285f66bae17edbee85ca451cb42cb39110e64",
-      "size": 122962
-    },
-    {
-      "file": "img/b05.jpg",
-      "sha": "840c0954bd6aad7e20a6c7e3531a416702c9b116",
-      "size": 126707
-    },
-    {
-      "file": "img/b06.jpg",
-      "sha": "99f80cad1a7642f6a0e170813fbc1e07ea91a967",
-      "size": 219874
-    },
-    {
-      "file": "img/c01.jpg",
-      "sha": "11bb60d1da500797cbbb6769beb9c6716846b95f",
-      "size": 68175
-    },
-    {
-      "file": "img/c02.jpg",
-      "sha": "88d5ea5e798e7581e0cb16a99d440360d0dac17d",
-      "size": 93695
-    },
-    {
-      "file": "img/c03.jpg",
-      "sha": "8dfef210d00d57a50a2beb5705b8f00de0475dd8",
-      "size": 101444
-    },
-    {
-      "file": "img/c04.jpg",
-      "sha": "e248d02fa46bb91bad4abd522eadc9bb24bc7c9e",
-      "size": 98473
-    },
-    {
-      "file": "img/c05.jpg",
-      "sha": "d3604f156eb639c09a19b11a51f49cce852ab57c",
-      "size": 174679
-    },
-    {
-      "file": "img/c06.jpg",
-      "sha": "3e6443470c349d947883ccb335fd44a4bdfa75f3",
-      "size": 104597
-    },
-    {
-      "file": "img/c07.jpg",
-      "sha": "08c1ab11f2288c7c40eade8efdf15a8dd1ed2fc4",
-      "size": 39191
-    },
-    {
-      "file": "img/c08.jpg",
-      "sha": "2bb1208a21d6eae338db9ef4bd13bbe0ac8c3ff4",
-      "size": 80739
-    },
-    {
-      "file": "img/ambiente.jpg",
-      "sha": "f0d0133b2c472fd88f845716a07c5eaf1df390b7",
-      "size": 222724
-    },
-    {
-      "file": "index.html",
-      "sha": "2e7db44b435ebb7465a3122618f1967d96a4aa25",
-      "size": 40784
-    },
-    {
-      "file": "painel.html",
-      "sha": "6df56c064a498f2b950f9623ff4ee1c0a88876eb",
-      "size": 80147
-    }
-  ]
+ "name": "galachabarbershop",
+ "project": "prj_Abhwmxwh3Y9UxAtNCtEXdIAa4JMY",
+ "files": [
+  {
+   "file": "img/a01.jpg",
+   "sha": "a65c9939c5dd25ea60cc910ccd8d988c66b6b04a",
+   "size": 82971
+  },
+  {
+   "file": "img/a02.jpg",
+   "sha": "bb3f22ce635b308fe7921e55d7a2eb16a904f438",
+   "size": 78185
+  },
+  {
+   "file": "img/a03.jpg",
+   "sha": "0be55ff3ef78cbc9fe8557b1dc9004a04c8d89c6",
+   "size": 86540
+  },
+  {
+   "file": "img/a04.jpg",
+   "sha": "076cbe7c8d0a44aaa52a942eefebf6f7d3dbdb6e",
+   "size": 101169
+  },
+  {
+   "file": "img/a05.jpg",
+   "sha": "7595c23ff46b1df25b13c68fcdc3d7e10f9f78d7",
+   "size": 100510
+  },
+  {
+   "file": "img/a06.jpg",
+   "sha": "c4a1f26fdc72d9a79dfba432c98c82ea0afc4ff8",
+   "size": 64799
+  },
+  {
+   "file": "img/a07.jpg",
+   "sha": "8c9f782c0c11199ea6ae93d22c64a7d6c06dc0a2",
+   "size": 82562
+  },
+  {
+   "file": "img/a08.jpg",
+   "sha": "1d76f11f5953a6e56ac4e013d9afb33290bbed49",
+   "size": 92042
+  },
+  {
+   "file": "img/a09.jpg",
+   "sha": "8589d30b5e36ab8bd6a658498ba62d81a59adc7a",
+   "size": 96272
+  },
+  {
+   "file": "img/ambiente.jpg",
+   "sha": "f0d0133b2c472fd88f845716a07c5eaf1df390b7",
+   "size": 222724
+  },
+  {
+   "file": "img/apple-touch-icon.png",
+   "sha": "e5e6f9fca10c0f201868443b2c3961634e1f344e",
+   "size": 38503
+  },
+  {
+   "file": "img/b01.jpg",
+   "sha": "5c8ce0c48cfba9fc129546d839c086a0390d3e50",
+   "size": 154188
+  },
+  {
+   "file": "img/b02.jpg",
+   "sha": "9b921db3dd84b5e20beda69ec50a418806bd9764",
+   "size": 123040
+  },
+  {
+   "file": "img/b03.jpg",
+   "sha": "f68dce6f25979b39aae9ae0d010919f0ce97da6c",
+   "size": 132322
+  },
+  {
+   "file": "img/b04.jpg",
+   "sha": "c4f285f66bae17edbee85ca451cb42cb39110e64",
+   "size": 122962
+  },
+  {
+   "file": "img/b05.jpg",
+   "sha": "840c0954bd6aad7e20a6c7e3531a416702c9b116",
+   "size": 126707
+  },
+  {
+   "file": "img/b06.jpg",
+   "sha": "99f80cad1a7642f6a0e170813fbc1e07ea91a967",
+   "size": 219874
+  },
+  {
+   "file": "img/bg.jpg",
+   "sha": "e1270e5495aaf6853cb109622b1d4961822c86a1",
+   "size": 66145
+  },
+  {
+   "file": "img/c01.jpg",
+   "sha": "11bb60d1da500797cbbb6769beb9c6716846b95f",
+   "size": 68175
+  },
+  {
+   "file": "img/c02.jpg",
+   "sha": "88d5ea5e798e7581e0cb16a99d440360d0dac17d",
+   "size": 93695
+  },
+  {
+   "file": "img/c03.jpg",
+   "sha": "8dfef210d00d57a50a2beb5705b8f00de0475dd8",
+   "size": 101444
+  },
+  {
+   "file": "img/c04.jpg",
+   "sha": "e248d02fa46bb91bad4abd522eadc9bb24bc7c9e",
+   "size": 98473
+  },
+  {
+   "file": "img/c05.jpg",
+   "sha": "d3604f156eb639c09a19b11a51f49cce852ab57c",
+   "size": 174679
+  },
+  {
+   "file": "img/c06.jpg",
+   "sha": "3e6443470c349d947883ccb335fd44a4bdfa75f3",
+   "size": 104597
+  },
+  {
+   "file": "img/c07.jpg",
+   "sha": "08c1ab11f2288c7c40eade8efdf15a8dd1ed2fc4",
+   "size": 39191
+  },
+  {
+   "file": "img/c08.jpg",
+   "sha": "2bb1208a21d6eae338db9ef4bd13bbe0ac8c3ff4",
+   "size": 80739
+  },
+  {
+   "file": "img/cortes/jaca-curtinho.jpg",
+   "sha": "ed7657451ce8279990166a7bbbf1f5013ee67742",
+   "size": 71693
+  },
+  {
+   "file": "img/g01.jpg",
+   "sha": "cbc119b970682b40d1cb15ab9b1cdaf62ad94313",
+   "size": 91986
+  },
+  {
+   "file": "img/g02.jpg",
+   "sha": "54749ce324dcd868b7d34016f8fd8c1584459d35",
+   "size": 111113
+  },
+  {
+   "file": "img/g03.jpg",
+   "sha": "d8931a5c24fbe9aedf3bc5bf731f1b7086fe5e48",
+   "size": 111747
+  },
+  {
+   "file": "img/g04.jpg",
+   "sha": "c8e72f7ae5f15c696f926c9afd7f65e1708661f1",
+   "size": 138867
+  },
+  {
+   "file": "img/g05.jpg",
+   "sha": "d4920efd8363fd97e54a521a264c89cc783890c0",
+   "size": 190131
+  },
+  {
+   "file": "img/g06.jpg",
+   "sha": "a83f95f11bd9e355f0aea1acad17b486048dcad1",
+   "size": 162875
+  },
+  {
+   "file": "img/g07.jpg",
+   "sha": "2b275cb587966dfb1f5683e6ff48c80785bfea80",
+   "size": 119880
+  },
+  {
+   "file": "img/g08.jpg",
+   "sha": "7c6e13646925dc0ab0b47c025f7d9a47449854e6",
+   "size": 153758
+  },
+  {
+   "file": "img/g09.jpg",
+   "sha": "8f0718b2fbba62d23fd52cc2b1f0c33bd0d1adaf",
+   "size": 138312
+  },
+  {
+   "file": "img/icon-192.png",
+   "sha": "95a09fc0cc5795be096b144736a9553500f7e3a2",
+   "size": 42731
+  },
+  {
+   "file": "img/og.jpg",
+   "sha": "9229dadcf9f30fade1d7cf4d1a0a269409531c3f",
+   "size": 124302
+  },
+  {
+   "file": "img/perfil.jpg",
+   "sha": "fc5c8ff1e066427edfba9ef44ba8964f3b34faf7",
+   "size": 44926
+  },
+  {
+   "file": "index.html",
+   "sha": "2e7db44b435ebb7465a3122618f1967d96a4aa25",
+   "size": 40784
+  },
+  {
+   "file": "painel.html",
+   "sha": "d9bf70b8525e3ee1716791afe35af470fe932d2f",
+   "size": 80086
+  },
+  {
+   "file": "supabase-js-2.45.4.js",
+   "sha": "34035ac76d104de8af8faa7d717807d6905f79a8",
+   "size": 110797
+  }
+ ]
 }
