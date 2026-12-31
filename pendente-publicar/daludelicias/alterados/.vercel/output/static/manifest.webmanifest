@@ -1,0 +1,31 @@
+{
+ "name": "Dalu Delícias",
+ "short_name": "Dalu Delícias",
+ "description": "Dalu Delícias: shakes, açaí e mousses na garrafa: uma experiência de sabor e cremosidade. Delivery no Xique-Xique, Caruaru - PE. Terça a sexta, das 13h às 21h; sábado e domingo, das 11h às 21h. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
