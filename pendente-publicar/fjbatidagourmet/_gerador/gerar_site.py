@@ -34,11 +34,11 @@ Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/204
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
 def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':'%s%d'%(i,k),'name':c,'price':pr} for k,(c,pr) in enumerate(ch)]}
-# cardápio do dono (story): 1 unidade R$ 15,00; combo 2 unidades R$ 25,00. Sabores com foto: morango, maracujá e limão com chocolate.
+# cardápio do dono (story): 1 unidade R$ 15,00; combo 2 unidades R$ 25,00. Sabores com foto: morango, maracujá e limão com Nutella.
 CG='Batidinha de mousse na garrafa'
 def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':'%s%d'%(i,k),'name':c,'price':0} for k,c in enumerate(ch)]}
-SAB=['Morango','Maracujá','Limão com chocolate']
-GAR=[('g-morango','Batida de Morango','Batidinha de mousse de morango, refrescante, cremosa e deliciosa. Agite antes de beber!'),('g-maracuja','Batida de Maracujá','Batidinha de mousse de maracujá, refrescante, cremosa e deliciosa. Agite antes de beber!'),('g-limao','Batida de Limão com Chocolate','Batidinha de mousse de limão com chocolate, refrescante, cremosa e deliciosa. Agite antes de beber!')]
+SAB=['Morango','Maracujá','Limão com Nutella']
+GAR=[('g-morango','Batida de Morango','Batidinha de mousse de morango, refrescante, cremosa e deliciosa. Agite antes de beber!'),('g-maracuja','Batida de Maracujá','Batidinha de mousse de maracujá, refrescante, cremosa e deliciosa. Agite antes de beber!'),('g-limao','Batida de Limão com Nutella','Batidinha de mousse de limão com Nutella, refrescante, cremosa e deliciosa. Agite antes de beber!')]
 PROD=[dict(k=k,n=n,p=15.0,c=CG,d=d,o=[],av=True) for k,n,d in GAR]
 PROD+=[dict(k='g-combo',n='Combo 2 unidades',p=25.0,c=CG,d='Leve 2 batidinhas por R$ 25,00! Escolha os dois sabores (pode repetir).',o=[_g('sb','Escolha os 2 sabores',2,2,SAB)],av=True)]
 def _quadrado(c):
@@ -56,7 +56,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((720,1280),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -64,7 +64,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='batidinhas de mousse na garrafa, refrescantes, cremosas e deliciosas, sem álcool: morango, maracujá e limão com chocolate. 1 unidade R$ 15,00 ou 2 por R$ 25,00. Disponível de quinta a domingo. Peça pelo site.'
+DESC='batidinhas de mousse na garrafa, refrescantes, cremosas e deliciosas, sem álcool: morango, maracujá e limão com Nutella. 1 unidade R$ 15,00 ou 2 por R$ 25,00. Disponível de quinta a domingo. Peça pelo site.'
 HORA='Quinta a domingo'
 def tema(s):
     for a,b_ in [('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#8c1d1d;--secondary:#e8b84a;--bg:#2a0b0b;--text:#fdf0e6;--surface:#3d1414;'),
@@ -86,7 +86,7 @@ def textos(s):
       ('<span>Loja delivery</span>','<span>Espírito Santo</span>'),('Loja delivery','Espírito Santo'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A F&amp;J Batida Gourmet faz batidinhas de mousse na garrafa, deliciosas, cremosas e refrescantes, sem álcool: morango, maracujá e limão com chocolate. Cada garrafa custa R$ 15,00, e o combo com 2 unidades sai por R$ 25,00. Disponível de quinta a domingo. Agite antes de beber e peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A F&amp;J Batida Gourmet faz batidinhas de mousse na garrafa, deliciosas, cremosas e refrescantes, sem álcool: morango, maracujá e limão com Nutella. Cada garrafa custa R$ 15,00, e o combo com 2 unidades sai por R$ 25,00. Disponível de quinta a domingo. Agite antes de beber e peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME).replace('Bateu vontade de um açaí?','Bateu vontade de uma batidinha?')
     return tema(s)
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -105,7 +105,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('fjb-v3','fjb-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('fjb-v4','fjb-v4');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -120,7 +120,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fjb-v39','fjb-v3').replace('fjb-v39','fjb-v3').replace('fjb-v39','fjb-v3').replace('fjb-v3','fjb-v3');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fjb-v49','fjb-v4').replace('fjb-v49','fjb-v4').replace('fjb-v49','fjb-v4').replace('fjb-v4','fjb-v4');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
