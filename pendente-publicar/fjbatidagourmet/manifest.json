@@ -33,9 +33,9 @@
    "size": 392405
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-combo-v3.jpg",
-   "sha": "8abe73f441ed0c422fe4f196be96718d08a8e234",
-   "size": 434105
+   "file": ".vercel/output/static/fotos/p_g-combo-v4.jpg",
+   "sha": "b22c568312ee631c2006d462c33680bb58026cca",
+   "size": 283217
   },
   {
    "file": ".vercel/output/static/fotos/p_g-limao-v3.jpg",
@@ -84,8 +84,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "b4e69047d6c2282c1328df96a8336b92371d5f65",
-   "size": 170406
+   "sha": "d7b30821304105851c0b5261e688436b06b013fb",
+   "size": 170533
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -99,7 +99,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "467d644d39909bcd0de7e398ac4bbaab7f4c2a90",
+   "sha": "5b2e08529b492bad2225303708b18b8b53287f97",
    "size": 194547
   },
   {
@@ -109,7 +109,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "3350724e6e18b90ce6f7453beee8aa5c5051f3da",
+   "sha": "ff65e726dbbe6f7ff241be652d79671071dcec79",
    "size": 1042
   }
  ]
