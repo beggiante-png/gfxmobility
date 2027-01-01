@@ -33,9 +33,59 @@
    "size": 252844
   },
   {
+   "file": ".vercel/output/static/fotos/p_g-chocolate-v2.jpg",
+   "sha": "91fc5ec311e6cf7e5ad658cd92c13aaac6e92437",
+   "size": 123999
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-v2.jpg",
+   "sha": "06866f16f92b22a3a73e46937e9124e8a86cb3c7",
+   "size": 129538
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-morango-v2.jpg",
+   "sha": "50c74f704da6d4add1a272b22d57ddf6c1e9b448",
+   "size": 127188
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-v2.jpg",
+   "sha": "cf56e94063ae43340f34aaf67e29979e45ffad1b",
+   "size": 117111
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-v2.jpg",
+   "sha": "3f4a19ae4a82e37e9dfc81529bafe0aa13b8e028",
+   "size": 116057
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "f572bf7b6e0ee16f52dce87c29b09a5a63c3cc05",
    "size": 57660
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_salada-frutas-v2.jpg",
+   "sha": "178f198195afac6719b309961976e3d080d82b34",
+   "size": 141081
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vulcao-branca-v2.jpg",
+   "sha": "f42a0f729f591b7d196488cc3aa982dd6cdf2bf1",
+   "size": 107938
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vulcao-cenoura-v2.jpg",
+   "sha": "287d8ab8cd228a45f30b3ee02fb10b25f12c0067",
+   "size": 144914
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vulcao-chocolate-v2.jpg",
+   "sha": "6ae73b7277e25f114d2a39f2eca4b61482e7d67f",
+   "size": 122881
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_vulcao-milho-v2.jpg",
+   "sha": "71a82e2f416581bcaf1c584653a802f168a950b6",
+   "size": 127637
   },
   {
    "file": ".vercel/output/static/fotos/sobre.jpg",
@@ -43,9 +93,9 @@
    "size": 86588
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "c39b8a2576ddb4ca208655bde9f4879bdf9d7627",
-   "size": 121363
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "413d58429b9f78ea281d95ff692d0466ffe08387",
+   "size": 414159
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -64,8 +114,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "d6e6d0682fe618198004f78c11f2efc96c01570e",
-   "size": 174830
+   "sha": "7875127f709a02f49b28b03c3ebc01d6e188c2dd",
+   "size": 180004
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "a2b839c267f0189d2f0da79c27a269fb264e9f42",
-   "size": 196301
+   "sha": "6ebb0ea67d68cfe81f6ed9691ab963b43415ace8",
+   "size": 198719
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -89,7 +139,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "ef441c42eb7056e9931e73c0173849180e1c4640",
+   "sha": "de904df1413580d04e4cf35bad73b08aae31689c",
    "size": 1041
   }
  ]

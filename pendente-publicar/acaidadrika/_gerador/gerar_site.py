@@ -29,7 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
@@ -41,8 +41,9 @@ MASSA=_g('ms','Escolha a massa',1,1,['Massa branca','Massa chocolate','Massa cen
 RECH=_g('rc','Escolha o recheio',1,1,['Chocolate','Ninho','Morango','Maracujá','Amendoim','Limão','Laranja'])
 GAR=[('g-mousse-maracuja','Açaí com Mousse de Maracujá'),('g-mousse-morango','Açaí com Mousse de Morango'),('g-ninho','Açaí com Leite Ninho'),('g-chocolate','Açaí com Chocolate'),('g-tradicional','Açaí Tradicional')]
 PROD=[dict(k=k,n=n+' · 300 ml',p=20.0,c='Açaí na garrafa · 300 ml',d='Açaí trufado na garrafa de 300 ml. Cremoso, gelado e irresistível.',o=[],av=True) for k,n in GAR]
-PROD+=[dict(k='baby-vulcao',n='Baby Vulcão',p=12.0,c='Baby vulcões',d='Crocante por fora, cremoso por dentro! Escolha a massa e o recheio.',o=[MASSA,RECH],av=True),
- dict(k='salada-frutas',n='Salada de Frutas',p=15.0,c='Salada de frutas',d='Frutas tropicais fresquinhas: mamão, manga, banana, abacaxi, uva e laranja.',o=[],av=True)]
+VUL=[('vulcao-branca','Massa Branca'),('vulcao-chocolate','Massa Chocolate'),('vulcao-cenoura','Massa Cenoura'),('vulcao-milho','Massa Milho')]
+PROD+=[dict(k=k,n='Baby Vulcão · '+n,p=12.0,c='Baby vulcões',d='Crocante por fora, cremoso por dentro! '+n+'. Escolha o recheio.',o=[RECH],av=True) for k,n in VUL]
+PROD+=[dict(k='salada-frutas',n='Salada de Frutas',p=15.0,c='Salada de frutas',d='Frutas tropicais fresquinhas: mamão, manga, banana, abacaxi, uva e laranja.',o=[],av=True)]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -58,7 +59,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -77,7 +78,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa trufado, baby vulcões e salada de frutas. Delivery ou retirada. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Cremoso, gelado e irresistível</h2>'),
       ('<span>Loja delivery</span>','<span>Ouro Preto do Oeste - RO</span>'),('Loja delivery','Ouro Preto do Oeste - RO'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Açaí da Drika faz açaí na garrafa trufado, cremoso, gelado e irresistível, em 300 ml, além de baby vulcões (crocantes por fora, cremosos por dentro) e salada de frutas com frutas tropicais fresquinhas. Fica na Rua Porto Alegre, 065, bairro Bela Floresta, em Ouro Preto do Oeste, Rondônia. Apenas delivery ou retirada, com entregas rápidas. Peça já o seu!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
