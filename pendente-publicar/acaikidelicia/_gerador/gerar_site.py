@@ -3,9 +3,9 @@
 import re,json,os,shutil,uuid,hashlib
 from PIL import Image,ImageDraw,ImageFilter
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/'
-SRC=R+'acaigarrafa/';DST=R+'cardapioquedelicia/';SS=SRC+'alterados/.vercel/output/static/';OUT=DST+'alterados/.vercel/output/static/'
+SRC=R+'acaigarrafa/';DST=R+'acaikidelicia/';SS=SRC+'alterados/.vercel/output/static/';OUT=DST+'alterados/.vercel/output/static/'
 NOME='Ki-Delícia';WA='5585982309329';IG='ki_deliciaacaiesorvete';PFX='kid'
-NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5(NS,'cardapioquedelicia-'+k))
+NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5(NS,'acaikidelicia-'+k))
 # ---------- limpa e copia a base (sem o gerador e sem SQL específico do outro site)
 if os.path.exists(DST+'alterados'):shutil.rmtree(DST+'alterados')
 shutil.copytree(SRC+'alterados',DST+'alterados')
@@ -144,5 +144,5 @@ base=DST+'alterados/';fl=[]
 for root,_,fs in os.walk(base):
     for f in fs:
         fp=os.path.join(root,f);b_=open(fp,'rb').read();fl.append({'file':os.path.relpath(fp,base),'sha':hashlib.sha1(b_).hexdigest(),'size':len(b_)})
-json.dump({'name':'cardapioquedelicia','project':None,'files':sorted(fl,key=lambda x:x['file'])},open(DST+'manifest.json','w'),indent=1)
+json.dump({'name':'acaikidelicia','project':None,'files':sorted(fl,key=lambda x:x['file'])},open(DST+'manifest.json','w'),indent=1)
 print('ok',len(fl),'arquivos |',len(P),'produtos | categorias:',cats)

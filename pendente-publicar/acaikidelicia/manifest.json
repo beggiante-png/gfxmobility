@@ -1,5 +1,5 @@
 {
- "name": "cardapioquedelicia",
+ "name": "acaikidelicia",
  "project": null,
  "files": [
   {
@@ -184,7 +184,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "ae7b4bc6758d3078e6cd64c134edc8ba6685ca24",
+   "sha": "2ba50e7ee7dd18b0a1e36fd8d51724526000d885",
    "size": 197329
   },
   {
@@ -199,7 +199,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "454c234e4ec5bea91da8f9a0431c24adb18a4062",
+   "sha": "e8e8d4c80424f44b15673788d7deb0aa866d3f81",
    "size": 203744
   },
   {
