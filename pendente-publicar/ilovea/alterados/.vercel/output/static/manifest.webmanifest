@@ -1,0 +1,31 @@
+{
+ "name": "I Love Açaí",
+ "short_name": "I Love Açaí",
+ "description": "I Love Açaí: açaí na garrafa de 300 ml (R$ 15,00), 500 ml (R$ 20,00) e 1 litro (R$ 35,00), em sabores tradicionais e especiais. Barra - BA. Todos os dias, com pronta entrega. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
