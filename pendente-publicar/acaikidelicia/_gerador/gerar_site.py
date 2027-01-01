@@ -73,10 +73,10 @@ def foto(chave,f):
         m=Image.new('L',(nw,nh),0);_ID.Draw(m).rectangle((30,30,nw-30,nh),fill=255);m=m.filter(_IF.GaussianBlur(22))
         bg.paste(sm,((W-nw)//2,H-nh),m);return bg
     _cw=_tampa(c);_alvo=86 if chave.endswith('-300') else 115
-    _sc=1.0 if (_cw is None or _cw>140 or _cw<60) else max(0.72,min(1.4,_alvo/_cw))
+    _sc=1.0   # folhas novas já trazem o 300 ml menor que o 500 ml
     c=_ajusta(c,_sc);w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v4.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
