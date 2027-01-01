@@ -1,0 +1,96 @@
+{
+ "name": "kidelicia",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "81d13e725f5abbcf709d9238d50cce2671820519",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "81d13e725f5abbcf709d9238d50cce2671820519",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "03b3042d165548d713233b25b480ccb44847345c",
+   "size": 111000
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "8e15701812092e03fc9cc564523b5671102dbc7f",
+   "size": 104740
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "75d25d6bda029ff2fc32cd68ace1498b5c89b1a2",
+   "size": 283253
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "3f6ff67a147c0f50fd77d02bfc9036275058ea6f",
+   "size": 64051
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "5174f47c8f20ae34be39ed2bd10c7bc855642030",
+   "size": 89879
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v1.jpg",
+   "sha": "5d85b88055ee6feca3d972407fe9bc209d044316",
+   "size": 228537
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "24e116a83a6900ed750a430472cee86fdf1afb0a",
+   "size": 41401
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "4ffe1ad786278ac60a289d45c4f233053357f75f",
+   "size": 213560
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "fae89752e10003f270a46fa9a0caaeea6cbbbc3a",
+   "size": 132700
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "f4e36e157988b26589610e459c5f544d12cd9335",
+   "size": 182852
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "4227d342988eaeb94f7b431337ce065e142675b0",
+   "size": 744
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "b6033f8bbfb498920c8bd64b9e76bb136fb25162",
+   "size": 1198
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "8ffc786f78e4c63740bc44a3f02f82d7055e8dd1",
+   "size": 199903
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "84063fdff157fecc08a6c25f86183626672c118c",
+   "size": 727
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "698cedf34feb274956308936f5bc51a6271f2307",
+   "size": 1041
+  }
+ ]
+}
