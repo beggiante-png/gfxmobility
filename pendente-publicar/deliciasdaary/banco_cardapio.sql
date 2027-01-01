@@ -1,0 +1,2 @@
+-- Delícias da Ary (Cacoal-RO): item genérico provisório Pode rodar mais de uma vez.
+update public.dry_store set products = $j$[{"id": "bcae3450-bab7-58c8-b444-f685e3d7771d", "name": "Açaí cremoso na garrafinha", "description": "Açaí cremoso na garrafinha, com sabores irresistíveis. Fale com a gente pelo WhatsApp para saber os sabores do dia.", "price": 18.0, "category": "Açaí na garrafinha", "image": "fotos/p_logo.jpg", "available": true}]$j$::jsonb, updated_at = now() where id and (products is null or jsonb_array_length(products) = 0);
