@@ -50,8 +50,28 @@ def foto(chave,f):
     src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
+    # 300 ml parece menor que 500 ml: normaliza a largura da tampa (300 ml = 90 px, 500 ml = 125 px, na largura de 426); ancorado na base
+    import numpy as _np
+    from PIL import ImageDraw as _ID
+    def _tampa(t):
+        a=_np.array(t).astype(int);H_,W_,_=a.shape
+        m=(a[:,:,0]>215)&(a[:,:,1]>170)&(a[:,:,2]<70);m[:,:int(W_*.25)]=0;m[:,int(W_*.75):]=0
+        r=_np.where(m.sum(axis=1)>15)[0]
+        if not len(r):return None
+        xs=_np.where(m[r[0]:r[0]+30].any(axis=0))[0];return int(xs.max()-xs.min())
+    def _ajusta(t,sc):
+        W_,H_=t.size
+        if abs(sc-1)<0.02:return t
+        if sc>1:
+            cw,ch=int(W_/sc),int(H_/sc);x=(W_-cw)//2;return t.crop((x,H_-ch,x+cw,H_)).resize((W_,H_),Image.LANCZOS)
+        bg=t.resize((W_,H_)).filter(_IF.GaussianBlur(40));nw,nh=int(W_*sc),int(H_*sc);sm=t.resize((nw,nh),Image.LANCZOS)
+        m=Image.new('L',(nw,nh),0);_ID.Draw(m).rectangle((30,30,nw-30,nh),fill=255);m=m.filter(_IF.GaussianBlur(22))
+        bg.paste(sm,((W_-nw)//2,H_-nh),m);return bg
+    _cw=_tampa(c);_alvo=90 if chave.endswith('-300') else 125
+    _sc=1.0 if (_cw is None or _cw>150 or _cw<60) else max(0.7,min(1.4,_alvo/_cw))
+    c=_ajusta(c,_sc);w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
