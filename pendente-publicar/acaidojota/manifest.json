@@ -38,14 +38,44 @@
    "size": 73490
   },
   {
+   "file": ".vercel/output/static/fotos/p_ninho-300-v2.jpg",
+   "sha": "63533b79f5ff0b2fd73f80c10e7888de8ed0c423",
+   "size": 108083
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-500-v2.jpg",
+   "sha": "9759441edaf84579185cc0503a2753a37d04dc13",
+   "size": 119362
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-300-v2.jpg",
+   "sha": "38e4b196a152d8b1a4b5eac84871dd91e19879ac",
+   "size": 99735
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-500-v2.jpg",
+   "sha": "65d5b943c1fbb480f8d2806778e92c7cd55de360",
+   "size": 124568
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-300-v2.jpg",
+   "sha": "5ad2b82512cecb6f22ba05aa6f9efcd7dc4eb237",
+   "size": 92743
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_tradicional-500-v2.jpg",
+   "sha": "857be7b58b538934bd99b0b33f157c0205d966cc",
+   "size": 118671
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "b69b2d2757a00cb6e6995349389eacd132996797",
    "size": 106072
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "5a6601dd2c10375dac12b91cf9adc3f78cd7f067",
-   "size": 140013
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "4cf18afa839520edc68b698a3ea19d622b2594ce",
+   "size": 430041
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -64,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "0804cc48d440b68de65d34da73c0fd1862969554",
-   "size": 169545
+   "sha": "665bd4f9a69302b5f5628950b983b14207ec61e7",
+   "size": 173214
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "33eccb0a353ac73785790ea356d48d40bf8268b9",
-   "size": 194321
+   "sha": "d11b24138cf43f2d859e800486f55a08fdc4f580",
+   "size": 195244
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -89,7 +119,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "a2144a0f41bc98b1205bb9a2e4533e855a7a5ede",
+   "sha": "06f37b10b1468583d9c117358def3d63b189be5c",
    "size": 1041
   }
  ]
