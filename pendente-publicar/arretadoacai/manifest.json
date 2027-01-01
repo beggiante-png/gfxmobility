@@ -38,14 +38,44 @@
    "size": 114158
   },
   {
+   "file": ".vercel/output/static/fotos/p_mousse-morango-300-v2.jpg",
+   "sha": "ca046e2b8826ff43421cc317913fa266dbe4b585",
+   "size": 99006
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_mousse-morango-500-v2.jpg",
+   "sha": "60b72a39e9e4591f84045ebb58c5a347cb2c0856",
+   "size": 154572
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-300-v2.jpg",
+   "sha": "4be23ecd0bd811fd7095c09aa9c5a3c5cd9a1321",
+   "size": 92300
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-500-v2.jpg",
+   "sha": "41eca5fa615b3013f032f9bac24f58cbf7ef2f9c",
+   "size": 143119
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-300-v2.jpg",
+   "sha": "d08c304748e2ec842d17fc9b9166292bac3a898f",
+   "size": 87522
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_nutella-500-v2.jpg",
+   "sha": "225147fef5f6d9e624907ab25b85c7b968a6c54e",
+   "size": 142424
+  },
+  {
    "file": ".vercel/output/static/fotos/sobre.jpg",
    "sha": "820b3b7aebf8820e91564f45f46309a48427c743",
    "size": 164683
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "4e8ad9ad5fa3524c2b80faaa6f1061a0ba449608",
-   "size": 204750
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "a48c8a33e13ba0e866265239c194a80fda64f06a",
+   "size": 487321
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -64,8 +94,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "4ecfa1674039f2a67ae10b6582cdc482f75a171f",
-   "size": 169372
+   "sha": "52094c359f013a2cd914d686d14bf60fdd115f2c",
+   "size": 172835
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +109,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "41071cdd0476b1ed770c267c2209a90eda95c342",
-   "size": 194388
+   "sha": "bd25804abdfa08097240afe1f524e00a2b2b3c68",
+   "size": 195243
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -89,7 +119,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "1024a460c174e6d8604bb0371a7a897788d068f1",
+   "sha": "3a2e0ce8bddc261f308d662445cde7d50fb2d705",
    "size": 1041
   }
  ]

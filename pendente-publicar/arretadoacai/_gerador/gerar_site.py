@@ -29,16 +29,15 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
 # cardápio do dono (story): 3 sabores, 300 ml e 500 ml. PREÇOS PROVISÓRIOS (a arte não traz): 300 ml R$ 15, 500 ml R$ 20
 # cardápio do dono: 3 sabores; 300 ml R$ 17 e 500 ml R$ 20 (tamanho = opção, base 300 ml)
-def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':'%s%d'%(i,k),'name':c,'price':pr} for k,(c,pr) in enumerate(ch)]}
-TAM=_g('tm','Tamanho da garrafa',1,1,[('300 ml',0),('500 ml',3)])
+# 3 sabores x 2 tamanhos = 6 itens com foto. Preços do dono: 300 ml R$ 17, 500 ml R$ 20
 L=[('ninho','Açaí com Ninho','Açaí cremoso e geladinho com creme de ninho.'),('nutella','Açaí com Nutella','Açaí cremoso e geladinho com Nutella.'),('mousse-morango','Açaí e Mousse de Morango','Açaí cremoso e geladinho com mousse de morango.')]
-PROD=[dict(k=k,n=n,p=17.0,c='Açaí na garrafa',d=d+' Escolha o tamanho: 300 ml (R$ 17) ou 500 ml (R$ 20).',o=[TAM],av=True) for k,n,d in L]
+PROD=[dict(k='%s-%s'%(k,t),n='%s · %s ml'%(n,t),p=17.0 if t=='300' else 20.0,c='Garrafa %s ml'%t,d=d+' Garrafa de %s ml.'%t,o=[],av=True) for t in ('300','500') for k,n,d in L]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -54,7 +53,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -73,7 +72,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa no Passaré: cremoso, geladinho. Delivery e retirada. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Açaí cremoso e geladinho</h2>'),
       ('<span>Loja delivery</span>','<span>Passaré, Fortaleza - CE</span>'),('Loja delivery','Passaré, Fortaleza - CE'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Arretado Açaí na Garrafa é orgulho nordestino: açaí na garrafa cremoso e geladinho, no Passaré, em Fortaleza. Garrafinhas de 300 ml (R$ 17,00) e 500 ml (R$ 20,00), nos sabores ninho, Nutella e mousse de morango. Danô-se, oxente! Delivery e retirada. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
