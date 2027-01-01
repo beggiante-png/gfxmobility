@@ -29,14 +29,14 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
 # cardápio do dono (post de 08/12): açaí na garrafa 500 ml, R$ 15,00, frete grátis; cada garrafa leva 1 complemento
 def _g(i,n,mn,mx,ch):return {'id':i,'name':n,'min':mn,'max':mx,'choices':[{'id':'%s%d'%(i,k),'name':c,'price':pr} for k,(c,pr) in enumerate(ch)]}
 COMP=_g('cp','Escolha um complemento',1,1,[('M&M',0),('Paçoca',0),('Chocobol',0)])
-L=[('ninho','Açaí com Ninho','Açaí com creme de ninho.'),('ninho-nutella','Açaí com Ninho e Nutella','Açaí com creme de ninho e Nutella.'),('ovomaltine-nutella','Açaí com Ovomaltine e Nutella','Açaí com Ovomaltine e Nutella.'),('morango-nutella','Açaí com Morango e Nutella','Açaí com morango e Nutella.'),('morango','Açaí com Morango','Açaí com morango.'),('tradicional','Açaí Tradicional','Açaí tradicional, com leite em pó e leite condensado.')]
+L=[('ovomaltine-flocos','Açaí com Ovomaltine e Flocos','Açaí com Ovomaltine e flocos.'),('morango-nutella','Açaí com Morango e Nutella','Açaí com morango e Nutella.'),('ninho-nutella','Açaí com Ninho e Nutella','Açaí com creme de ninho e Nutella.'),('morango','Açaí com Morango','Açaí com morango.'),('ninho','Açaí com Ninho','Açaí com creme de ninho.'),('tradicional','Açaí Tradicional','Açaí tradicional, com leite em pó e leite condensado.')]
 PROD=[dict(k=k,n=n+' · 500 ml',p=15.0,c='Açaí na garrafa · 500 ml',d=d+' Garrafa de 500 ml. Frete grátis!',o=[COMP],av=True) for k,n,d in L]
 def _quadrado(c):
     import numpy as np
@@ -53,7 +53,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -72,9 +72,9 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí na garrafa de 500 ml por apenas R$ 15,00. Frete grátis! Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Açaí na garrafa por apenas R$ 15,00</h2>'),
       ('<span>Loja delivery</span>','<span>Acarape - CE</span>'),('Loja delivery','Acarape - CE'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O MK Açaí serve açaí na garrafa de 500 ml por apenas R$ 15,00, com frete grátis e delivery todos os dias, em Acarape, no Ceará. Escolha o seu sabor (ninho, ninho e Nutella, Ovomaltine e Nutella, morango e Nutella, morango ou tradicional) e um complemento: M&amp;M, paçoca ou chocobol. Peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O MK Açaí serve açaí na garrafa de 500 ml por apenas R$ 15,00, com frete grátis e delivery todos os dias, em Acarape, no Ceará. Escolha o seu sabor (ovomaltine e flocos, morango e Nutella, ninho e Nutella, morango, ninho ou tradicional) e um complemento: M&amp;M, paçoca ou chocobol. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
