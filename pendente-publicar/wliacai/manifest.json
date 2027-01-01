@@ -33,47 +33,47 @@
    "size": 173710
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-1000-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-1000-v3.jpg",
    "sha": "df12fde737571d63c00f2fbfc51a76d91ab32e30",
    "size": 208979
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-200-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-200-v3.jpg",
    "sha": "388577e606193d2dcb4609d50aeeed26c0dcb6b5",
    "size": 119985
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-300-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-300-v3.jpg",
    "sha": "b5839af2fe4fc1e8fe10275e9fde8d4c36d38600",
    "size": 113965
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-400-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_copo-400-v3.jpg",
    "sha": "5b6745f4aa4c7b803c5c6ac54a30a382e816298e",
    "size": 139984
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-500-v2.jpg",
-   "sha": "d3dfb0f0ad3903a661974c5cc7df58feafebee50",
-   "size": 193950
+   "file": ".vercel/output/static/fotos/p_copo-500-v3.jpg",
+   "sha": "6392ac20b656a65f4f2a29be2ac2e951022a03f1",
+   "size": 275941
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-maracuja-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-maracuja-v3.jpg",
    "sha": "46f3fd9fa23553bf3e92486c5e826d6b9d9cfbb0",
    "size": 218487
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-morango-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-morango-v3.jpg",
    "sha": "fc41683615ae9c92f1170ce931dfea91f813c8a5",
    "size": 245370
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-ninho-v3.jpg",
    "sha": "d55110994c99f244c135bb395f8074a01f7df7fa",
    "size": 219072
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-tradicional-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_g-tradicional-v3.jpg",
    "sha": "b4ce7e810a5f01f2ac4df1637bf30cef48f7f167",
    "size": 243717
   },
@@ -109,7 +109,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "ea192432bcaf1fcb5885f1e17033694705e50aab",
+   "sha": "f41c1f0a7ffa10ddb1e264c34d0ad03ec492070e",
    "size": 182787
   },
   {
@@ -124,7 +124,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "20d8423b7b635e8f67324902d5b667ef39d5a49c",
+   "sha": "2dae85415bf119b78ead1dda28b40e0ca606ff10",
    "size": 202526
   },
   {
@@ -134,7 +134,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "a37b692ba833eac88ab1d9f45b6c7e66d34e5dfd",
+   "sha": "c0de693d1d0e1098e1bee6de5eb855da4caa1fe2",
    "size": 1041
   }
  ]
