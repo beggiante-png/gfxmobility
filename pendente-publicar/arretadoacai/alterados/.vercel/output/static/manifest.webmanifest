@@ -1,0 +1,31 @@
+{
+ "name": "Arretado Açaí na Garrafa",
+ "short_name": "Arretado Açaí na Garrafa",
+ "description": "Arretado Açaí na Garrafa: açaí na garrafa cremoso e geladinho, em 300 ml (R$ 17,00) e 500 ml (R$ 20,00): ninho, Nutella e mousse de morango. Passaré - Fortaleza, CE. Delivery e retirada. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
