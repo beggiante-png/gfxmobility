@@ -65,7 +65,7 @@ brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
 DESC='açaí na garrafa trufado, em 300 ml e 500 ml, a partir de R$ 16,00: linha tradicional e linha premium. Açaíteria e sorveteria em Pacoti - CE, começo do Polo de Lazer. Peça pelo site.'
-HORA='Consulte o horário pelo WhatsApp'
+HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
       ('nosso sabor adoçando sua vida. Açaí gourmet na garrafa de 500 ml, gelado e cremoso. Peça pelo site, com delivery.',DESC),

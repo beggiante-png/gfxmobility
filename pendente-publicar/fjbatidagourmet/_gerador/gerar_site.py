@@ -68,7 +68,7 @@ brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
 DESC='batidinhas de mousse na garrafa, refrescantes, cremosas e deliciosas, sem álcool: morango, maracujá e limão com Nutella. 1 unidade R$ 15,00 ou 2 por R$ 25,00. Disponível de quinta a domingo. Peça pelo site.'
-HORA='Quinta a domingo'
+HORA='Quinta a domingo 13h–22h'
 def tema(s):
     for a,b_ in [('--primary:#5b1a9c;--secondary:#f5b800;--bg:#22073a;--text:#f4ecfb;--surface:#35104f;','--primary:#8c1d1d;--secondary:#e8b84a;--bg:#2a0b0b;--text:#fdf0e6;--surface:#3d1414;'),
       ('--on-secondary:#ffffff','--on-secondary:#2e0a0a'),
