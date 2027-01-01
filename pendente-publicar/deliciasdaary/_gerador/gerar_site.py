@@ -29,14 +29,19 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v1.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
 # cardápio do dono (story): 3 sabores, 300 ml e 500 ml. PREÇOS PROVISÓRIOS (a arte não traz): 300 ml R$ 15, 500 ml R$ 20
 # cardápio do dono: 3 sabores; 300 ml R$ 17 e 500 ml R$ 20 (tamanho = opção, base 300 ml)
-# ITEM GENÉRICO PROVISÓRIO: o dono ainda não enviou sabores nem preços (preço R$ 18 provisório)
-PROD=[dict(k='geral',n='Açaí cremoso na garrafinha',p=18.0,c='Açaí na garrafinha',d='Açaí cremoso na garrafinha, com sabores irresistíveis. Fale com a gente pelo WhatsApp para saber os sabores do dia.',o=[],av=True)]
+# cardápio do dono (lista enviada): 300 ml e 500 ml. Versões 300 ml com Nutella não têm preço informado (fora do cardápio)
+G='Açaí Gourmet '
+L=[('tradicional','Açaí Tradicional',12,16,'Açaí tradicional, cremoso.'),('maracuja','Açaí Gourmet Maracujá',15,20,'Açaí gourmet com maracujá.'),('pacoca','Açaí Gourmet Paçoca',15,20,'Açaí gourmet com paçoca.'),('morango','Açaí Gourmet Morango',15,20,'Açaí gourmet com morango.'),('ninho','Açaí Gourmet Creme Ninho',15,20,'Açaí gourmet com creme de ninho.')]
+N=[('maracuja-nutella','Açaí Gourmet Maracujá com Nutella',25,'Açaí gourmet com maracujá e Nutella.'),('morango-nutella','Açaí Morango com Nutella',25,'Açaí com morango e Nutella.'),('ninho-nutella','Açaí Creme Ninho com Nutella',25,'Açaí com creme de ninho e Nutella.')]
+PROD=[dict(k='%s-300'%k,n=n+' · 300 ml',p=float(a),c='Garrafa 300 ml',d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,a,b,d in L]
+PROD+=[dict(k='%s-500'%k,n=n+' · 500 ml',p=float(b),c='Garrafa 500 ml',d=d+' Garrafa de 500 ml.',o=[],av=True) for k,n,a,b,d in L]
+PROD+=[dict(k='%s-500'%k,n=n+' · 500 ml',p=float(p),c='Garrafa 500 ml',d=d+' Garrafa de 500 ml.',o=[],av=True) for k,n,p,d in N]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -52,7 +57,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -60,7 +65,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='um mundo de delícias feito com amor: açaí cremoso na garrafinha, com sabores irresistíveis. Cacoal - RO. Peça pelo site.'
+DESC='um mundo de delícias feito com amor: açaí cremoso na garrafinha de 300 ml e 500 ml, a partir de R$ 12,00: tradicional, gourmet e com Nutella. Cacoal - RO. Peça pelo site.'
 HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -71,7 +76,7 @@ def textos(s):
       ('Açaí gourmet na garrafa de 500 ml, gelado e cremoso, com 7 sabores. Peça pelo site e receba rápido.','Açaí cremoso na garrafinha, com sabores irresistíveis. Peça pelo site.'),
       ('<h2>Açaí gourmet na garrafa</h2>','<h2>Um mundo de delícias feito com amor</h2>'),
       ('<span>Loja delivery</span>','<span>Cacoal - RO</span>'),('Loja delivery','Cacoal - RO'),
-      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v1.jpg'),
+      ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
     s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>A Delícias da Ary é um mundo de delícias feito com amor: açaí cremoso na garrafinha, com sabores irresistíveis, em Cacoal, Rondônia. Faça o seu pedido pelo site ou pelo WhatsApp!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
