@@ -1,0 +1,31 @@
+{
+ "name": "AçaíWC",
+ "short_name": "AçaíWC",
+ "description": "AçaíWC: o melhor açaí da Bahia: açaí na garrafa de 500 ml e no copo de 500 ml e 550 ml, a partir de R$ 24,99. Cajazeiras - Salvador, BA. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
