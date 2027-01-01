@@ -40,10 +40,10 @@ ACOMP=_g('ac','Acompanhamentos inclusos (escolha até 2)',1,2,[(x,0) for x in ('
 CG='Açaí na garrafa · 300 ml';CC='Monte o seu açaí'
 GAR=[('g-leite-condensado','Açaí com Leite Condensado',16.0,'Açaí na garrafa com leite condensado.'),('g-leite-em-po','Açaí com Leite em Pó',16.0,'Açaí na garrafa com leite em pó.'),('g-creme-morango','Açaí com Creme de Morango',16.0,'Açaí na garrafa com creme de morango.'),('g-creme-ninho','Açaí com Creme de Ninho',16.0,'Açaí na garrafa com creme de ninho.'),('g-puro','Açaí Puro',14.0,'Açaí puro, cremoso e gelado, na garrafa.')]
 PROD=[dict(k=k,n=n+' · 300 ml',p=p,c=CG,d=d+' Garrafa de 300 ml.',o=[],av=True) for k,n,p,d in GAR]
-PROD+=[dict(k='copo-300',n='Açaí 300 ml · Puro',p=13.0,c=CC,d='Açaí puro de 300 ml. Acrescente adicionais se quiser.',o=[EXTRAS],av=True),
- dict(k='copo-300',n='Açaí 300 ml · com 2 acompanhamentos',p=15.0,c=CC,d='Açaí de 300 ml com 2 acompanhamentos inclusos: leite condensado, leite em pó, confete ou paçoca.',o=[ACOMP,EXTRAS],av=True),
- dict(k='copo-500',n='Açaí 500 ml · Puro',p=15.0,c=CC,d='Açaí puro de 500 ml. Acrescente adicionais se quiser.',o=[EXTRAS],av=True),
- dict(k='copo-500',n='Açaí 500 ml · com 2 acompanhamentos',p=19.0,c=CC,d='Açaí de 500 ml com 2 acompanhamentos inclusos: leite condensado, leite em pó, confete ou paçoca.',o=[ACOMP,EXTRAS],av=True)]
+PROD+=[dict(k='copo-300-puro',n='Açaí 300 ml · Puro',p=13.0,c=CC,d='Açaí puro de 300 ml. Acrescente adicionais se quiser.',o=[EXTRAS],av=True),
+ dict(k='copo-300-acomp',n='Açaí 300 ml · com 2 acompanhamentos',p=15.0,c=CC,d='Açaí de 300 ml com 2 acompanhamentos inclusos: leite condensado, leite em pó, confete ou paçoca.',o=[ACOMP,EXTRAS],av=True),
+ dict(k='copo-500-puro',n='Açaí 500 ml · Puro',p=15.0,c=CC,d='Açaí puro de 500 ml. Acrescente adicionais se quiser.',o=[EXTRAS],av=True),
+ dict(k='copo-500-acomp',n='Açaí 500 ml · com 2 acompanhamentos',p=19.0,c=CC,d='Açaí de 500 ml com 2 acompanhamentos inclusos: leite condensado, leite em pó, confete ou paçoca.',o=[ACOMP,EXTRAS],av=True)]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -59,7 +59,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((720,1280),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -114,7 +114,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dal-v29','dal-v7').replace('dal-v29','dal-v3').replace('dal-v29','dal-v3').replace('dal-v1','dal-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('dal-v29','dal-v8').replace('dal-v29','dal-v3').replace('dal-v29','dal-v3').replace('dal-v1','dal-v1');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
