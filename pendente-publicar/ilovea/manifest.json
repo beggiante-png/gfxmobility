@@ -33,19 +33,139 @@
    "size": 267414
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-v1.jpg",
-   "sha": "bd28557789c4b7a72a5658e4f4a7b6a7f64fcace",
-   "size": 91699
+   "file": ".vercel/output/static/fotos/p_g-maracuja-ninho-1000-v2.jpg",
+   "sha": "2a6ff66818a24803ccca78f84d00abd28ff0544f",
+   "size": 135677
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-ninho-v1.jpg",
-   "sha": "3f0261549a77102748f19e8a8f18481e09c7ab29",
-   "size": 86427
+   "file": ".vercel/output/static/fotos/p_g-maracuja-ninho-300-v2.jpg",
+   "sha": "f58f585bab5a07937ad8e94c28906ffc4f9eb262",
+   "size": 104157
   },
   {
-   "file": ".vercel/output/static/fotos/p_g-nutella-v1.jpg",
-   "sha": "4870cb324d4943df5470e1ad34b84fae701f8128",
-   "size": 92805
+   "file": ".vercel/output/static/fotos/p_g-maracuja-ninho-500-v2.jpg",
+   "sha": "76b0765e556769697be874eb62c4af462a1be05d",
+   "size": 103413
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-1000-v2.jpg",
+   "sha": "4077b5cef943c0c1100715227d09762ce1a8275a",
+   "size": 141159
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-300-v2.jpg",
+   "sha": "3cea8664f4fd3f944ea33000800b0dc24e3cc9b8",
+   "size": 112416
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-500-v2.jpg",
+   "sha": "5811bc7e0eb5863b53031e4c8913254a6d2b3f5e",
+   "size": 103400
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-1000-v2.jpg",
+   "sha": "1172855fbad0eb44a6ef7e199af396b3799171b4",
+   "size": 125356
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-300-v2.jpg",
+   "sha": "866a1d6992e78d6a06a1380459622e257d9888b6",
+   "size": 99253
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ninho-500-v2.jpg",
+   "sha": "0dbb99fd83dc8067de23cf665122d088541955ee",
+   "size": 102181
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-1000-v2.jpg",
+   "sha": "7d2842d4602808176ce3c5c1940a947d33a9b669",
+   "size": 134947
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-300-v2.jpg",
+   "sha": "f8fb31742a43b444c86578ade3f507e79e74a7f6",
+   "size": 109391
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-500-v2.jpg",
+   "sha": "1da15bd786056e4707738f1f79a8b3332551f6ca",
+   "size": 107737
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-maracuja-1000-v2.jpg",
+   "sha": "7aabb7a16bae8a831f84a7e81146e0b5421e0f09",
+   "size": 140107
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-maracuja-300-v2.jpg",
+   "sha": "c64b8dfcfeae76f0f557a2b19bf6359bbe8e20d7",
+   "size": 106003
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-maracuja-500-v2.jpg",
+   "sha": "09bdc217ca484f56bf356cf1fef968cd06c2b913",
+   "size": 103390
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-ninho-1000-v2.jpg",
+   "sha": "92e6a7cc57bbc7ee8b16aad82a5f710f4b6949aa",
+   "size": 135280
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-ninho-300-v2.jpg",
+   "sha": "9820a8ab484e7c2eae7cf56d061f383304f7964f",
+   "size": 106431
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-nutella-ninho-500-v2.jpg",
+   "sha": "d2e09247e70f06e0f522afa71d8e5eec166831a2",
+   "size": 100081
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-1000-v2.jpg",
+   "sha": "7e5f6bec044da2668a33870d8e83080d392e1331",
+   "size": 138855
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-300-v2.jpg",
+   "sha": "908fe424c9be28fe8cf0f59934cd2add182becde",
+   "size": 109414
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-500-v2.jpg",
+   "sha": "fa6cedd2ccef5b1b2ebba220655e123d075fa80a",
+   "size": 104042
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-ninho-1000-v2.jpg",
+   "sha": "c92dd89f05e473957fc1ddc09be14405e4931d7d",
+   "size": 141550
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-ninho-300-v2.jpg",
+   "sha": "2d531033a7a5973dc31cab0e69ac3c2909271038",
+   "size": 109210
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-ovomaltine-ninho-500-v2.jpg",
+   "sha": "20fac1a794e3bfd29118c42de7b43c5e9433c83d",
+   "size": 102712
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-1000-v2.jpg",
+   "sha": "a3de03168b319e8eed56b8f7f8c7964c256813aa",
+   "size": 130992
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-300-v2.jpg",
+   "sha": "3f45355e024bf2b57a876015e417687b7774b6b5",
+   "size": 101862
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-500-v2.jpg",
+   "sha": "902b2bd9cb2107dd72953060a3c14fa6d0a53bb8",
+   "size": 104727
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -58,9 +178,9 @@
    "size": 82650
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "41e673e6f528b792e720f348cb1488e318e5ea13",
-   "size": 189029
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "b6a95a9cc4f80377e5cd54816419489249151964",
+   "size": 449355
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -79,8 +199,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "abad50ea82ea9e630c789b6e1f50cb0e2b0b2189",
-   "size": 178812
+   "sha": "d722898a99980ee283ed05a47d81ae7390625040",
+   "size": 199345
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -94,8 +214,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "1079278eb52763cfa04b18de60384341a4612ad6",
-   "size": 198517
+   "sha": "ba68ef0cbbdd4fc78b75c5fb6078cd9146b356a7",
+   "size": 204454
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -104,7 +224,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "3fd9b71c209b24380c4c10d8b2ff9560f5c96edc",
+   "sha": "d7c92b8ac097be25f0739f06660ff475de26d295",
    "size": 1041
   }
  ]
