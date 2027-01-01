@@ -33,6 +33,76 @@
    "size": 409594
   },
   {
+   "file": ".vercel/output/static/fotos/p_g-chocomorango-300-v2.jpg",
+   "sha": "588b5b9d3830f7577c22026c93655cf3aefa0483",
+   "size": 131838
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-chocomorango-500-v2.jpg",
+   "sha": "dd10355a174d3ad96e8c2861a5fb6c966db5d170",
+   "size": 129065
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-dois-amores-300-v2.jpg",
+   "sha": "3521f3af80f59ce96fbc496c5766e64139cdc21d",
+   "size": 131307
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-dois-amores-500-v2.jpg",
+   "sha": "c3cb51c78b8fafa2f82253030620cb5b26314327",
+   "size": 126602
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-300-v2.jpg",
+   "sha": "1c8df447246936dd1029af2fa575a65d9f5ac3b1",
+   "size": 125872
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-500-v2.jpg",
+   "sha": "99ec3c8c0499ca2eb163e6f330ad82d65ac52050",
+   "size": 140851
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-morango-300-v2.jpg",
+   "sha": "dcf70c1a2453fb2909adc4043da493ab0589859c",
+   "size": 122776
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-morango-500-v2.jpg",
+   "sha": "88f60f24a7785938bbea41675d58e0da3359f315",
+   "size": 128603
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-oreo-300-v2.jpg",
+   "sha": "576743b9e296b324da7fddfb7a0bd9c5677d1cf4",
+   "size": 138182
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-oreo-500-v2.jpg",
+   "sha": "70591bfda3b078de67bc639b62736d5595b51e2d",
+   "size": 139527
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-trufado-ninho-300-v2.jpg",
+   "sha": "ac090b3d0cf316b20a936c6ce1cd57d81a4bd533",
+   "size": 108122
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-trufado-ninho-500-v2.jpg",
+   "sha": "5c15d6dca8a5fb6fa2cad1dd91727c5bc14a94bb",
+   "size": 119515
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-trufado-pacoca-300-v2.jpg",
+   "sha": "e1cce0bab3233745e4cd6158629a9e1135549c94",
+   "size": 120084
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-trufado-pacoca-500-v2.jpg",
+   "sha": "aae7207d3fc7e1d55ee26fc3073b58d6796edf98",
+   "size": 130331
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "63b36df3f0ea45d67dc4a07db811bc254220ed7a",
    "size": 87410
@@ -43,9 +113,9 @@
    "size": 125730
   },
   {
-   "file": ".vercel/output/static/fotos/topo-v1.jpg",
-   "sha": "2c90e09774f37e316da79d671c8bfcd33bf1ba12",
-   "size": 233419
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "9db9443759bf30175f0197df21e8a2898a9ed5f4",
+   "size": 421471
   },
   {
    "file": ".vercel/output/static/icone-192.png",
@@ -64,8 +134,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "e5066e53fa25c10dd8d01089c969fdb0f949e105",
-   "size": 174623
+   "sha": "f3cabf831e3a72d03008b95f0abccc617a53a270",
+   "size": 181990
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +149,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "5c4eab08786df507dc5813944868415560f4549c",
-   "size": 196623
+   "sha": "ef46cb5f15e274f4129d98dce0b03f4dd7005b72",
+   "size": 198482
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
@@ -89,7 +159,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "32db493b4be0ab318f150f30c2ab76e984b39889",
+   "sha": "bc6e8c9382af7fd617c22a8852e1299d1f3f320b",
    "size": 1041
   }
  ]
