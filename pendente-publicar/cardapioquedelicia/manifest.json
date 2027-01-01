@@ -1,0 +1,216 @@
+{
+ "name": "cardapioquedelicia",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "81d13e725f5abbcf709d9238d50cce2671820519",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "81d13e725f5abbcf709d9238d50cce2671820519",
+   "size": 345
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "03b3042d165548d713233b25b480ccb44847345c",
+   "size": 111000
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "8e15701812092e03fc9cc564523b5671102dbc7f",
+   "size": 104740
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "75d25d6bda029ff2fc32cd68ace1498b5c89b1a2",
+   "size": 283253
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cookies-avela-300-v2.jpg",
+   "sha": "6d1c15c261a922ee50be2bb3abdf718a4b808c36",
+   "size": 133349
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_cookies-avela-500-v2.jpg",
+   "sha": "f48084daaff7eed158bf6af7139d6f4324610a6b",
+   "size": 159369
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "3f6ff67a147c0f50fd77d02bfc9036275058ea6f",
+   "size": 64051
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-avela-300-v2.jpg",
+   "sha": "1b3da37441cf370c057eddfd7a21b15bc425cfa7",
+   "size": 112538
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-avela-500-v2.jpg",
+   "sha": "3222729f53c57b35889b718e7082d4ac24e64331",
+   "size": 129753
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-cookies-300-v2.jpg",
+   "sha": "23155b5d0c69d793aa51da2774ae02ffc6bea0b5",
+   "size": 118876
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-cookies-500-v2.jpg",
+   "sha": "1d7294b8aa8f7fa333abf56c511cfe3546273b62",
+   "size": 139698
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-avela-300-v2.jpg",
+   "sha": "9f715ac6c6c36f129db3ae080d10f20e051d6474",
+   "size": 132185
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-avela-500-v2.jpg",
+   "sha": "2be11566996798ace66ec0755bf01e5e72396e6d",
+   "size": 141735
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-cookies-300-v2.jpg",
+   "sha": "6763d4f99252f1c60f0871d581a98f4f088c7066",
+   "size": 101093
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-cookies-500-v2.jpg",
+   "sha": "236129ad44531d85f8f338f12cf7cbb998a6846e",
+   "size": 135872
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-avela-300-v2.jpg",
+   "sha": "6dc01ffcb7de522d666c130ada2c046974537ae3",
+   "size": 113585
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-avela-500-v2.jpg",
+   "sha": "36aa82fff168d8169818250eb2d3b0d5bcbe55a9",
+   "size": 115241
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-cookies-300-v2.jpg",
+   "sha": "e5acd11a31d33dda7011657044b28a1e1bd8eabc",
+   "size": 105018
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-cookies-500-v2.jpg",
+   "sha": "5558eb5e736417230ba024e0b41b8758a4624378",
+   "size": 133192
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-avela-300-v2.jpg",
+   "sha": "aa61a24e564a614c98ec2ec80df0296f26ebd3ec",
+   "size": 92379
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-avela-500-v2.jpg",
+   "sha": "836d721659c57d9589993b5deec263f75606743e",
+   "size": 139065
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-cookies-300-v2.jpg",
+   "sha": "7e26bcbe3216c5431ade2b77477a69379bad8e40",
+   "size": 125850
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-cookies-500-v2.jpg",
+   "sha": "f4651d00b95980eafbe0451449ffda58a022e9fa",
+   "size": 132526
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-maracuja-300-v2.jpg",
+   "sha": "40f91025f898a116e666a270282e292a1cc79f34",
+   "size": 114229
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-maracuja-500-v2.jpg",
+   "sha": "7e5629ad9512d8d109f68d1769729abcb996d79c",
+   "size": 131484
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-morango-300-v2.jpg",
+   "sha": "211e7c8c917922c0362a592de0cdc120f81ccf7a",
+   "size": 79410
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-morango-500-v2.jpg",
+   "sha": "26f2a73fb3a01f2f08ce5b78ccaf1691fb126bb0",
+   "size": 125372
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-ninho-300-v2.jpg",
+   "sha": "836fef2d807e6f61eefa4692dbab5245db996595",
+   "size": 99898
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_trufado-ninho-500-v2.jpg",
+   "sha": "8d06dceb3891844ff5ae5fd1ce19f136ea49889b",
+   "size": 115950
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "5174f47c8f20ae34be39ed2bd10c7bc855642030",
+   "size": 89879
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "73c8ce80cb3d9e8bbc6dbea216d2522ce7420a2c",
+   "size": 368966
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "24e116a83a6900ed750a430472cee86fdf1afb0a",
+   "size": 41401
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "4ffe1ad786278ac60a289d45c4f233053357f75f",
+   "size": 213560
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "fae89752e10003f270a46fa9a0caaeea6cbbbc3a",
+   "size": 132700
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "c54fbb6fa90fd707c20190b92af3ca90ef0a2e17",
+   "size": 197359
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "4227d342988eaeb94f7b431337ce065e142675b0",
+   "size": 744
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "b6033f8bbfb498920c8bd64b9e76bb136fb25162",
+   "size": 1198
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "0a6e0639c0353d2663d3b2fda1f1ab59c935c35d",
+   "size": 203744
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "84063fdff157fecc08a6c25f86183626672c118c",
+   "size": 727
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "c390766eccb0ec623e10c5c42aad21c4e03392ea",
+   "size": 1041
+  }
+ ]
+}
