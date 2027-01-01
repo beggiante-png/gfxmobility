@@ -61,7 +61,7 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v1.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))

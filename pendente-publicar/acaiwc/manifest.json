@@ -33,6 +33,71 @@
    "size": 410712
   },
   {
+   "file": ".vercel/output/static/fotos/p_c5-banana-v2.jpg",
+   "sha": "09d3345591a26f2a419aad28c53c6a27e9210c27",
+   "size": 125571
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c5-morango-v2.jpg",
+   "sha": "b746ae70251caca6d1a6a3b0784152fbf3bc24c2",
+   "size": 132367
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c5-tradicional-v2.jpg",
+   "sha": "c97764ecd29a4846435069214576c225709a4b4e",
+   "size": 119348
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c55-banana-v2.jpg",
+   "sha": "05a5cb4679832694752228d0361af31ce3e9f468",
+   "size": 131939
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c55-monte-v2.jpg",
+   "sha": "ea15011c37746fa2963131bb48ff467f6655a60f",
+   "size": 153451
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c55-morango-v2.jpg",
+   "sha": "088c1f5fbc5cf82d5b4c053a080c16ac3cf6ede4",
+   "size": 154665
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_c55-tradicional-v2.jpg",
+   "sha": "0a21046d0e5fecbe75640bb1ee02dc72c53e1706",
+   "size": 141179
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-abacaxi-vinho-v2.jpg",
+   "sha": "54a3039dce8e4a1b8a54fb2a0af0321ea25d2a16",
+   "size": 113434
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-banana-v2.jpg",
+   "sha": "fd01fb6e862ee9c1464f8873612ea93f7afb8b3a",
+   "size": 112849
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-frutas-vermelhas-v2.jpg",
+   "sha": "430220b1d0d454437a911e8c8ca9a5e7cc058c44",
+   "size": 119368
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-morango-v2.jpg",
+   "sha": "a0221e76ee2c2515fb6adb89543f6f2ef3d7254c",
+   "size": 115413
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-mousse-maracuja-v2.jpg",
+   "sha": "ea9315969c8e9cca4f2f9463dc0b9857760bec6a",
+   "size": 115021
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_g-tradicional-v2.jpg",
+   "sha": "594fd560b5f90115647345122a79a6c37a47e8c6",
+   "size": 112159
+  },
+  {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
    "sha": "a9a8708e80502ebf5c84fd65c0bef47b2323f5cc",
    "size": 98970
@@ -64,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "285906334f844b40813f103e72c9f1ad1e386a86",
-   "size": 179272
+   "sha": "ae9bd9687a94941514c40afe8df87286338b8282",
+   "size": 179505
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -79,8 +144,8 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "776a2b93033e0a7145f282ffb9b99e2d75405dce",
-   "size": 196847
+   "sha": "954ced237863555ba35688cb4bfcab046636da34",
+   "size": 196992
   },
   {
    "file": ".vercel/output/static/painel.webmanifest",
