@@ -63,22 +63,19 @@ def foto(chave,f):
     from PIL import ImageFilter as _IF
     src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
-    t=Image.open(src);W,Hh=540,960
-    if t.mode=='RGBA':
-        # foto circular (da arte do cardápio): fundo desfocado lilás com a foto em círculo
-        flat=Image.new('RGB',t.size,(60,28,100));flat.paste(t,(0,0),t.split()[3])
-        bg=flat.resize((W,Hh),Image.LANCZOS).filter(_IF.GaussianBlur(34));bg=Image.blend(bg,Image.new('RGB',(W,Hh),(40,16,70)),0.55)
-        d_=W-70;fg=t.resize((d_,d_),Image.LANCZOS);sh=Image.new('RGBA',(W,Hh),(0,0,0,0));ImageDraw.Draw(sh).ellipse((28,(Hh-d_)//2+14,W-28,(Hh+d_)//2+24),fill=(0,0,0,110));bg=Image.alpha_composite(bg.convert('RGBA'),sh.filter(_IF.GaussianBlur(14))).convert('RGB')
-        bg.paste(fg,(35,(Hh-d_)//2),fg.split()[3])
+    t=Image.open(src).convert('RGB');W,Hh=540,960
+    import numpy as _np
+    # foto inteira no card 9:16: o que sobra (lados ou alto/baixo) é completado estendendo a borda da própria foto com desfoque
+    if t.width/t.height>W/Hh:
+        w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);py=(Hh-h2)//2;px=0
+        pad=_np.pad(_np.array(fg),((py,Hh-h2-py),(0,0),(0,0)),mode='edge')
     else:
-        t=t.convert('RGB')
-        bg=t.resize((W,Hh),Image.LANCZOS).filter(_IF.GaussianBlur(30));bg=Image.blend(bg,Image.new('RGB',(W,Hh),(40,16,70)),0.45)
-        w2=W-24;h2=int(t.height*w2/t.width)
-        if h2>Hh-40:h2=Hh-40;w2=int(t.width*h2/t.height)
-        fg=t.resize((w2,h2),Image.LANCZOS).filter(_IF.UnsharpMask(radius=1.5,percent=60,threshold=2))
-        m=Image.new('L',(w2,h2),0);ImageDraw.Draw(m).rounded_rectangle((0,0,w2-1,h2-1),radius=26,fill=255)
-        bg.paste(fg,((W-w2)//2,(Hh-h2)//2),m)
-    n_='p_%s-v1.jpg'%chave;save(n_,bg,92);return 'fotos/'+n_
+        h2=Hh;w2=int(t.width*Hh/t.height);fg=t.resize((w2,h2),Image.LANCZOS);px=(W-w2)//2;py=0
+        pad=_np.pad(_np.array(fg),((0,0),(px,W-w2-px),(0,0)),mode='edge')
+    bg=Image.fromarray(pad).filter(_IF.GaussianBlur(26))
+    m=Image.new('L',(w2,h2),0);ImageDraw.Draw(m).rectangle((0 if px==0 else 18,0 if py==0 else 18,w2 if px==0 else w2-18,h2 if py==0 else h2-18),fill=255);m=m.filter(_IF.GaussianBlur(12))
+    bg.paste(fg,(px,py),m)
+    n_='p_%s-v2.jpg'%chave;save(n_,bg,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
