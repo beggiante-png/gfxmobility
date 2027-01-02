@@ -33,9 +33,9 @@
    "size": 375778
   },
   {
-   "file": ".vercel/output/static/fotos/p_classico-300-v4.jpg",
-   "sha": "426671e62dd3b47db960bcbbc68f27ad2edef8b5",
-   "size": 68692
+   "file": ".vercel/output/static/fotos/p_classico-300-v5.jpg",
+   "sha": "37cf1c74e8d4c590355e6ce545d4aebfe9d81074",
+   "size": 66789
   },
   {
    "file": ".vercel/output/static/fotos/p_classico-500-v4.jpg",
@@ -43,29 +43,29 @@
    "size": 88081
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-300-v4.jpg",
-   "sha": "9c8036d3081c57f1561a01180df4b5c29cf8f059",
-   "size": 109553
+   "file": ".vercel/output/static/fotos/p_copo-300-v5.jpg",
+   "sha": "b059d89a438a754ab35488e7e302b99278bbfca6",
+   "size": 161999
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-400-v4.jpg",
-   "sha": "3a9ad9ff729bc258eea9b264a05b1051b490f607",
-   "size": 127086
+   "file": ".vercel/output/static/fotos/p_copo-400-v5.jpg",
+   "sha": "109c32c3688d3c7c2e36254e2ad3d8d1c1a21e4b",
+   "size": 176649
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-500-v4.jpg",
-   "sha": "ab28156dfc95c97e3055fe3fb541f3a0b7014619",
-   "size": 136546
+   "file": ".vercel/output/static/fotos/p_copo-500-v5.jpg",
+   "sha": "5d4e448103b1cc7134918fee4870011f4e73224c",
+   "size": 198233
   },
   {
-   "file": ".vercel/output/static/fotos/p_copo-700-v4.jpg",
-   "sha": "4012566d5ce6e000b42bb07441f0593791bc9930",
-   "size": 155366
+   "file": ".vercel/output/static/fotos/p_copo-700-v5.jpg",
+   "sha": "537a6bdded700605238284ae18acb375958ba514",
+   "size": 219603
   },
   {
-   "file": ".vercel/output/static/fotos/p_creminho-300-v4.jpg",
-   "sha": "0401b80639a47172753b3e121f76be3991e5b341",
-   "size": 68043
+   "file": ".vercel/output/static/fotos/p_creminho-300-v5.jpg",
+   "sha": "1c4d858a0de711cf6504f1762d6d324a85538de0",
+   "size": 66474
   },
   {
    "file": ".vercel/output/static/fotos/p_creminho-500-v4.jpg",
@@ -73,9 +73,9 @@
    "size": 84919
   },
   {
-   "file": ".vercel/output/static/fotos/p_kids-v4.jpg",
-   "sha": "1fe6811731b84e44bfd0eb0923be02de11794d0f",
-   "size": 51617
+   "file": ".vercel/output/static/fotos/p_kids-v5.jpg",
+   "sha": "dfb31fdd1e93fcf0144568e2cdc43812dfc4aa5f",
+   "size": 47756
   },
   {
    "file": ".vercel/output/static/fotos/p_logo.jpg",
@@ -83,9 +83,9 @@
    "size": 79215
   },
   {
-   "file": ".vercel/output/static/fotos/p_maracuja-300-v4.jpg",
-   "sha": "38fd01f96848783c351e7ee6edb4ef0b6689c1cc",
-   "size": 68951
+   "file": ".vercel/output/static/fotos/p_maracuja-300-v5.jpg",
+   "sha": "c4a48ca326b80b1ba1d31fc8b089fc7cf314d0f3",
+   "size": 67473
   },
   {
    "file": ".vercel/output/static/fotos/p_maracuja-500-v4.jpg",
@@ -93,9 +93,9 @@
    "size": 86535
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-300-v4.jpg",
-   "sha": "ae311739723bab9930d255219e37189918bb41a6",
-   "size": 69819
+   "file": ".vercel/output/static/fotos/p_morango-300-v5.jpg",
+   "sha": "731271bc4bb67b34f54929732d7f78d24b3cabf4",
+   "size": 67783
   },
   {
    "file": ".vercel/output/static/fotos/p_morango-500-v4.jpg",
@@ -103,9 +103,9 @@
    "size": 88293
   },
   {
-   "file": ".vercel/output/static/fotos/p_nutella-300-v4.jpg",
-   "sha": "721bfc5999a1b6da69e1eaa27b81ff5bf5447746",
-   "size": 71447
+   "file": ".vercel/output/static/fotos/p_nutella-300-v5.jpg",
+   "sha": "9748fa23246a3a38be25596c4c7c7ac6f3f76498",
+   "size": 70774
   },
   {
    "file": ".vercel/output/static/fotos/p_nutella-500-v4.jpg",
@@ -113,9 +113,9 @@
    "size": 86861
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-300-v4.jpg",
-   "sha": "7a5a3c3d38843161e32c1b3537dd9d13eaf1d299",
-   "size": 74553
+   "file": ".vercel/output/static/fotos/p_ovomaltine-300-v5.jpg",
+   "sha": "8322edd20cc664615d1a6b55cdd8ab13bbe198fb",
+   "size": 72049
   },
   {
    "file": ".vercel/output/static/fotos/p_ovomaltine-500-v4.jpg",
@@ -123,9 +123,9 @@
    "size": 97777
   },
   {
-   "file": ".vercel/output/static/fotos/p_pacoca-300-v4.jpg",
-   "sha": "dcee862f590ae16210bb1203e815fffb81dc6e56",
-   "size": 71694
+   "file": ".vercel/output/static/fotos/p_pacoca-300-v5.jpg",
+   "sha": "08c54b7b2282bdadb6fefc6e599b8fefe727dee8",
+   "size": 69461
   },
   {
    "file": ".vercel/output/static/fotos/p_pacoca-500-v4.jpg",
@@ -159,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "28e0b142af3aac93a280d7990af80b00f5e3426f",
-   "size": 206289
+   "sha": "8b24faa676be54460d68253adb4f8b3cbd8c0f77",
+   "size": 206392
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -174,7 +174,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "60ecfd40bd1df0379b009f7063effaf99956c689",
+   "sha": "e6910001bf39dfc657827cc08d86decae5b50e9b",
    "size": 215391
   },
   {
@@ -184,8 +184,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "5847d65735ff172ad032df12fb9594870f3ea6f8",
-   "size": 1041
+   "sha": "d88101b858a381d1c56edc5a600bd30208945af4",
+   "size": 1042
   }
  ]
 }

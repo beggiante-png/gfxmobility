@@ -64,6 +64,18 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     t=Image.open(src).convert('RGB');W,Hh=540,960
     import numpy as _np
+    # garrafinhas (tile estreito): janela 9:16 recortada da própria foto (sem faixas nas laterais), enquadrada pela tampa
+    if chave.startswith('copo'):
+        # copos: foto recortada na proporção natural do copo (sem preencher lados); o card desses itens usa essa mesma proporção
+        c=t.crop((0,100,t.width,1010)).resize((540,int(540*910/t.width)),Image.LANCZOS)
+        n_='p_%s-v5.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=1.5,percent=60,threshold=2)),92);return 'fotos/'+n_
+    _fit=(t.width/t.height<W/Hh) and (t.height>=t.width*Hh/W) and (chave.endswith('-300') or chave=='kids')
+    if _fit:
+        a0=_np.array(t).astype(int);hw=int(t.width*Hh/W)
+        dk=(a0.max(axis=2)<45);cols=slice(int(t.width*.25),int(t.width*.75));rr=_np.where(dk[:,cols].sum(axis=1)>int(t.width*.18))[0]
+        cap=int(rr[0]) if len(rr) else int(t.height*.2);y0=max(0,min(t.height-hw,cap-int(hw*.09)))
+        c=t.crop((0,y0,t.width,y0+hw)).resize((W,Hh),Image.LANCZOS);bg=c;px=py=0
+        n_='p_%s-v5.jpg'%chave;save(n_,bg.filter(_IF.UnsharpMask(radius=1.5,percent=60,threshold=2)),92);return 'fotos/'+n_
     # foto inteira no card 9:16, sem faixas: o fundo é montado com a cor da parede da própria foto (média das bordas, linha a linha) e a foto entra com degradê largo
     if t.width/t.height>W/Hh:
         w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);px=0;py=(Hh-h2)//2;a_=_np.array(fg).astype(float)
@@ -129,7 +141,7 @@ s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div 
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
 s=prefixo(textos(s));s=s.replace('gcl-v3','gcl-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*copos-natural*/.bt-card[data-cat="cat-acai-no-copo"] .bt-card-img img{aspect-ratio:431/910!important}/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()

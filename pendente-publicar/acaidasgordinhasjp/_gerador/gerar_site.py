@@ -65,6 +65,20 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     t=Image.open(src).convert('RGB');W,Hh=540,960
     import numpy as _np
+    # garrafinhas (tile estreito): janela 9:16 recortada da própria foto (sem faixas nas laterais), enquadrada pela tampa
+    if chave.startswith(('promo','combo')):
+        # fotos largas (garrafinhas lado a lado): proporção natural, sem preencher cima/baixo; o card desses itens usa a mesma proporção
+        tw,th=t.size;tgt=1.06;nw=tw;nh=int(tw/tgt)
+        if nh>th:nh=th;nw=int(th*tgt)
+        x0=(tw-nw)//2;y0=(th-nh)//2;c=t.crop((x0,y0,x0+nw,y0+nh)).resize((1060,1000),Image.LANCZOS)
+        n_='p_%s-v5.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=1.5,percent=50,threshold=2)),92);return 'fotos/'+n_
+    _fit=(t.width/t.height<W/Hh) and (t.height>=t.width*Hh/W) and not chave.startswith(('promo','combo'))
+    if _fit:
+        a0=_np.array(t).astype(int);hw=int(t.width*Hh/W)
+        dk=(a0.max(axis=2)<45);cols=slice(int(t.width*.25),int(t.width*.75));rr=_np.where(dk[:,cols].sum(axis=1)>int(t.width*.18))[0]
+        cap=int(rr[0]) if len(rr) else int(t.height*.2);y0=max(0,min(t.height-hw,cap-int(hw*.09)))
+        c=t.crop((0,y0,t.width,y0+hw)).resize((W,Hh),Image.LANCZOS);bg=c;px=py=0
+        n_='p_%s-v5.jpg'%chave;save(n_,bg.filter(_IF.UnsharpMask(radius=1.5,percent=60,threshold=2)),92);return 'fotos/'+n_
     # foto inteira no card 9:16, sem faixas: o fundo é montado com a cor da parede da própria foto (média das bordas, linha a linha) e a foto entra com degradê largo
     if t.width/t.height>W/Hh:
         w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);px=0;py=(Hh-h2)//2;a_=_np.array(fg).astype(float)
@@ -129,8 +143,8 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('agj-v4','agj-v4');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','2016/1056').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=prefixo(textos(s));s=s.replace('agj-v6','agj-v6');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=s.replace('2048/1152','2016/1056').replace('</style></head>','/*fotos-largas*/.bt-card[data-cat="cat-promoc-es"] .bt-card-img img,.bt-card[data-cat="cat-combos-gordinhas"] .bt-card-img img{aspect-ratio:1060/1000!important}/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
@@ -144,7 +158,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('agj-v49','agj-v4').replace('agj-v49','agj-v4').replace('agj-v49','agj-v4').replace('agj-v4','agj-v4');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('agj-v69','agj-v6').replace('agj-v69','agj-v6').replace('agj-v69','agj-v6').replace('agj-v6','agj-v6');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
