@@ -4,7 +4,7 @@ import re,json,os,shutil,uuid,hashlib
 from PIL import Image,ImageDraw,ImageFilter
 H=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(H+'/../..')+'/'
 SRC=R+'acaigarrafa/';DST=R+'deliciasdaary/';SS=SRC+'alterados/.vercel/output/static/';OUT=DST+'alterados/.vercel/output/static/'
-NOME='Delícias da Ary';WA='5569992726772';IG='deliciasdaary';PFX='dry'
+NOME='Delícias da Ary';WA='5569992726772';IG='deliciaisdaary';PFX='dry'
 NS=uuid.UUID('6f1c1e0e-5b0a-4c1e-9a55-1a2b3c4d5e6f');uid=lambda k:str(uuid.uuid5(NS,'deliciasdaary-'+k))
 # ---------- limpa e copia a base (sem o gerador e sem SQL específico do outro site)
 if os.path.exists(DST+'alterados'):shutil.rmtree(DST+'alterados')

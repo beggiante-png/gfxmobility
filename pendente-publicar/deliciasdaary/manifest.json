@@ -129,8 +129,8 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "fd0f1570bc985f204e3af974dda0285bc01650cc",
-   "size": 181514
+   "sha": "7d1826b3aee66bec0bd2ef5dc9eeea8c2231a548",
+   "size": 181515
   },
   {
    "file": ".vercel/output/static/manifest.webmanifest",
@@ -154,7 +154,7 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "7043d410cd3c22421ac3d6fb02be1a123fb22604",
+   "sha": "4eacc5e500213b6daa45c7603848261c769e8ffe",
    "size": 1041
   }
  ]
