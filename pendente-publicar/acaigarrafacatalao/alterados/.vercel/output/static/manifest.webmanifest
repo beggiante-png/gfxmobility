@@ -1,0 +1,31 @@
+{
+ "name": "Açaí na Garrafa Catalão",
+ "short_name": "Açaí na Garrafa Catalão",
+ "description": "Açaí na Garrafa Catalão: açaí na garrafa em 300 ml (R$ 14,90) e 500 ml (R$ 19,90), especiais de Nutella e Ovomaltine, garrafinha kids e açaí no copo. Catalão, GO. Delivery e retirada. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
