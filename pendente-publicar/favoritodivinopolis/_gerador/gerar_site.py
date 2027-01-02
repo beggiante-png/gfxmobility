@@ -29,14 +29,14 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*560/1284)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
 # cardápio do dono (story): 3 sabores, 300 ml e 500 ml. PREÇOS PROVISÓRIOS (a arte não traz): 300 ml R$ 15, 500 ml R$ 20
 # cardápio do dono: 3 sabores; 300 ml R$ 17 e 500 ml R$ 20 (tamanho = opção, base 300 ml)
 # 3 sabores x 2 tamanhos = 6 itens com foto. Preços do dono: 300 ml R$ 17, 500 ml R$ 20
-L=[('morango','Açaí com Morango','Açaí cremoso e geladinho com creme de morango.'),('ninho','Açaí com Ninho','Açaí cremoso e geladinho com creme de ninho.'),('maracuja','Açaí com Maracujá','Açaí cremoso e geladinho com mousse de maracujá.'),('ovomaltine','Açaí com Ovomaltine','Açaí cremoso e geladinho com Ovomaltine.'),('torta-limao','Açaí com Torta de Limão','Açaí cremoso e geladinho com torta de limão.'),('oreo','Açaí com Oreo','Açaí cremoso e geladinho com Oreo.')]
+L=[('morango','Açaí com Morango','Açaí cremoso e geladinho com creme de morango.'),('ninho','Açaí com Ninho','Açaí cremoso e geladinho com creme de ninho.'),('maracuja','Açaí com Maracujá','Açaí cremoso e geladinho com mousse de maracujá.'),('ovomaltine','Açaí com Ovomaltine','Açaí cremoso e geladinho com Ovomaltine.'),('torta-limao','Açaí com Torta de Limão','Açaí cremoso e geladinho com torta de limão.'),('oreo','Açaí com Oreo','Açaí cremoso e geladinho com Oreo.'),('kitkat','Açaí com Kit Kat','Açaí cremoso e geladinho com Kit Kat.')]
 # 6 sabores x 2 tamanhos = 12 itens. Preços do cardápio do dono: 300 ml R$ 20, 500 ml R$ 25
 PROD=[dict(k='%s-%s'%(k,t),n='%s · %s ml'%(n,t),p=20.0 if t=='300' else 25.0,c='Garrafa %s ml'%t,d=d+' Garrafa de %s ml.'%t,o=[],av=True) for t in ('300','500') for k,n,d in L]
 def _quadrado(c):
@@ -47,27 +47,14 @@ def _quadrado(c):
     m=np.ones((T,T));m[py:py+h,px:px+w]=0;m=np.array(Image.fromarray((m*255).astype(np.uint8)).filter(_IF.GaussianBlur(8))).astype(float)/255;m[py+10:py+h-10,px+10:px+w-10]=0
     return Image.fromarray((pad*(1-m[...,None])+bl*m[...,None]).astype(np.uint8))
 def foto(chave,f):
-    # foto da garrafa recortada da arte do cardápio do dono; o mesmo recorte vale para 300 e 500 ml (o tamanho vai no nome). Card em pé (9:16) com fundo desfocado
+    # fotos do dono (folha de 7 sabores x 300/500 ml): garrafa inteira, card em pé (9:16)
     import os
     from PIL import ImageFilter as _IF
-    base=chave.rsplit('-',1)[0];src=H+'/fontes/t_%s.png'%base
+    src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
-    t=Image.open(src).convert('RGB');W,Hh=540,960;w,h=t.size
-    # tira o fundo claro em volta do gargalo (flood fill a partir das bordas) e apara as sobras das garrafas vizinhas
-    c=t.copy()
-    for pt in [(0,0),(w-1,0),(w//2,0),(w//4,0),(3*w//4,0),(0,h//3),(w-1,h//3),(0,h//2),(w-1,h//2)]:
-        px=c.getpixel(pt)
-        if px[0]>200 and px[1]>190 and px[2]>200:ImageDraw.floodfill(c,pt,(255,0,255),thresh=38)
-    import numpy as _np
-    a_=_np.array(c);mk=~((a_[:,:,0]==255)&(a_[:,:,1]==0)&(a_[:,:,2]==255))
-    mk=Image.fromarray((mk*255).astype(_np.uint8)).filter(_IF.MinFilter(3))
-    trim=int(w*0.05);edge=Image.new('L',(w,h),0);ImageDraw.Draw(edge).rectangle((trim,0,w-trim,h),fill=255)
-    mk=Image.fromarray(_np.minimum(_np.array(mk),_np.array(edge))).filter(_IF.GaussianBlur(2))
-    bg=Image.new('RGB',(W,Hh),(34,10,60));gl=Image.new('L',(W,Hh),0);ImageDraw.Draw(gl).ellipse((-100,300,W+100,Hh+200),fill=90);gl=gl.filter(_IF.GaussianBlur(90));bg.paste(Image.new('RGB',(W,Hh),(112,44,170)),(0,0),gl)
-    h2=int(Hh*(0.70 if chave.endswith('-300') else 0.92));w2=int(w*h2/h)
-    fg=t.resize((w2,h2),Image.LANCZOS);mm=mk.resize((w2,h2),Image.LANCZOS)
-    bg.paste(fg,((W-w2)//2,(Hh-h2)//2 if not chave.endswith('-300') else Hh-h2-60),mm)
-    n_='p_%s-v1.jpg'%chave;save(n_,bg.filter(_IF.UnsharpMask(radius=1.5,percent=40,threshold=2)),92);return 'fotos/'+n_
+    c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
+    c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
+    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -75,7 +62,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafa cremoso e geladinho, em 300 ml (R$ 20,00) e 500 ml (R$ 25,00): morango, ninho, maracujá, Ovomaltine, torta de limão e Oreo. Divinópolis, MG. Delivery e retirada. Peça pelo site.'
+DESC='açaí na garrafa cremoso e geladinho, em 300 ml (R$ 20,00) e 500 ml (R$ 25,00): morango, ninho, maracujá, Ovomaltine, torta de limão, Oreo e Kit Kat. Divinópolis, MG. Delivery e retirada. Peça pelo site.'
 HORA='Todos os dias 13h–22h'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -88,7 +75,7 @@ def textos(s):
       ('<span>Loja delivery</span>','<span>Divinópolis - MG</span>'),('Loja delivery','Divinópolis - MG'),
       ('acai_na_garrafa088',IG),('5522992918827',WA),('fotos/t_natal2.jpg','fotos/topo-v2.jpg'),
       ('1 garrafa de 500 ml grátis','1 garrafa grátis')]:s=s.replace(a,b_)
-    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Favorito Açaí é o novo jeito de tomar açaí: açaí na garrafa cremoso e geladinho, o mais gostoso de Divinópolis. Garrafinhas de 300 ml (R$ 20,00) e 500 ml (R$ 25,00), nos sabores morango, ninho, maracujá, Ovomaltine, torta de limão e Oreo. Delivery e retirada. Peça pelo site!</p>',s)
+    s=re.sub(r'<p>O Açaí na Garrafa é gourmet[^<]*</p>','<p>O Favorito Açaí é o novo jeito de tomar açaí: açaí na garrafa cremoso e geladinho, o mais gostoso de Divinópolis. Garrafinhas de 300 ml (R$ 20,00) e 500 ml (R$ 25,00), nos sabores morango, ninho, maracujá, Ovomaltine, torta de limão, Oreo e Kit Kat. Delivery e retirada. Peça pelo site!</p>',s)
     s=s.replace('Açaí na Garrafa',NOME)
     return s
 def prefixo(s):return re.sub(r'(?<![A-Za-z])gar(?![A-Za-z])',PFX,s)
@@ -107,8 +94,8 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=re.sub(r'<div class="mvp-cta-row"><a[^>]*__SEM_IG__[^>]*>.*?</a></div>','',s) if '__SEM_IG__' in IG else s;s=s.replace('fvd-v1','fvd-v1');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','1284/560').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=prefixo(textos(s));s=re.sub(r'<div class="mvp-cta-row"><a[^>]*__SEM_IG__[^>]*>.*?</a></div>','',s) if '__SEM_IG__' in IG else s;s=s.replace('fvd-v2','fvd-v2');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
@@ -122,7 +109,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fvd-v19','fvd-v1').replace('fvd-v19','fvd-v1').replace('fvd-v19','fvd-v1').replace('fvd-v1','fvd-v1');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fvd-v29','fvd-v2').replace('fvd-v29','fvd-v2').replace('fvd-v29','fvd-v2').replace('fvd-v2','fvd-v2');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
