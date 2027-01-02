@@ -29,7 +29,7 @@ for y in range(900):k=y/900;d.line((0,y,1600,y),fill=(int(92-50*k),int(18-6*k),i
 ov=Image.new('RGBA',(1600,900),(0,0,0,0));o=ImageDraw.Draw(ov)
 for i in range(-3,9):o.polygon([(i*260,0),(i*260+90,0),(i*260+990,900),(i*260+900,900)],fill=(255,255,255,12))
 B=Image.alpha_composite(B.convert('RGBA'),ov);big=lg.resize((780,780),Image.LANCZOS);sh=Image.new('RGBA',(900,900),(0,0,0,0));ImageDraw.Draw(sh).ellipse((60,90,840,870),fill=(0,0,0,120));B.alpha_composite(sh.filter(ImageFilter.GaussianBlur(24)),(350,0));B.alpha_composite(big,(410,60));B.convert('RGB').save(OUT+'fotos/banner.jpg',quality=86,optimize=True)
-Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*520/1284)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
+Image.open(H+'/fontes/banner.jpg').convert('RGB').resize((1800,int(1800*1152/2048)),Image.LANCZOS).save(OUT+'fotos/topo-v2.jpg',quality=88,optimize=True)
 # ---------- cardápio
 # cardápio: por enquanto paçoca e mousse de morango com Nutella (R$ 15,00 cada); os outros sabores entram quando o dono mandar
 # ---------- cardápio
@@ -43,16 +43,12 @@ SAB=_g('sb','Sabor (tradicionais)',1,1,[('Clássico',0),('Paçoca Cremosa',0),('
 TAMC=_g('tc','Tamanho',1,1,[('300 ml',0),('400 ml',3.0),('500 ml',6.0),('700 ml',12.0)])
 GRAT=_g('gr','Escolha até 3 adicionais grátis',0,3,[(x,0) for x in ['Leite Condensado','Leite Ninho','Ovomaltine','Paçoca','Confete','Amendoim','Creme de Paçoca','Mousse de Maracujá','Mousse de Morango','Banana','Granola']])
 ESP=_g('es','Adicionais especiais',0,3,[('Nutella',5.0),('Creme de Ovomaltine',5.0),('Creme de Ninho',3.0)])
-C1='Açaí na garrafa';C2='Especiais';C3='Garrafinha Kids';C4='Açaí no copo'
-PROD=[dict(k='classico',n='Clássico',p=14.9,c=C1,d='Açaí cremoso batido com leite integral, com a camada generosa de leite Ninho e leite condensado que faz sucesso.',o=[TAM,ADIC],av=True),
- dict(k='pacoca',n='Paçoca Cremosa',p=14.9,c=C1,d='Açaí cremoso batido com leite integral, com creme de paçoca e paçoca.',o=[TAM,ADIC],av=True),
- dict(k='maracuja',n='Mousse de Maracujá',p=14.9,c=C1,d='Açaí cremoso batido com leite integral e recheio de mousse de maracujá, o azedinho perfeito para equilibrar o doce.',o=[TAM,ADIC],av=True),
- dict(k='morango',n='Mousse de Morango',p=14.9,c=C1,d='Açaí cremoso batido com leite integral, recheado com uma camada generosa de mousse de morango.',o=[TAM,ADIC],av=True),
- dict(k='creminho',n='Creminho',p=14.9,c=C1,d='Açaí cremoso batido com leite integral, recheado com uma camada generosa de creme de leite Ninho.',o=[TAM,ADIC],av=True),
- dict(k='especial-nutella',n='Especial de Nutella',p=19.9,c=C2,d='Açaí cremoso batido com leite integral, finalizado com uma camada generosa de Nutella.',o=[TAM,ADIC],av=True),
- dict(k='especial-ovomaltine',n='Especial de Creme de Ovomaltine',p=19.9,c=C2,d='Açaí cremoso batido com leite integral, finalizado com creme de Ovomaltine: crocante e irresistível.',o=[TAM,ADIC],av=True),
- dict(k='kids',n='Garrafinha Kids · 200 ml',p=11.9,c=C3,d='Garrafinha de 200 ml com os sabores tradicionais, do tamanho certo para as crianças.',o=[SAB,ADIC],av=True),
- dict(k='copo',n='Açaí Tradicional no Copo',p=14.9,c=C4,d='O açaí cremoso que todo mundo ama, agora montado do seu jeito. Mais de 50 combinações possíveis.',o=[TAMC,GRAT,ESP],av=True)]
+C3='Garrafinha Kids'
+SZ=[('300',14.9,19.9),('500',19.9,24.9)]
+GAR=[('classico','Clássico','Açaí cremoso batido com leite integral, com a camada generosa de leite Ninho e leite condensado que faz sucesso.',0),('pacoca','Paçoca Cremosa','Açaí cremoso batido com leite integral, com creme de paçoca e paçoca.',0),('maracuja','Mousse de Maracujá','Açaí cremoso batido com leite integral e recheio de mousse de maracujá, o azedinho perfeito para equilibrar o doce.',0),('morango','Mousse de Morango','Açaí cremoso batido com leite integral, recheado com uma camada generosa de mousse de morango.',0),('creminho','Creminho','Açaí cremoso batido com leite integral, recheado com uma camada generosa de creme de leite Ninho.',0),('nutella','Especial de Nutella','Açaí cremoso batido com leite integral, finalizado com uma camada generosa de Nutella.',1),('ovomaltine','Especial de Creme de Ovomaltine','Açaí cremoso batido com leite integral, finalizado com creme de Ovomaltine: crocante e irresistível.',1)]
+PROD=[dict(k='%s-%s'%(k,t),n='%s · %s ml'%(n,t),p=(pe if e else pb),c='Garrafa %s ml'%t,d=d+' Garrafa de %s ml.'%t,o=[ADIC],av=True) for t,pb,pe in SZ for k,n,d,e in GAR]
+PROD+=[dict(k='kids',n='Garrafinha Kids · 200 ml',p=11.9,c=C3,d='Garrafinha de 200 ml com os sabores tradicionais, do tamanho certo para as crianças.',o=[SAB,ADIC],av=True)]
+PROD+=[dict(k='copo-%s'%t,n='Açaí Tradicional no Copo · %s ml'%t,p=pr,c='Açaí no copo',d='O açaí cremoso que todo mundo ama, agora montado do seu jeito. Copo de %s ml, com até 3 adicionais grátis.'%t,o=[GRAT,ESP],av=True) for t,pr in [('300',14.9),('400',17.9),('500',20.9),('700',26.9)]]
 def _quadrado(c):
     import numpy as np
     from PIL import ImageFilter as _IF
@@ -61,15 +57,18 @@ def _quadrado(c):
     m=np.ones((T,T));m[py:py+h,px:px+w]=0;m=np.array(Image.fromarray((m*255).astype(np.uint8)).filter(_IF.GaussianBlur(8))).astype(float)/255;m[py+10:py+h-10,px+10:px+w-10]=0
     return Image.fromarray((pad*(1-m[...,None])+bl*m[...,None]).astype(np.uint8))
 def foto(chave,f):
-    # fotos do dono (folha dos 5 sabores de 500 ml): garrafa inteira, mesmo enquadramento, card em pé (9:16)
+    # fotos do dono (folha de garrafas 300/500 ml, kids e copos): garrafa em pé (9:16); copos (tile estreito) com fundo desfocado
     import os
     from PIL import ImageFilter as _IF
     src=H+'/fontes/t_%s.png'%chave
-    if not os.path.exists(src):
-        c0=Image.new('RGB',(540,960),BG);lg2=lg.resize((480,480),Image.LANCZOS);c0.paste(lg2,(30,240),lg2);save('p_semfoto-v1.jpg',c0,90);return 'fotos/p_semfoto-v1.jpg'
-    c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
-    c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    if not os.path.exists(src):return 'fotos/p_logo.jpg'
+    t=Image.open(src).convert('RGB');W,Hh=540,960
+    if chave.startswith('copo'):
+        bg=t.resize((W,Hh),Image.LANCZOS).filter(_IF.GaussianBlur(24));w2=int(t.width*Hh/t.height);fg=t.resize((w2,Hh),Image.LANCZOS)
+        m=Image.new('L',(w2,Hh),0);ImageDraw.Draw(m).rectangle((16,0,w2-16,Hh),fill=255);m=m.filter(_IF.GaussianBlur(10));bg.paste(fg,((W-w2)//2,0),m);c=bg
+    else:
+        w,h=t.size;ww=int(h*9/16);x0=(w-ww)//2;c=t.crop((x0,0,x0+ww,h)).resize((W,Hh),Image.LANCZOS)
+    n_='p_%s-v1.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -77,7 +76,7 @@ def slug(c):return 'cat-'+re.sub(r'[^a-z0-9]+','-',c.lower().replace('ç','c').r
 brl=lambda v:'R$ '+f'{v:.2f}'.replace('.',',')
 cats=[];[cats.append(p['c']) for p in P if p['c'] not in cats]
 # ---------- textos (valem para site, painel, manifests)
-DESC='açaí na garrafa em 300 ml (R$ 14,90) e 500 ml (R$ 19,90), especiais de Nutella e Ovomaltine, garrafinha kids e açaí no copo. Catalão, GO. Delivery e retirada. Peça pelo site.'
+DESC='açaí na garrafa em 300 ml (R$ 14,90) e 500 ml (R$ 19,90), especiais de Nutella e Ovomaltine, garrafinha kids e açaí no copo (300 a 700 ml). Catalão, GO. Delivery e retirada. Peça pelo site.'
 HORA='Seg a sáb 12h–20h · Dom fechado'
 def textos(s):
     for a,b_ in [('Açaí na Garrafa: Açaí na Garrafa: ','Açaí na Garrafa: '),
@@ -110,7 +109,7 @@ s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div 
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
 s=prefixo(textos(s));s=s.replace('gcl-v3','gcl-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
-s=s.replace('2048/1152','1284/520').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
+s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
 p=open(SS+'painel.html',encoding='utf8').read()
