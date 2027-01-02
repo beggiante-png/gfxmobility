@@ -1,14 +1,14 @@
 {
-  "name": "Painel Brucutu BBQ",
-  "short_name": "Painel Brucutu BBQ",
-  "description": "Pedidos, cardápio e avisos de novos pedidos do Brucutu BBQ.",
+  "name": "Agenda Brucutu BBQ",
+  "short_name": "Agenda Brucutu",
+  "description": "Agenda de eventos e pedidos de agendamento do Brucutu BBQ.",
   "lang": "pt-BR",
   "start_url": "/painel.html",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f7efe6",
-  "theme_color": "#7a0d12",
+  "background_color": "#120d0b",
+  "theme_color": "#120d0b",
   "icons": [
     {
       "src": "/icone-192.png",

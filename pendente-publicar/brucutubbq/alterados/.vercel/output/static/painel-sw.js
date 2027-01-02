@@ -1,10 +1,10 @@
-/* Serviço do painel da Brucutu BBQ: recebe os avisos de novo pedido (push). Não guarda cache nem mexe nas páginas. */
+/* Serviço do painel da Brucutu BBQ: recebe os avisos de novo agendamento (push). Não guarda cache nem mexe nas páginas. */
 self.addEventListener("install", function () { self.skipWaiting(); });
 self.addEventListener("activate", function (e) { e.waitUntil(self.clients.claim()); });
 self.addEventListener("push", function (e) {
   var d = {};
   try { d = e.data ? e.data.json() : {}; } catch (x) { d = { body: e.data ? e.data.text() : "" }; }
-  e.waitUntil(self.registration.showNotification(d.title || "Novo pedido", {
+  e.waitUntil(self.registration.showNotification(d.title || "Novo agendamento", {
     body: d.body || "",
     icon: "/icone-192.png",
     tag: d.tag || "brc",
