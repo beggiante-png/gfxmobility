@@ -53,8 +53,13 @@ def foto(chave,f):
     src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     c=Image.open(src).convert('RGB');w,h=c.size;ww=int(h*9/16);x0=(w-ww)//2
+    # 300 ml: iguala a altura da garrafa entre os sabores (no Oreo, Maracujá e Ovomaltine a foto vem com a garrafa menor); ancorado na base
+    _SC={'oreo':1.10,'maracuja':1.05,'ovomaltine':1.05,'kitkat':1.04}
+    _k=chave.rsplit('-',1)[0]
+    if chave.endswith('-300') and _SC.get(_k,1)>1.001:
+        _s=_SC[_k];cw,ch=int(w/_s),int(h/_s);cx=(w-cw)//2;c=c.crop((cx,h-ch,cx+cw,h)).resize((w,h),Image.LANCZOS)
     c=c.crop((x0,0,x0+ww,h)).resize((540,960),Image.LANCZOS).filter(_IF.UnsharpMask(radius=2,percent=60,threshold=2))
-    n_='p_%s-v2.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -94,7 +99,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=re.sub(r'<div class="mvp-cta-row"><a[^>]*__SEM_IG__[^>]*>.*?</a></div>','',s) if '__SEM_IG__' in IG else s;s=s.replace('fvd-v2','fvd-v2');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=re.sub(r'<div class="mvp-cta-row"><a[^>]*__SEM_IG__[^>]*>.*?</a></div>','',s) if '__SEM_IG__' in IG else s;s=s.replace('fvd-v3','fvd-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2048/1152').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -109,7 +114,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fvd-v29','fvd-v2').replace('fvd-v29','fvd-v2').replace('fvd-v29','fvd-v2').replace('fvd-v2','fvd-v2');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('fvd-v39','fvd-v3').replace('fvd-v39','fvd-v3').replace('fvd-v39','fvd-v3').replace('fvd-v3','fvd-v3');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)

@@ -33,12 +33,12 @@
    "size": 182877
   },
   {
-   "file": ".vercel/output/static/fotos/p_kitkat-300-v2.jpg",
-   "sha": "a8a8219f04a0c4b9264219f26d16d5bccb69088a",
-   "size": 91797
+   "file": ".vercel/output/static/fotos/p_kitkat-300-v3.jpg",
+   "sha": "3398397d78de0a53fcc0452f1a96445dd91b3f08",
+   "size": 91739
   },
   {
-   "file": ".vercel/output/static/fotos/p_kitkat-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_kitkat-500-v3.jpg",
    "sha": "286ed4dc5dbf8e8c274f5136a793b9df538e6076",
    "size": 152106
   },
@@ -48,62 +48,62 @@
    "size": 42132
   },
   {
-   "file": ".vercel/output/static/fotos/p_maracuja-300-v2.jpg",
-   "sha": "74c60e19d4c52204a270cf9eab0f3332b8a81e96",
-   "size": 99420
+   "file": ".vercel/output/static/fotos/p_maracuja-300-v3.jpg",
+   "sha": "6250e96dffc12593eaa6632a6cf940096b549442",
+   "size": 100660
   },
   {
-   "file": ".vercel/output/static/fotos/p_maracuja-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_maracuja-500-v3.jpg",
    "sha": "2789e6064f5480e2c6c5fa5522daa9b0540f418d",
    "size": 152995
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-300-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_morango-300-v3.jpg",
    "sha": "f4f5562f92356afa8d13d94ee3193072bbe99cc2",
    "size": 102995
   },
   {
-   "file": ".vercel/output/static/fotos/p_morango-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_morango-500-v3.jpg",
    "sha": "ac97c5db6d043e55961a6473b3e0ec827147a2d4",
    "size": 148939
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-300-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_ninho-300-v3.jpg",
    "sha": "2826cd0efb61c0cf2d645c7c8e2951f396e95d41",
    "size": 105327
   },
   {
-   "file": ".vercel/output/static/fotos/p_ninho-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_ninho-500-v3.jpg",
    "sha": "eb32020b69a77c388539b227d8a07d991f86c958",
    "size": 148266
   },
   {
-   "file": ".vercel/output/static/fotos/p_oreo-300-v2.jpg",
-   "sha": "d877349e776c1d7a2b5a0d810f30d63830eb0460",
-   "size": 94433
+   "file": ".vercel/output/static/fotos/p_oreo-300-v3.jpg",
+   "sha": "1f06cd970a2b3d6a5d9329ee5494874038987b95",
+   "size": 99705
   },
   {
-   "file": ".vercel/output/static/fotos/p_oreo-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_oreo-500-v3.jpg",
    "sha": "99ebe50a0d40b0e462d5fdf884dc03869f827058",
    "size": 158255
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-300-v2.jpg",
-   "sha": "89177aebfb39ccf07ebb744a4dad526d5ad0af90",
-   "size": 85233
+   "file": ".vercel/output/static/fotos/p_ovomaltine-300-v3.jpg",
+   "sha": "77f6e5092dfab7875421f9fb660ac9e2b2378d2c",
+   "size": 87231
   },
   {
-   "file": ".vercel/output/static/fotos/p_ovomaltine-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500-v3.jpg",
    "sha": "b8e2215cf310242c407680c874b273a8f418ca51",
    "size": 156352
   },
   {
-   "file": ".vercel/output/static/fotos/p_torta-limao-300-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_torta-limao-300-v3.jpg",
    "sha": "03e2ad923fda9939170d15233586c649ba5e170a",
    "size": 100863
   },
   {
-   "file": ".vercel/output/static/fotos/p_torta-limao-500-v2.jpg",
+   "file": ".vercel/output/static/fotos/p_torta-limao-500-v3.jpg",
    "sha": "f44d6022bd8c609f48a115b83b43458d7654c3ea",
    "size": 152341
   },
@@ -134,7 +134,7 @@
   },
   {
    "file": ".vercel/output/static/index.html",
-   "sha": "37517ded04bc749c502625c26c69b2944b62fef9",
+   "sha": "da4ef8fd10eff428c8144edcd616dae4fc63b085",
    "size": 182902
   },
   {
@@ -149,7 +149,7 @@
   },
   {
    "file": ".vercel/output/static/painel.html",
-   "sha": "100bd85b1a0c6b4fb1ada72044e5dc7f633d5209",
+   "sha": "8710ef750cd9ba3620690167365f944aa024af30",
    "size": 198747
   },
   {
@@ -159,8 +159,8 @@
   },
   {
    "file": ".vercel/output/static/sw.js",
-   "sha": "7d3b943867315c1abd56c210feb7d6395c776eef",
-   "size": 1041
+   "sha": "f3afcb6c74ba23a0e8ef39ecd6c34bb013cd62c5",
+   "size": 1042
   }
  ]
 }
