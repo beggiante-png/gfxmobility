@@ -63,12 +63,12 @@ def foto(chave,f):
     src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     t=Image.open(src).convert('RGB');W,Hh=540,960
-    if chave.startswith('copo'):
-        bg=t.resize((W,Hh),Image.LANCZOS).filter(_IF.GaussianBlur(24));w2=int(t.width*Hh/t.height);fg=t.resize((w2,Hh),Image.LANCZOS)
-        m=Image.new('L',(w2,Hh),0);ImageDraw.Draw(m).rectangle((16,0,w2-16,Hh),fill=255);m=m.filter(_IF.GaussianBlur(10));bg.paste(fg,((W-w2)//2,0),m);c=bg
-    else:
-        w,h=t.size;ww=int(h*9/16);x0=(w-ww)//2;c=t.crop((x0,0,x0+ww,h)).resize((W,Hh),Image.LANCZOS)
-    n_='p_%s-v1.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
+    # tile mais estreito que 9:16: a garrafa inteira (mesma escala entre 300 e 500 ml) com as laterais completadas pelo fundo desfocado
+    import numpy as _np
+    w2=int(t.width*Hh/t.height);fg=t.resize((w2,Hh),Image.LANCZOS);px=(W-w2)//2
+    pad=_np.pad(_np.array(fg),((0,0),(px,W-w2-px),(0,0)),mode='edge');bg=Image.fromarray(pad).filter(_IF.GaussianBlur(28))
+    m=Image.new('L',(w2,Hh),0);ImageDraw.Draw(m).rectangle((22,0,w2-22,Hh),fill=255);m=m.filter(_IF.GaussianBlur(14));bg.paste(fg,(px,0),m);c=bg
+    n_='p_%s-v2.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
