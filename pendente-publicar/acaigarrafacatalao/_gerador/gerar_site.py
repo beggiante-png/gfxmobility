@@ -63,12 +63,32 @@ def foto(chave,f):
     src=H+'/fontes/t_%s.png'%chave
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     t=Image.open(src).convert('RGB');W,Hh=540,960
-    # tile mais estreito que 9:16: a garrafa inteira (mesma escala entre 300 e 500 ml) com as laterais completadas pelo fundo desfocado
     import numpy as _np
-    w2=int(t.width*Hh/t.height);fg=t.resize((w2,Hh),Image.LANCZOS);px=(W-w2)//2
-    pad=_np.pad(_np.array(fg),((0,0),(px,W-w2-px),(0,0)),mode='edge');bg=Image.fromarray(pad).filter(_IF.GaussianBlur(28))
-    m=Image.new('L',(w2,Hh),0);ImageDraw.Draw(m).rectangle((22,0,w2-22,Hh),fill=255);m=m.filter(_IF.GaussianBlur(14));bg.paste(fg,(px,0),m);c=bg
-    n_='p_%s-v3.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
+    # foto inteira no card 9:16, sem faixas: o fundo é montado com a cor da parede da própria foto (média das bordas, linha a linha) e a foto entra com degradê largo
+    if t.width/t.height>W/Hh:
+        w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);px=0;py=(Hh-h2)//2;a_=_np.array(fg).astype(float)
+        top=a_[:6].mean(axis=(0,));bot=a_[-6:].mean(axis=(0,))
+        bgc=_np.zeros((Hh,W,3));
+        for y in range(Hh):
+            if y<py:bgc[y]=top
+            elif y>=py+h2:bgc[y]=bot
+            else:bgc[y]=a_[y-py]
+        bgc[:py]=top;bgc[py+h2:]=bot
+        bg=Image.fromarray(bgc.astype(_np.uint8)).filter(_IF.GaussianBlur(40))
+        m=Image.new('L',(w2,h2),255);md=ImageDraw.Draw(m);f=90
+        for i in range(f):
+            v=int(255*i/f)
+            if py>0:md.line((0,i,w2,i),fill=v);md.line((0,h2-1-i,w2,h2-1-i),fill=v)
+    else:
+        h2=Hh;w2=int(t.width*Hh/t.height);fg=t.resize((w2,h2),Image.LANCZOS);px=(W-w2)//2;py=0;a_=_np.array(fg).astype(float)
+        edge=(a_[:,:8].mean(axis=1)+a_[:,-8:].mean(axis=1))/2
+        edge=_np.array(Image.fromarray(edge.reshape(Hh,1,3).astype(_np.uint8)).filter(_IF.GaussianBlur(30))).astype(float)
+        bg=Image.fromarray(_np.repeat(edge,W,axis=1).astype(_np.uint8))
+        m=Image.new('L',(w2,h2),255);md=ImageDraw.Draw(m);f=min(90,w2//4)
+        for i in range(f):
+            v=int(255*i/f);md.line((i,0,i,h2),fill=v);md.line((w2-1-i,0,w2-1-i,h2),fill=v)
+    bg.paste(fg,(px,py),m);c=bg
+    n_='p_%s-v4.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))

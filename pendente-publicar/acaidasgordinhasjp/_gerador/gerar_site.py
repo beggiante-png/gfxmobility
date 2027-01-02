@@ -65,17 +65,31 @@ def foto(chave,f):
     if not os.path.exists(src):return 'fotos/p_logo.jpg'
     t=Image.open(src).convert('RGB');W,Hh=540,960
     import numpy as _np
-    # foto inteira no card 9:16: o que sobra (lados ou alto/baixo) é completado estendendo a borda da própria foto com desfoque
+    # foto inteira no card 9:16, sem faixas: o fundo é montado com a cor da parede da própria foto (média das bordas, linha a linha) e a foto entra com degradê largo
     if t.width/t.height>W/Hh:
-        w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);py=(Hh-h2)//2;px=0
-        pad=_np.pad(_np.array(fg),((py,Hh-h2-py),(0,0),(0,0)),mode='edge')
+        w2=W;h2=int(t.height*W/t.width);fg=t.resize((w2,h2),Image.LANCZOS);px=0;py=(Hh-h2)//2;a_=_np.array(fg).astype(float)
+        top=a_[:6].mean(axis=(0,));bot=a_[-6:].mean(axis=(0,))
+        bgc=_np.zeros((Hh,W,3));
+        for y in range(Hh):
+            if y<py:bgc[y]=top
+            elif y>=py+h2:bgc[y]=bot
+            else:bgc[y]=a_[y-py]
+        bgc[:py]=top;bgc[py+h2:]=bot
+        bg=Image.fromarray(bgc.astype(_np.uint8)).filter(_IF.GaussianBlur(40))
+        m=Image.new('L',(w2,h2),255);md=ImageDraw.Draw(m);f=90
+        for i in range(f):
+            v=int(255*i/f)
+            if py>0:md.line((0,i,w2,i),fill=v);md.line((0,h2-1-i,w2,h2-1-i),fill=v)
     else:
-        h2=Hh;w2=int(t.width*Hh/t.height);fg=t.resize((w2,h2),Image.LANCZOS);px=(W-w2)//2;py=0
-        pad=_np.pad(_np.array(fg),((0,0),(px,W-w2-px),(0,0)),mode='edge')
-    bg=Image.fromarray(pad).filter(_IF.GaussianBlur(26))
-    m=Image.new('L',(w2,h2),0);ImageDraw.Draw(m).rectangle((0 if px==0 else 18,0 if py==0 else 18,w2 if px==0 else w2-18,h2 if py==0 else h2-18),fill=255);m=m.filter(_IF.GaussianBlur(12))
+        h2=Hh;w2=int(t.width*Hh/t.height);fg=t.resize((w2,h2),Image.LANCZOS);px=(W-w2)//2;py=0;a_=_np.array(fg).astype(float)
+        edge=(a_[:,:8].mean(axis=1)+a_[:,-8:].mean(axis=1))/2
+        edge=_np.array(Image.fromarray(edge.reshape(Hh,1,3).astype(_np.uint8)).filter(_IF.GaussianBlur(30))).astype(float)
+        bg=Image.fromarray(_np.repeat(edge,W,axis=1).astype(_np.uint8))
+        m=Image.new('L',(w2,h2),255);md=ImageDraw.Draw(m);f=min(90,w2//4)
+        for i in range(f):
+            v=int(255*i/f);md.line((i,0,i,h2),fill=v);md.line((w2-1-i,0,w2-1-i,h2),fill=v)
     bg.paste(fg,(px,py),m)
-    n_='p_%s-v2.jpg'%chave;save(n_,bg,92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,bg,92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
@@ -115,7 +129,7 @@ chips='<button type="button" data-filter="all" aria-pressed="true">Todos</button
 s=re.sub(r'<div class="chips bt-chips".*?</div>(?=<div class="bt-grid">)','<div class="chips bt-chips" role="group" aria-label="Categorias">'+chips+'</div>',s,count=1,flags=re.S)
 mm=re.search(r'(id="mvp-menu">)(.*?)(</script>)',s,re.S);menu=json.loads(mm.group(2));menu['products']={p['id']:{'n':p['n'],'p':p['p'],'d':p['d'],'c':p['c'],'i':p['img'],'o':p['o']} for p in P}
 s=s[:mm.start(2)]+json.dumps(menu,ensure_ascii=False)+s[mm.end(2):]
-s=prefixo(textos(s));s=s.replace('agj-v3','agj-v3');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
+s=prefixo(textos(s));s=s.replace('agj-v4','agj-v4');s=s.replace('</style>','/*nome-longo*/.bt-brand span{white-space:normal!important;line-height:1.1;font-size:15px!important}/*topo-largo*/.bt-hero.solo .bt-bigpic{aspect-ratio:2048/1152!important}@media(min-width:761px){.bt-hero.solo .bt-bigpic{width:min(100%,1100px)!important;aspect-ratio:2048/1152!important}}</style>',1)
 s=s.replace('2048/1152','2016/1056').replace('</style></head>','/*foto-vertical*/.bt-card-img img{aspect-ratio:9/16!important}.pm-media{aspect-ratio:auto!important;height:min(48vh,420px)}.pm-media img{width:100%;height:100%;object-fit:contain!important;background:#22073a}</style></head>',1)
 open(OUT+'index.html','w',encoding='utf8').write(s)
 # ---------- painel.html
@@ -130,7 +144,7 @@ p=jrep(p,'DEF={',{x['id']:x['o'] for x in P});p=jrep(p,'NAMES={',{x['id']:x['n']
 p=prefixo(textos(p));pass
 open(OUT+'painel.html','w',encoding='utf8').write(p)
 for f in ('adm/index.html','admin/index.html','sw.js','painel-sw.js','manifest.webmanifest','painel.webmanifest'):
-    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('agj-v39','agj-v3').replace('agj-v39','agj-v3').replace('agj-v39','agj-v3').replace('agj-v3','agj-v3');open(OUT+f,'w',encoding='utf8').write(x)
+    x=open(OUT+f,encoding='utf8').read();x=prefixo(textos(x)).replace('agj-v49','agj-v4').replace('agj-v49','agj-v4').replace('agj-v49','agj-v4').replace('agj-v4','agj-v4');open(OUT+f,'w',encoding='utf8').write(x)
 # ---------- SQL e função de push (prefixo bgl)
 def sql(src,dst):
     x=open(SRC+src,encoding='utf8').read();x=prefixo(x);x=x.replace('Açaí na Garrafa',NOME);os.makedirs(os.path.dirname(DST+dst),exist_ok=True);open(DST+dst,'w',encoding='utf8').write(x)
