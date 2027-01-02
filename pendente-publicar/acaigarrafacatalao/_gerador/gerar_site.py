@@ -68,7 +68,7 @@ def foto(chave,f):
     w2=int(t.width*Hh/t.height);fg=t.resize((w2,Hh),Image.LANCZOS);px=(W-w2)//2
     pad=_np.pad(_np.array(fg),((0,0),(px,W-w2-px),(0,0)),mode='edge');bg=Image.fromarray(pad).filter(_IF.GaussianBlur(28))
     m=Image.new('L',(w2,Hh),0);ImageDraw.Draw(m).rectangle((22,0,w2-22,Hh),fill=255);m=m.filter(_IF.GaussianBlur(14));bg.paste(fg,(px,0),m);c=bg
-    n_='p_%s-v2.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
+    n_='p_%s-v3.jpg'%chave;save(n_,c.filter(_IF.UnsharpMask(radius=2,percent=70,threshold=2)),92);return 'fotos/'+n_
 P=[]
 for x in PROD:
     P.append(dict(id=uid(x['n']),n=x['n'],p=float(x['p']),c=x['c'],img=foto(x['k'],None),d=x['d'],o=x['o'],av=x['av']))
