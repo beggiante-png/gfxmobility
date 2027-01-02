@@ -1,0 +1,146 @@
+{
+ "name": "bracainagarrafa",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "ebd1a46d40a806622e229dba5f1d34cf62baf832",
+   "size": 355
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "ebd1a46d40a806622e229dba5f1d34cf62baf832",
+   "size": 355
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "b763cf19d7a09ed20a193d84b908dfef3bf2431b",
+   "size": 106692
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "65ecdb305809960b65fbac319b79cf98761e95ea",
+   "size": 99678
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "242517bb1074242e19c75c6159711aa562f6e8ce",
+   "size": 335405
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "086bf034bcb9f8738285bf38a06bf2f0686a8bc5",
+   "size": 61054
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-gourmet-v1.jpg",
+   "sha": "ed7d77862ea37056ec1e55909b11313f08b5543c",
+   "size": 71186
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-nutella-v1.jpg",
+   "sha": "ee4d10ef4f8272c605ec5aa084ecd4b985436736",
+   "size": 70224
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-gourmet-v1.jpg",
+   "sha": "5552d03e4f7796ced383fcf85432c583f629028d",
+   "size": 73309
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-nutella-v1.jpg",
+   "sha": "c23a3a09b80c6f9d1b1e25deddd94043f3e19b06",
+   "size": 63915
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_napolitano-gourmet-v1.jpg",
+   "sha": "ffa066b0bc52ea0c79f9938b8538aa85df1bcc9e",
+   "size": 68338
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-gourmet-v1.jpg",
+   "sha": "3d182cef7bdcf9853c670ba574ed4fd19b31bd88",
+   "size": 68975
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-nutella-v1.jpg",
+   "sha": "4fceb9d7422b3638277df5ed7be1abcc01738961",
+   "size": 62195
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-tradicional-v1.jpg",
+   "sha": "3b40f5a84b46d70e74460df8bc872799fee83995",
+   "size": 73437
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-gourmet-v1.jpg",
+   "sha": "93941bf9bc5ff7818bb43cdebd38ea0ca3eb4fa0",
+   "size": 77617
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_pacoca-nutella-v1.jpg",
+   "sha": "a3b7cf092c943d744b8cfd96316700cc3835064e",
+   "size": 75755
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "af17750d26a012d84881bd490d04f0e5bf8ccfc5",
+   "size": 86485
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "dbceea2344e9bac541ecb6907db438b8ed652bd0",
+   "size": 320839
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "b35372f5e4cbf66df1b90109197b91195f55288f",
+   "size": 48386
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "8c8987295109d66c11c7f671a1610406a72a888c",
+   "size": 251295
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "2bf1debc54c406bc34c69a31685ec8b8411d9919",
+   "size": 155485
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "e16148a7af0c29b9873a77af2fb40cb223b287cf",
+   "size": 177567
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "98d6b9c33ccb13fa7a7b3e1893a866dd1c7740bf",
+   "size": 744
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "ad906900c866b19853fb5bd79cf48517f171a2ab",
+   "size": 1208
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "ebcae2f598a26fb4522264510cddc8d503cc0443",
+   "size": 196853
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "5fd8ed693e644d39e9337f597da7efbee28e5b84",
+   "size": 757
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "9cc99ff0688f2222b3b1578720065a1e60ea8ce8",
+   "size": 1041
+  }
+ ]
+}
