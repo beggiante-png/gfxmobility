@@ -1,0 +1,156 @@
+{
+ "name": "favoritodivinopolis",
+ "project": null,
+ "files": [
+  {
+   "file": ".vercel/output/config.json",
+   "sha": "1081c780b93024b83f5e3eb11801b646af116181",
+   "size": 326
+  },
+  {
+   "file": ".vercel/output/static/adm/index.html",
+   "sha": "de3103bf50a70d20d0d9147a94877f2ca4b57102",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/admin/index.html",
+   "sha": "de3103bf50a70d20d0d9147a94877f2ca4b57102",
+   "size": 349
+  },
+  {
+   "file": ".vercel/output/static/fotos/banner.jpg",
+   "sha": "12fe49a7fed7709aece61ae269814f7bd964f731",
+   "size": 76555
+  },
+  {
+   "file": ".vercel/output/static/fotos/hero.jpg",
+   "sha": "0dd1fc946fdc120b9a7ca7d253830718989a40c2",
+   "size": 65421
+  },
+  {
+   "file": ".vercel/output/static/fotos/logo.png",
+   "sha": "760dca35919c2dc23a144626e94473247d525ba5",
+   "size": 182877
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_logo.jpg",
+   "sha": "dd9e910404990641bda0d86af670d0d9acc37134",
+   "size": 42132
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-300-v1.jpg",
+   "sha": "5fab89de19eb389acec072cb7833eee36f91e090",
+   "size": 47364
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_maracuja-500-v1.jpg",
+   "sha": "a71bc3125ee1a4d03185fff32a672e59377de9b4",
+   "size": 62484
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-300-v1.jpg",
+   "sha": "5489d660904f41b2ea76dc59f9325b262c74af08",
+   "size": 47348
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_morango-500-v1.jpg",
+   "sha": "b8b44db2f7cecb891165acde580cbaaf7cd7c62c",
+   "size": 62477
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-300-v1.jpg",
+   "sha": "73090285f08c9eed599cea59d99409b6817b6a1f",
+   "size": 46179
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ninho-500-v1.jpg",
+   "sha": "0bd2296507708879243b8b0a0a2e07ae4898115b",
+   "size": 60973
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_oreo-300-v1.jpg",
+   "sha": "f647710984c068b2daae33c4beeeb325277f61bd",
+   "size": 49062
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_oreo-500-v1.jpg",
+   "sha": "0fcc4ff08242e3deec44fe8f2ca66a6016278805",
+   "size": 65178
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ovomaltine-300-v1.jpg",
+   "sha": "a76f0ee380bd2587fc6b62497a8b43f1b994585e",
+   "size": 48477
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_ovomaltine-500-v1.jpg",
+   "sha": "f7a2782866f293b2708f5607828bca99d282c53c",
+   "size": 64585
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_torta-limao-300-v1.jpg",
+   "sha": "cd71618676111fd27d6f23da8fc6e6b57746a6df",
+   "size": 49612
+  },
+  {
+   "file": ".vercel/output/static/fotos/p_torta-limao-500-v1.jpg",
+   "sha": "cffec7f61d5870c7d81b70d74ebfe1020241d29a",
+   "size": 65451
+  },
+  {
+   "file": ".vercel/output/static/fotos/sobre.jpg",
+   "sha": "612f590ddaccf8a03145cb1e343982fea0d3328a",
+   "size": 57882
+  },
+  {
+   "file": ".vercel/output/static/fotos/topo-v2.jpg",
+   "sha": "e82b7f35cd2b2c393f89491e5370f50398eb423b",
+   "size": 180087
+  },
+  {
+   "file": ".vercel/output/static/icone-192.png",
+   "sha": "8d588b459a7777648568bc12e3c8faa9c468874a",
+   "size": 29430
+  },
+  {
+   "file": ".vercel/output/static/icone-512.png",
+   "sha": "62585260b766e27f7b1524d2d8dba51aad7d3b15",
+   "size": 137002
+  },
+  {
+   "file": ".vercel/output/static/icone-maskable-512.png",
+   "sha": "9fd18c6ffc46bfa0edbaeb3389dce72567586ffa",
+   "size": 88314
+  },
+  {
+   "file": ".vercel/output/static/index.html",
+   "sha": "db15323fa893a122f5e80159f517ba4a52848b3e",
+   "size": 180321
+  },
+  {
+   "file": ".vercel/output/static/manifest.webmanifest",
+   "sha": "556d272e7020168fdc823cd419663ee2d80ef7cd",
+   "size": 768
+  },
+  {
+   "file": ".vercel/output/static/painel-sw.js",
+   "sha": "fa7ca25fb0e938d37d6cc1e354336622b136a931",
+   "size": 1202
+  },
+  {
+   "file": ".vercel/output/static/painel.html",
+   "sha": "2a883a83cc35862b10fcc00e31a7227b5e1870e7",
+   "size": 197861
+  },
+  {
+   "file": ".vercel/output/static/painel.webmanifest",
+   "sha": "6da6a97cd558a028399ebc6ad55161d9e461c19a",
+   "size": 739
+  },
+  {
+   "file": ".vercel/output/static/sw.js",
+   "sha": "f3afcb6c74ba23a0e8ef39ecd6c34bb013cd62c5",
+   "size": 1042
+  }
+ ]
+}
