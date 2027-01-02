@@ -1,0 +1,31 @@
+{
+ "name": "Açaí das Gordinhas JP",
+ "short_name": "Açaí das Gordinhas JP",
+ "description": "Açaí das Gordinhas JP: garrafinhas de açaí de 300 ml: especiais (R$ 14,99), premium (R$ 16,99), promoções e combos com salgados. Mangabeira, João Pessoa - PB. Delivery rápido. Peça pelo site.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "pt-BR",
+ "background_color": "#f6effd",
+ "theme_color": "#3b0f6b",
+ "icons": [
+  {
+   "src": "icone-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
